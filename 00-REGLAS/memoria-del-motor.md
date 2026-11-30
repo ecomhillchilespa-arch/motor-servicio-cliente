@@ -62,6 +62,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **30-nov (Karla con Claude):** las guías nuevas que manda Jie (reenvíos y cambios de etiqueta) no están en Shopify, porque Jie no las puede subir. El enlace de la tienda (`/apps/parcelpanel?nums=…`) dice «No se pudo encontrar la orden». Así salieron con un enlace roto #9896, #12788 y #13874 (26-nov). **Para una guía de Jie que no está en Shopify, se manda el enlace de J&T con la guía JMX** (`https://www.jtexpress.mx/trajectoryQuery?waybillNo=JMX…`, pide los últimos 4 dígitos del teléfono). La JMX sale en yuntrack.com con la guía YT. Además, cuando J&T cambia la etiqueta, la tienda le manda a la clienta un aviso falso de «entrega fallida» aunque el paquete siga en China: el 30-nov llegaron 5 reclamos por eso.
+
 - **24-nov (del motor):** 40 clientas recibieron «pedimos que cambiara de dirección» y 39 solo habían completado un dato. La gestión se llama `cambio_direccion` en los dos casos, y el flujo se encendió sin mostrarle a Martin ejemplos reales. El nombre de una gestión no dice qué pidió la clienta: antes de encender se corre en seco, se leen los casos uno por uno y se muestran ejemplos, aunque el pedido venga de otra sesión.
 - **24-nov:** en 7 de esos correos la guía nueva de Jie no era la que se estaba moviendo. Antes de mandar un enlace se revisa que esa guía tenga movimientos.
 

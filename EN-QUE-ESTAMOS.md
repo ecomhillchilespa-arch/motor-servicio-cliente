@@ -8,6 +8,11 @@
 *Lo que está abierto hoy. Quien cierre algo lo saca de aquí, y quien abra algo nuevo lo agrega. Lo más nuevo va arriba. Última actualización: 20-nov, por Martin con Claude.*
 
 ## Esperando a Karla
+- **30-nov, guías nuevas de Jie (export de WhatsApp del 20 al 26-nov):** 10 correos con la guía nueva y el enlace de J&T quedaron en «✅ Tareas de Karla» para «✔ Enviar» (#12833, #12835, #12899, #12904, #13123, #13198, #13413, #13560, #13632, #13891). Todas las guías están en el aeropuerto de salida (28 al 30-nov).
+  - **#9896, #12788 y #13874** recibieron el 26-nov un enlace roto (la guía de Jie no está en Shopify). Cuando vuelvan a escribir, se les manda el de J&T: JMX en yuntrack.com.
+  - **#7479:** guía YT2633100705000916 (JMX101880798521). Jie cobra el reenvío. Avisarle a José Francisco por Facebook.
+  - **#11265, #11339, #11736 y #11885** volvieron a la bodega: Jie pide la dirección completa en su formato (Karla la saca de Shopify).
+  - **Para Martin (arreglo de raíz):** la tienda manda un aviso falso de «entrega fallida» cuando J&T cambia la etiqueta, aunque el paquete siga en China (5 reclamos el 30-nov, uno dice «fraude»). Y las guías de Jie no se ven en el rastreo de la tienda porque no están en Shopify.
 - **27-nov, Martin aprobó y quedó armado:** (1) los comentarios de los anuncios, también los ocultos, le llegan a Karla a «✅ Tareas de Karla» cada 30 minutos (issue #3, cerrado); (2) las respuestas al molde A que nadie le pasó a Jie le llegan como «Pasar a Jie el dato de la clienta» (22 al encender; arreglo de raíz del issue #2); (3) tarea para editar en Meta las respuestas viejas con promos vencidas (issue #4, punto 7).
 - **Casos de plata (27-nov, Karla eligió seguir las recomendaciones):**
   - #5255: reenvío con el molde A2. La gestión quedó en `esperando_dato`.
