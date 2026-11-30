@@ -8,6 +8,11 @@
 *Lo que está abierto hoy. Quien cierre algo lo saca de aquí, y quien abra algo nuevo lo agrega. Lo más nuevo va arriba. Última actualización: 20-nov, por Martin con Claude.*
 
 ## Esperando a Karla
+- **30-nov, lote «¿dónde está mi pedido?» (últimos 7 días, 70 conversaciones):**
+  - 5 correos en «✅ Tareas de Karla»: #12751, #13243, #12252, #13173 y #13371 (J&T repartiendo o ya en México, enlace de J&T). En #13243 y #12252 no hace falta el rescate J&T que espera la JMX.
+  - **44 pedidos con cambio de etiqueta del 25-26 nov** (el mismo caso de los 10 de arriba) recibieron hoy el aviso falso de «entrega fallida». Karla le pide a Jie las guías nuevas (mensaje en esta sesión); cuando lleguen se arman los correos con el enlace de J&T.
+  - Se cerraron #12650 y #13567 (ya entregados, agradecieron).
+  - Quedan para Karla: España (#12997, #13192, #13358, #14104, #13998), Colombia (#13901), #13817, #14223 y #14334 (cambio de dirección sin «Done» de Jie), #14477 (pregunta por «AN8541»), #10656 (volvió a la bodega el 2-nov), #12813 y #13977 (sin guía), #10067, #15034 y 4 sin número de pedido.
 - **30-nov, guías nuevas de Jie (export de WhatsApp del 20 al 26-nov):** 10 correos con la guía nueva y el enlace de J&T quedaron en «✅ Tareas de Karla» para «✔ Enviar» (#12833, #12835, #12899, #12904, #13123, #13198, #13413, #13560, #13632, #13891). Todas las guías están en el aeropuerto de salida (28 al 30-nov).
   - **#9896, #12788 y #13874** recibieron el 26-nov un enlace roto (la guía de Jie no está en Shopify). Cuando vuelvan a escribir, se les manda el de J&T: JMX en yuntrack.com.
   - **#7479:** guía YT2633100705000916 (JMX101880798521). Jie cobra el reenvío. Avisarle a José Francisco por Facebook.
