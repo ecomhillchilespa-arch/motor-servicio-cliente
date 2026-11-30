@@ -2,20 +2,22 @@
 
 *Aprobadas por Martin el 27-nov, con 3 cambios: «ojos cerrados unos 30 segundos» en vez de «parpadear 5 veces» (R09 y R14, por la irritación del 17-nov), bruxismo en su versión cerrada (R07b, salud) y sin «materiales resistentes» (R12). R03 (27-nov, Martin): el plazo que se demora el 80 % desde que sale el pedido, sin el procesamiento: unos 15 días (pedidos de México del 1 al 25-oct, 1.468 entregados; el procesamiento toma 1 a 2 días).*
 
+*Karla, 30-nov: «envío gratis» sin decir el país, porque escriben de México, España, Colombia y Perú y el envío es gratis en todos.*
+
 *Se arma desde la carpeta `moldes/`, que es donde vive el texto vigente. Corregidas con Karla el 25-nov y todas pasan `scripts/revisar_redes.py`. Los motivos de cada cambio y lo que decide Martin están en `04-moldes.md`.*
 
 Cómo se usan a mano mientras no exista el motor: se copia el texto, se cambia `{nombre}` por el nombre de la persona del comentario y `{enlace del producto}` por el enlace limpio del producto del anuncio.
 
 ## R01 · Precio (AlbaMed) · comentario público
 ```
-Hola {nombre}, ¡qué gusto que te interese AlbaMed! Con mucho gusto te cuento 😊 En este enlace ves el precio y todos los detalles, y puedes hacer tu pedido con envío gratis a todo México. Cualquier duda, aquí estoy para ayudarte.
+Hola {nombre}, ¡qué gusto que te interese AlbaMed! Con mucho gusto te cuento 😊 En este enlace ves el precio y todos los detalles, y puedes hacer tu pedido con envío gratis. Cualquier duda, aquí estoy para ayudarte.
 https://alegrestiendamexico.com/products/albamed-ferula-antirronquidos
 Mariana
 ```
 
 ## R01 · Precio (VisionPure) · comentario público
 ```
-Hola {nombre}, ¡qué gusto que te interese VisionPure! Con mucho gusto te cuento 😊 En este enlace ves el precio y todos los detalles, y puedes hacer tu pedido con envío gratis a todo México. Cualquier duda, aquí estoy para ayudarte.
+Hola {nombre}, ¡qué gusto que te interese VisionPure! Con mucho gusto te cuento 😊 En este enlace ves el precio y todos los detalles, y puedes hacer tu pedido con envío gratis. Cualquier duda, aquí estoy para ayudarte.
 https://alegrestiendamexico.com/products/visionpure-spray-lutein-ojos
 Mariana
 ```
@@ -185,7 +187,7 @@ Mariana
 
 ## R13 · ¿Tienes por Mercado Libre? · comentario público
 ```
-Hola {nombre}, muchas gracias por preguntar, qué bueno que te interesa 😊 Por ahora no vendemos en Mercado Libre, solo en nuestra tienda, donde haces tu pedido con envío gratis a todo México. Apenas compras te llega a tu correo el número de tu pedido.
+Hola {nombre}, muchas gracias por preguntar, qué bueno que te interesa 😊 Por ahora no vendemos en Mercado Libre, solo en nuestra tienda, donde haces tu pedido con envío gratis. Apenas compras te llega a tu correo el número de tu pedido.
 {enlace del producto}
 Mariana
 ```
@@ -214,7 +216,7 @@ Mariana
 
 ## R16 · Etiqueta a otra persona · comentario público
 ```
-Hola {nombre}, muchas gracias por compartirlo, qué gusto que les interese 😊 En este enlace ven el precio y todos los detalles, y pueden pedirlo con envío gratis a todo México. Cualquier duda, aquí estoy para ayudarles.
+Hola {nombre}, muchas gracias por compartirlo, qué gusto que les interese 😊 En este enlace ven el precio y todos los detalles, y pueden pedirlo con envío gratis. Cualquier duda, aquí estoy para ayudarles.
 {enlace del producto}
 Mariana
 ```
