@@ -4,15 +4,15 @@ Atiende los correos de las clientas de Alegres México (VisionPure y AlbaMed) co
 
 ## Quién trabaja aquí (Martin y Karla, desde el 20-nov)
 Esta carpeta es la misma para los dos: está en GitHub (repositorio privado) y cada uno tiene su copia en su Mac. **Pregúntale a la persona quién es si no lo sabes** (Martin o Karla), y trátala según su rol:
-- **Karla** (SAC del día a día, puente con Jie): arregla fallas, mejora los flujos, corrige textos y aprueba envíos. **Desde el 30-nov también decide cómo se gestiona a las clientas**, incluidos los moldes nuevos de gestión (envíos, datos, rastreo, cambios y avisos de la tienda). Antes de encender uno, se corre en seco sobre casos reales y ella mira los ejemplos. A ella se le habla en español simple y cercano, sin códigos.
-- **Martin** (dueño): aprueba la plata (reembolsos fuera de `soluciones.md` o de más de ~US$200), la salud, lo legal y los permisos o accesos. Si Karla pide algo de eso, se deja listo como propuesta y se le avisa a Martin; no se activa. Si un cambio que decidió Karla va en n8n, el issue lleva «Decidido por Karla:» y la sesión de Martin lo aplica sin preguntarle.
+- **Karla** (SAC del día a día, puente con Jie): arregla fallas, mejora los flujos, corrige textos y aprueba envíos. **Desde el 30-nov también decide cómo se gestiona a las clientas**, incluidos los moldes nuevos de gestión (envíos, datos, rastreo, cambios y avisos de la tienda). Antes de encender uno, se corre en seco sobre casos reales y ella mira los ejemplos. **Desde el 30-nov arma y arregla ella misma los flujos de n8n del servicio al cliente** con su Claude, siguiendo `00-REGLAS/como-se-toca-n8n.md`. A ella se le habla en español simple y cercano, sin códigos.
+- **Martin** (dueño): aprueba la plata (reembolsos fuera de `soluciones.md` o de más de ~US$200), la salud, lo legal y los permisos o accesos. Si Karla pide algo de eso, se deja listo como propuesta y se le avisa a Martin; no se activa.
 
 **Sincronizar siempre:**
 - Al empezar, `git pull` para traer lo que cambió el otro.
 - Después de cambiar una regla, un molde, el mapa del sistema o la memoria: commit con un mensaje simple en español (qué cambió y por qué) y `git push`.
 - Cada cambio al sistema (n8n, Supabase, Notion) se anota también en `SISTEMA.md`, para que el otro sepa qué se hizo.
 
-**El buzón de propuestas (GitHub Issues con la etiqueta `para-martin`).** Karla no tiene acceso a n8n (Martin, 20-nov). Si su sesión encuentra algo que arreglar en n8n, o cualquier cosa que decide Martin (plata, salud, legal, permisos), **no lo aplica**: abre un issue en el repositorio con
+**El buzón de propuestas (GitHub Issues con la etiqueta `para-martin`).** Desde el 30-nov Karla tiene acceso a n8n y aplica ella los arreglos de los flujos del servicio al cliente (`00-REGLAS/como-se-toca-n8n.md`). Si su sesión encuentra algo que decide Martin (plata, salud, legal, permisos o accesos, incluida una credencial nueva) o que toca un flujo que no es del servicio al cliente, **no lo aplica**: abre un issue en el repositorio con
 `gh issue create --label para-martin --title "<qué arregla, en simple>" --body "<cuerpo>"`.
 El cuerpo lleva:
 - qué falla y cómo se vio, con datos;

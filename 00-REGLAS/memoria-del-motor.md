@@ -9,7 +9,7 @@
 **Karla decide cómo se gestiona a las clientas. Martin decide solo la plata, la salud, lo legal y los permisos** (Martin, 30-nov, al revisar los encargos de Karla: «hay varios que pudimos haberle dado el poder a Karla para decidir, quizá en los reembolsos no, pero sobre cómo gestionar con clientes sí». Confirmó: «sí, déjalo así»).
 - Karla aprueba los moldes nuevos de gestión: envíos, datos, rastreo, cambios y avisos de la tienda (como ParcelPanel).
 - Antes de encender uno, se corre en seco sobre casos reales y ella mira los ejemplos.
-- Si el cambio va en n8n, su sesión abre el issue igual, con «Decidido por Karla:» al inicio del título. La sesión de Martin lo aplica sin preguntarle y le cuenta en una línea.
+- **Desde el 30-nov, Karla arma y arregla ella misma los flujos de n8n del servicio al cliente** (Martin: «la idea es que ella vaya entrenando y haciendo ese n8n, ya enseñé mi forma de trabajar, que siga eso»; eligió darle acceso al n8n de hoy). Se sigue `00-REGLAS/como-se-toca-n8n.md`. No toca los flujos de otras áreas ni crea credenciales.
 - Siguen pasando por Martin: los reembolsos fuera de `soluciones.md` o de más de ~US$200, la salud, lo legal y los permisos o accesos.
 
 **Ningún molde se activa sin un OK a la versión final** (Martin, 17-nov, dos veces: «cualquier molde siempre debe ser aprobado»). Desde el 30-nov, ese OK lo da Karla en los moldes de gestión y Martin en los de plata, salud y legal.
