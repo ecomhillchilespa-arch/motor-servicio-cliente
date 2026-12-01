@@ -210,3 +210,9 @@ Dos números semanales que se calculan solos. Son funciones de solo lectura en S
 
 ## Cola real de clientas (28-nov)
 - Vista `ops_alegres_cola_real_v`: última fila `esperando_humano` de cada hilo de los últimos 30 días sin respuesta nuestra después, con el último texto de la clienta, `es_molde_a` y `dias_hab` (días hábiles desde su último mensaje). El tipo (pide / agradece / dato_molde_a) es una primera versión que se afina antes del 4-dic.
+
+## Acceso de Karla a n8n (30-nov)
+- Martin decidió que Karla arme los flujos del servicio al cliente con su Claude (reglas en `00-REGLAS/como-se-toca-n8n.md`).
+- La versión gratis de n8n no deja crear otro usuario que vea los flujos del dueño. Por eso su Claude entra con la llave del MCP de n8n (Configuración → Instance-level MCP → Access token).
+- El 30-nov se regeneró esa llave para pasársela a Karla. La anterior dejó de servir. Las conexiones de Claude de Martin entran por OAuth y siguieron funcionando (probado antes y después). Si algún script usaba la llave vieja, se corta: se arregla poniéndole la nueva.
+- La llave no se guarda en el repositorio, en Notion ni en correos.
