@@ -26,3 +26,5 @@ Esta es esa forma de trabajar. La sesión de Claude que toque n8n la sigue paso 
 
 ## Revisión
 En la reunión del viernes, la sesión de Martin lee lo que cambió en `SISTEMA.md` durante la semana y le cuenta a Martin en pocas líneas qué armó Karla. No es para aprobar: es para que él sepa.
+
+Además, cada versión que se guarda de un flujo del servicio al cliente y cada cambio en Supabase queda anotado solo en la «🔎 Bitácora de cambios del motor SAC» de Notion (cada hora). Si los correos aprobados dejan de salir o un flujo de Alegres falla seguido, le llega una alarma a Martin por Slack. Eso no reemplaza el paso 7: igual se anota en `SISTEMA.md` qué cambió y por qué.

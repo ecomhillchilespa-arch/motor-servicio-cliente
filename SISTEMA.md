@@ -216,3 +216,16 @@ Dos números semanales que se calculan solos. Son funciones de solo lectura en S
 - La versión gratis de n8n no deja crear otro usuario que vea los flujos del dueño. Por eso su Claude entra con la llave del MCP de n8n (Configuración → Instance-level MCP → Access token).
 - El 30-nov se regeneró esa llave para pasársela a Karla. La anterior dejó de servir. Las conexiones de Claude de Martin entran por OAuth y siguieron funcionando (probado antes y después). Si algún script usaba la llave vieja, se corta: se arregla poniéndole la nueva.
 - La llave no se guarda en el repositorio, en Notion ni en correos.
+
+## Bitácora de cambios + alarma (30-nov, Martin: «si pasa una cagada puedo ver»)
+Para que Martin vea qué cambia en el motor sin tener que mirar, y se entere solo si algo se rompe.
+- **Dónde mirar:** en Notion, «🔎 Bitácora de cambios del motor SAC», dentro de la página de Karla. Cada fila es un cambio: qué, dónde (n8n o Supabase), cuándo y qué cambió.
+- **Quién la llena:** el flujo «[SAC] Bitácora de cambios + alarma» (`AP4JCFFfTmWfLTfe`), cada hora a los :10.
+  - **n8n:** lee los flujos con la conexión «n8n API bitacora SAC (solo lectura)» (llave de solo lectura; dirección interna `localhost:5678`, porque n8n no se alcanza a sí mismo por la dirección pública). Cada versión nueva guardada de un flujo del servicio al cliente («[SAC]…» o «[ECOMHILL/ALEGRES]…», sin Lorentina ni Giuliani) queda como fila. La primera corrida solo guardó la foto inicial (97 flujos), sin filas.
+  - **Supabase:** el disparador `ops_alegres_bitacora_ddl` anota cada función, tabla, vista o disparador que se crea o cambia (tabla `ops_alegres_bitacora_cambios`). A Notion pasan los que tocan Alegres, el SAC, Karla, correos, órdenes o rastreo.
+- **La alarma (Slack, por el webhook de #suppliers):** llega solo si:
+  1. hay correos aprobados (`en_cola`) que no salen hace más de 30 minutos (WF-R2 parado), o
+  2. un flujo del servicio al cliente de Alegres falla 3 veces o más en una hora. Vigila los «[ECOMHILL/ALEGRES]», K1, K2, K3, M1, M2, el reporte R2, los KPIs, redes, datos de envío, WF-C3, la misma bitácora y los «[SAC]» nuevos desde el 30-nov.
+  Cada alarma se repite como máximo cada 6 horas (`ops_alegres_alarmas_enviadas`). Funciones: `ops_alegres_alarma_sac`, `ops_alegres_bitacora_n8n`, `ops_alegres_bitacora_pendientes`, `ops_alegres_bitacora_marcar`.
+- El flujo no guarda las corridas que salen bien (cada una pesa ~3 MB por la lista de flujos).
+- En la prueba saltó una alarma por «[SAC] WF-A Shopify -> ordenes», que falla cada 5 minutos desde el 30-oct. Es de **Lorentina Chile**: Shopify responde «tienda no disponible» (402). Por eso la alarma ahora mira solo los flujos de Alegres. Ese flujo no es del servicio al cliente de Alegres: apagarlo lo decide Martin.
