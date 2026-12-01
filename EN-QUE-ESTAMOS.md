@@ -24,8 +24,8 @@
 - **1-dic, casos viejos (Karla aprobó las propuestas):**
   - 9 correos en Tareas: #9861, #13599, #13755, y 6 que ofrecen reenvío y piden la dirección (#10078, #10700, #7138, #9943, #4861, #11731; gestiones `esperando_dato`).
   - Reenvíos para Jie (`por_enviar`): #2610, #10628, #11305, #10613 (+ #10656 del mensaje 2). El correo sale cuando Jie dé la guía.
-  - Reembolsos que hace Karla en Shopify: #10361, #6712, #12370, #10528, #11041. El correo sale cuando el reembolso aparezca en Shopify.
-  - Para Martin (riesgo legal): #10288 (carta formal) y #11041 (Canarias trata VisionPure como medicamento).
+  - Reembolsos que hace Karla en Shopify: #10361, #6712, #12370, #10528, #11041 y #10288 (Karla decidió reembolsar la carta formal y solo avisarle a Martin). El correo sale cuando el reembolso aparezca en Shopify.
+  - Para Martin: aviso de #10288 (se reembolsa) y pregunta de #11041 (Canarias trata VisionPure como medicamento: ¿seguimos vendiendo allá?).
   - Preguntar a Jie por la factura para la aduana: #10356 y #11335.
 - **30-nov, Sheet de Jie leído:** 42 «Yes» que el motor no había visto → `jie_hecho`; 7 «No» (#13597, #13643, #13358, #13504, #14471, #14479, #14334) para Karla. 19 correos de confirmación en Tareas y 24 cerrados (solo traían un dato).
 - **30-nov, lote de 8 a 30 días:** 12 correos en Tareas (2 rescates J&T, #14477, Colombia, Perú, Uruguay; estos últimos sin fecha porque no hay plazo medido para esos países). 11 cerrados (entregados después de escribir). Faltan para Jie: #14027, #13988, #13840, #13419, #13394, #13070 (guía sin confirmar). **Ojo:** algunas guías con cambio de etiqueta ya se mueven en México con otra paquetería (#13599 y #13041, en CDMX el 30-nov), así que puede que no todas necesiten guía nueva.
