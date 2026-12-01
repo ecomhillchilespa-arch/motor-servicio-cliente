@@ -199,6 +199,13 @@ https://alegrestiendamexico.com/products/visionpure-spray-lutein-ojos
 Mariana
 ```
 
+## R17 · ¿En cuánto tiempo se ve el resultado? (VisionPure) · comentario público
+*Aprobada por Karla, 1-dic. Sin plazo de resultados (sería una promesa de salud): forma de uso y la guía de 4 semanas.*
+```
+Hola {nombre}, qué gusto que ya lo estés usando 😊 El tiempo varía de una persona a otra, por eso lo más importante es la constancia. Se aplica 2 o 3 veces al día, todos los días, con los ojos cerrados, 2 rociadas sobre cada párpado, y dejas los ojos cerrados unos 30 segundos. Nuestra guía de uso está pensada para acompañarte las primeras 4 semanas.
+Mariana
+```
+
 ## R15 · Me llegó un producto diferente · comentario público
 ```
 Hola {nombre}, qué pena el mal rato, y muchas gracias por avisarnos 🙏 Ya te escribí por mensaje privado para revisar contigo lo que te llegó y resolverlo lo antes posible.

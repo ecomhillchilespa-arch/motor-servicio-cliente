@@ -36,8 +36,11 @@
 
 ## Correcciones de Karla
 *(se agregan aquí, con fecha: qué cambió y por qué)*
+- **1-dic:** aprobó sin cambios la respuesta nueva a «¿en cuánto tiempo se ve el resultado?» (VisionPure). Quedó como **R17** en `06-respuestas-vigentes.md`.
+- **1-dic (revisor):** en redes no va «buenos días» ni la hora, aunque la persona salude así.
 
 ## Registro
 | Fecha | Comentarios | Tipos | Correcciones |
 |---|---|---|---|
 | 29 y 30-nov | ~17 | precio, ubicación, uso, Dr. Harryi, no llega, no funciona, salud | 0 registradas (antes de existir esta memoria) |
+| 1-dic | 3 (VisionPure) | R02 pago contra entrega · R10 positivo · R17 tiempo de resultados (nueva) | 0 · R02 y R10 sin cambios |
