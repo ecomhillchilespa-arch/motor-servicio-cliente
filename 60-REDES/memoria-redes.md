@@ -1,0 +1,43 @@
+# Memoria de redes (lo que Karla corrige al responder comentarios)
+
+*Karla, 1-dic: «el propósito es dejar memoria en el motor y que llegue un punto en que pueda responder solo». Cada comentario que respondemos juntas queda aquí: qué preguntó, qué tipo es, qué respuesta se usó y qué corrigió Karla. Cuando un tipo lleve varias respuestas seguidas sin correcciones, se propone que salga solo (igual que la plantilla «¿dónde está mi pedido?» del correo).*
+
+## Cómo se usa
+1. Karla pega el comentario (nombre, producto o anuncio, y el texto).
+2. Claude ubica el tipo en `30-PROPUESTAS/2026-11-18-redes/06-respuestas-vigentes.md` (R01 a R16). Si no hay uno, usa una respuesta nueva de abajo o arma una.
+3. Toda respuesta pasa `scripts/revisar_redes.py comentario|privado archivo` (máximo 420 caracteres, sin dos puntos dentro de una frase, una exclamación, un emoji, firma «Mariana»).
+4. Si Karla corrige algo, se anota **en el momento** en «Correcciones de Karla», y si cambia una respuesta vigente, se cambia también en `06-respuestas-vigentes.md`.
+5. Al final de cada tanda se anota en «Registro» cuántos comentarios de cada tipo hubo.
+
+## Quién aprueba
+- **Karla** aprueba las respuestas de venta, envío, uso y quejas de pedidos (desde el 30-nov decide la gestión de clientas).
+- **Martin** aprueba las que tocan **salud** (enfermedades, operaciones, embarazo, medicamentos, respiración), lo **legal** y la **plata** (garantía, reembolsos en público).
+
+## Reglas que ya salieron de corregir comentarios
+- Tiempo de entrega antes de comprar: «una vez que sale tu pedido te llega en unos 15 días» (R03, Martin 27-nov).
+- «Envío gratis» sin nombrar el país (Karla, 30-nov).
+- Nunca prometer salud («te sirve», «cura», «100 % seguro»). Si preguntan por una condición, forma de uso y «consúltalo con tu médico o dentista».
+- Dr. Harryi: es el laboratorio que fabrica VisionPure, misma fórmula. Si viene en inglés, se le dan las instrucciones en español por privado.
+- No ocultar quejas ni preguntas de quien compró. Solo insultos y spam.
+- Al que ya compró y no le llega, siempre por privado: se le pide el correo o el número de pedido.
+
+## Respuestas nuevas (usadas el 29 y 30-nov, falta aprobarlas)
+| Tipo | Ejemplo usado | Aprueba |
+|---|---|---|
+| «¿Es solo para 60 noches / de por vida?» (AlbaMed) | «No es solo para 60 días. AlbaMed es una férula que usas todas las noches y está pensada para durar…» (Mia) | Karla |
+| ¿Respiro con la boca abierta? (AlbaMed) | «Va sobre los dientes, como un protector bucal, y no tapa la boca, así que respiras como siempre… Si tienes alguna condición para respirar, consúltalo antes con tu médico» (Rosa) | **Martin** (salud) |
+| Dientes chuecos, faltantes (AlbaMed) | «Cada boca es distinta y no queremos prometerte algo que no sabemos. Lo mejor es que se lo preguntes a tu dentista… La guía indica que no se use con dientes flojos ni con aparatos de ortodoncia» (Hugo) | **Martin** (salud) |
+| No funciona, babea, incomoda (AlbaMed) | Público tipo R09 + privado: «¿hace cuántas noches la usas y en qué posición la tienes ajustada?… empezar con el ajuste más suave» (Gaspar) | Karla |
+| Caja Dr. Harryi en inglés (VisionPure) | Público R08 + privado con instrucciones en español y pedir número de pedido (Javier) | Karla |
+| ¿Es real o estafa? Ya compró y no le piden dirección | Público R05 + privado pidiendo número de pedido (María Alejandra) | Karla |
+| Ya le llegó y pregunta por la etiqueta | R08 + forma de uso (Clean) | Karla |
+| Pedido viejo sin llegar, reenvío en curso | Público R04 + privado «ya pedimos que te envíen tus 3 AlbaMed… en cuanto tenga la guía te la mando» (Eduardo) | Karla |
+| Pendientes sin respuesta escrita todavía | tabique / desviación, tienda física, párpado o mácula, envíos a Baleares (Mallorca) | Martin (salud) / Karla (España) |
+
+## Correcciones de Karla
+*(se agregan aquí, con fecha: qué cambió y por qué)*
+
+## Registro
+| Fecha | Comentarios | Tipos | Correcciones |
+|---|---|---|---|
+| 29 y 30-nov | ~17 | precio, ubicación, uso, Dr. Harryi, no llega, no funciona, salud | 0 registradas (antes de existir esta memoria) |
