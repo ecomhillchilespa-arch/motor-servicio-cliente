@@ -1,3 +1,6 @@
+## 1-dic: rutina diaria de correos (modo PRUEBA, no se cargó nada)
+- Cola: ~519 conversaciones esperando. ~79 se cerrarían (gracias, entregadas después, ya respondidas); 66 textos armados y pasados por el revisor (63 del aviso falso de «entrega fallida» con la guía nueva de Jie, que sí se mueve, y 3 «¿cuándo llega?» de hoy); ~145 esperan a Jie (31 sin guía nueva tras el cambio de etiqueta, 72 con gestión abierta, 39 datos para el Sheet); ~230 son uno por uno (producto equivocado, vencidos, sin número de pedido, viejos). Sheet de Jie al día con el motor; las 34 filas del 30-nov siguen sin «Done».
+
 ## 30-nov: Martin revisó los encargos de Karla
 - **Karla con acceso a n8n (30-nov):** Martin le mandó la llave por WhatsApp. En su Megafulfill tiene «Bienvenida a n8n»: conectar su Claude y, para practicar, arreglar que las tareas jt: no se archivan solas. Cuando conecte, revisar que ande.
 - **Bitácora + alarma del motor (30-nov, encendida):** lo que cambie en n8n o Supabase queda solo en Notion («🔎 Bitácora de cambios del motor SAC»), y le llega una alarma a Martin por Slack si los correos aprobados no salen o un flujo de Alegres falla seguido. Detalle en `SISTEMA.md`. El 1-dic Martin pidió apagar «WF-A Shopify -> ordenes» de Lorentina Chile (fallaba cada 5 minutos desde el 30-oct): quedó apagado.
