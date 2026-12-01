@@ -15,6 +15,9 @@ Martin (20-nov): «pásale el motor de redes así ella lo puede empezar a trabaj
 3. **Corregir los 13 moldes** de `moldes/` con lo que ella sabe de las clientas. Cada uno pasa por `scripts/revisar_redes.py`.
 4. **Proponer el orden de construcción** (decisión 7). El primer paso propuesto es solo lectura: traer los comentarios de los anuncios a una lista de Notion para Karla, sin responder nada.
 
+## Horario (desde el 1-dic)
+Redes a las **8:00**, antes de los correos (la rutina de correos corre a las 9:00, `10-FLUJOS/rutina-diaria.md`). Mientras los comentarios no lleguen solos, Karla los pega en su Claude.
+
 ## Memoria de redes (desde el 1-dic)
 Cada comentario que Karla responde con Claude y cada corrección quedan en **`memoria-redes.md`**. La meta (Karla, 1-dic) es que, cuando un tipo de comentario lleve varias respuestas sin correcciones, salga solo. Leerla antes de responder cualquier comentario.
 
