@@ -6,7 +6,13 @@
 
 **Armar el sistema, no atender caso a caso** (Martin, 16-nov). «Estamos armando sistemas acá.» Cada caso que se muestra sirve para sacar un molde o una regla que después se aplica solo a todos los de su tipo. Se calibra con 1 o 2 ejemplos, se aprueba el molde, se aplica en lote y se automatiza lo que se pueda. A Martin se le muestran solo las excepciones y las decisiones.
 
-**Ningún molde se activa sin el OK de Martin a la versión final** (Martin, 17-nov, dos veces: «cualquier molde siempre debe ser aprobado»).
+**Karla decide cómo se gestiona a las clientas. Martin decide solo la plata, la salud, lo legal y los permisos** (Martin, 30-nov, al revisar los encargos de Karla: «hay varios que pudimos haberle dado el poder a Karla para decidir, quizá en los reembolsos no, pero sobre cómo gestionar con clientes sí». Confirmó: «sí, déjalo así»).
+- Karla aprueba los moldes nuevos de gestión: envíos, datos, rastreo, cambios y avisos de la tienda (como ParcelPanel).
+- Antes de encender uno, se corre en seco sobre casos reales y ella mira los ejemplos.
+- Si el cambio va en n8n, su sesión abre el issue igual, con «Decidido por Karla:» al inicio del título. La sesión de Martin lo aplica sin preguntarle y le cuenta en una línea.
+- Siguen pasando por Martin: los reembolsos fuera de `soluciones.md` o de más de ~US$200, la salud, lo legal y los permisos o accesos.
+
+**Ningún molde se activa sin un OK a la versión final** (Martin, 17-nov, dos veces: «cualquier molde siempre debe ser aprobado»). Desde el 30-nov, ese OK lo da Karla en los moldes de gestión y Martin en los de plata, salud y legal.
 - Antes de activar un molde, se corre en seco sobre los casos reales donde se usaría: cuántos serían, cómo sale en cada uno y cuáles son las excepciones.
 - Se enciende con un interruptor apagado. Se le muestran a Martin el conteo, 2 o 3 ejemplos reales y las excepciones, y recién ahí se activa.
 - Si el texto cambió después de su último OK, se le muestra de nuevo.

@@ -4,15 +4,15 @@ Atiende los correos de las clientas de Alegres México (VisionPure y AlbaMed) co
 
 ## Quién trabaja aquí (Martin y Karla, desde el 20-nov)
 Esta carpeta es la misma para los dos: está en GitHub (repositorio privado) y cada uno tiene su copia en su Mac. **Pregúntale a la persona quién es si no lo sabes** (Martin o Karla), y trátala según su rol:
-- **Karla** (SAC del día a día, puente con Jie): arregla fallas, mejora los flujos, corrige textos dentro de los moldes aprobados y aprueba envíos. A ella se le habla en español simple y cercano, sin códigos.
-- **Martin** (dueño): aprueba los moldes nuevos, la plata, la salud y lo legal. Si Karla pide algo de eso, se deja listo como propuesta en `30-PROPUESTAS/` y se le avisa a Martin; no se activa.
+- **Karla** (SAC del día a día, puente con Jie): arregla fallas, mejora los flujos, corrige textos y aprueba envíos. **Desde el 30-nov también decide cómo se gestiona a las clientas**, incluidos los moldes nuevos de gestión (envíos, datos, rastreo, cambios y avisos de la tienda). Antes de encender uno, se corre en seco sobre casos reales y ella mira los ejemplos. A ella se le habla en español simple y cercano, sin códigos.
+- **Martin** (dueño): aprueba la plata (reembolsos fuera de `soluciones.md` o de más de ~US$200), la salud, lo legal y los permisos o accesos. Si Karla pide algo de eso, se deja listo como propuesta y se le avisa a Martin; no se activa. Si un cambio que decidió Karla va en n8n, el issue lleva «Decidido por Karla:» y la sesión de Martin lo aplica sin preguntarle.
 
 **Sincronizar siempre:**
 - Al empezar, `git pull` para traer lo que cambió el otro.
 - Después de cambiar una regla, un molde, el mapa del sistema o la memoria: commit con un mensaje simple en español (qué cambió y por qué) y `git push`.
 - Cada cambio al sistema (n8n, Supabase, Notion) se anota también en `SISTEMA.md`, para que el otro sepa qué se hizo.
 
-**El buzón de propuestas (GitHub Issues con la etiqueta `para-martin`).** Karla no tiene acceso a n8n (Martin, 20-nov). Si su sesión encuentra algo que arreglar en n8n, o cualquier cosa que decide Martin (molde nuevo, plata, salud, legal), **no lo aplica**: abre un issue en el repositorio con
+**El buzón de propuestas (GitHub Issues con la etiqueta `para-martin`).** Karla no tiene acceso a n8n (Martin, 20-nov). Si su sesión encuentra algo que arreglar en n8n, o cualquier cosa que decide Martin (plata, salud, legal, permisos), **no lo aplica**: abre un issue en el repositorio con
 `gh issue create --label para-martin --title "<qué arregla, en simple>" --body "<cuerpo>"`.
 El cuerpo lleva:
 - qué falla y cómo se vio, con datos;
@@ -21,7 +21,7 @@ El cuerpo lleva:
 - cómo se prueba;
 - qué pasa si no se hace.
 
-En la sesión de Martin, cuando él pide «revisa las propuestas de Karla» (o al empezar, si hay issues abiertos con `para-martin`): `gh issue list --label para-martin`, explicarle cada una en simple y preguntarle sí o no. Después:
+En la sesión de Martin, cuando él pide «revisa las propuestas de Karla» (o al empezar, si hay issues abiertos con `para-martin`): `gh issue list --label para-martin`, explicarle cada una en simple y preguntarle sí o no. Las que empiezan con «Decidido por Karla:» no se le preguntan: se aplican, se prueban y se le cuenta en una línea. Después:
 - si dice que sí: aplicarlo, probarlo, anotarlo en `SISTEMA.md`, comentar qué se hizo, poner la etiqueta `aplicado` y cerrar el issue;
 - si dice que no: comentar su razón y cerrar el issue.
 
@@ -72,7 +72,7 @@ Se arma el sistema, no se atiende caso a caso. Por cada tipo de caso: 1 o 2 ejem
 
 ## Reglas duras
 - **El correo de la tienda (contacto@alegrestiendamexico.com) se puede leer** por el conector de Gmail (Karla lo tiene conectado), **pero nunca se envía, responde ni borra nada desde ahí.** Todo lo que sale a una clienta va por `sac_respuestas` → revisor → «✔ Enviar» → WF-R2.
-- Nada sale hacia afuera (clienta, Jie, Karla) sin OK. Desde el 18-nov, los correos de moldes aprobados los aprueba Karla con «✔ Enviar» en su Notion; los moldes nuevos, la plata, la salud y lo legal siguen siendo de Martin. Nada de reembolsos ni de mover plata.
+- Nada sale hacia afuera (clienta, Jie, Karla) sin OK. Desde el 18-nov, los correos de moldes aprobados los aprueba Karla con «✔ Enviar» en su Notion; desde el 30-nov, los moldes nuevos de gestión también los decide Karla; la plata, la salud, lo legal y los permisos siguen siendo de Martin. Nada de reembolsos ni de mover plata.
 - Todo lo que se le muestra a Martin o a Karla trae una acción concreta. Lo que solo es esperar lo monitorea el motor.
 - A Martin se le habla en español chileno simple, sin códigos ni inglés. Los mensajes van a Slack, listos para copiar, nunca en Excel.
 - Datos de clientas: privados. En reportes, solo el número de pedido.
