@@ -37,6 +37,7 @@
 ## Correcciones de Karla
 *(se agregan aquí, con fecha: qué cambió y por qué)*
 - **1-dic:** aprobó sin cambios la respuesta nueva a «¿en cuánto tiempo se ve el resultado?» (VisionPure). Quedó como **R17** en `06-respuestas-vigentes.md`.
+- **1-dic:** aprobó sin cambios **R18** («ya probé otro y no me funcionó», AlbaMed) y **R19** («¿tienda física o pago al recibir?»).
 - **1-dic (revisor):** en redes no va «buenos días» ni la hora, aunque la persona salude así.
 
 ## Registro
@@ -45,4 +46,5 @@
 | 29 y 30-nov | ~17 | precio, ubicación, uso, Dr. Harryi, no llega, no funciona, salud | 0 registradas (antes de existir esta memoria) |
 | 1-dic | 3 (VisionPure) | R02 pago contra entrega · R10 positivo · R17 tiempo de resultados (nueva) | 0 · R02 y R10 sin cambios |
 | 1-dic | 4 (VisionPure) | R06 salud (carnosidad) · R08 Dr. Harryi · R09 no le funcionó (público + privado) · R02 pagar al recibir | 0 (Karla siguió sin cambios) |
-| 1-dic | 3 (VisionPure) + 1 oculto | R05 ¿quién ya lo probó? · R16 etiqueta a otra persona · R01 precio | pendiente |
+| 1-dic | 3 (VisionPure) + 1 oculto | R05 ¿quién ya lo probó? · R16 etiqueta a otra persona · R01 precio | 0 |
+| 1-dic | 3 (AlbaMed) | R18 ya probé otro (nueva) · R05 experiencias · R19 tienda física (nueva) | 0 · las 2 nuevas aprobadas sin cambios |

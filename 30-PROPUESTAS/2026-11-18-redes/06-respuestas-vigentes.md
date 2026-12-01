@@ -206,6 +206,22 @@ Hola {nombre}, qué gusto que ya lo estés usando 😊 El tiempo varía de una p
 Mariana
 ```
 
+## R18 · Ya probé otro y no me funcionó (AlbaMed) · comentario público
+*Aprobada por Karla, 1-dic. Sin prometer que a esa persona sí le va a funcionar: lo distinto es que se ajusta.*
+```
+Hola {nombre}, muchas gracias por contarnos tu experiencia 😊 Cada boca es distinta, por eso AlbaMed es ajustable, con 25 posiciones, para que vayas encontrando la que mejor te acomoda. Las primeras 2 a 5 noches se siente, mientras uno se acostumbra. En este enlace ves el precio y todos los detalles.
+https://alegrestiendamexico.com/products/albamed-ferula-antirronquidos
+Mariana
+```
+
+## R19 · ¿Tienen tienda física o pago al recibir? · comentario público
+*Aprobada por Karla, 1-dic. Es la R02 con «no tenemos tienda física, todo es en línea».*
+```
+Hola {nombre}, muchas gracias por preguntar, qué bueno que te interesa 😊 Por ahora no tenemos tienda física ni pago al recibir, todo es en línea y te lo enviamos a tu casa con envío gratis. Puedes pagar con PayPal o Google Pay sin registrar tu tarjeta, y apenas compras te llega a tu correo el número de tu pedido.
+{enlace del producto}
+Mariana
+```
+
 ## R15 · Me llegó un producto diferente · comentario público
 ```
 Hola {nombre}, qué pena el mal rato, y muchas gracias por avisarnos 🙏 Ya te escribí por mensaje privado para revisar contigo lo que te llegó y resolverlo lo antes posible.
