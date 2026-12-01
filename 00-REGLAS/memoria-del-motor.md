@@ -62,6 +62,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **30-nov (Karla con Claude):** en el Sheet de Jie («Alegres - Address changes for Jie», Drive de contacto@) la respuesta de Jie está en la columna **«Done? (Yes/No)»**, con Yes o No, y su comentario o la guía nueva en «Jie's comment». No dice «Done». Nada la lee sola: 42 cambios que Jie ya había marcado Yes (24 al 26-nov) seguían como pendientes en el motor. **Antes de decir que algo espera a Jie, se lee el Sheet** (el conector de Drive lo baja en CSV) y se pasa cada Yes a `jie_hecho` y cada No a `jie_no_puede` con su comentario.
+
 - **30-nov (Karla con Claude):** las guías nuevas que manda Jie (reenvíos y cambios de etiqueta) no están en Shopify, porque Jie no las puede subir. El enlace de la tienda (`/apps/parcelpanel?nums=…`) dice «No se pudo encontrar la orden». Así salieron con un enlace roto #9896, #12788 y #13874 (26-nov). **Para una guía de Jie que no está en Shopify, se manda el enlace de J&T con la guía JMX** (`https://www.jtexpress.mx/trajectoryQuery?waybillNo=JMX…`, pide los últimos 4 dígitos del teléfono). La JMX sale en yuntrack.com con la guía YT. Además, cuando J&T cambia la etiqueta, la tienda le manda a la clienta un aviso falso de «entrega fallida» aunque el paquete siga en China: el 30-nov llegaron 5 reclamos por eso.
 
 - **24-nov (del motor):** 40 clientas recibieron «pedimos que cambiara de dirección» y 39 solo habían completado un dato. La gestión se llama `cambio_direccion` en los dos casos, y el flujo se encendió sin mostrarle a Martin ejemplos reales. El nombre de una gestión no dice qué pidió la clienta: antes de encender se corre en seco, se leen los casos uno por uno y se muestran ejemplos, aunque el pedido venga de otra sesión.
