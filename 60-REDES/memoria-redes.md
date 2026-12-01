@@ -20,6 +20,10 @@
 - Dr. Harryi: es el laboratorio que fabrica VisionPure, misma fórmula. Si viene en inglés, se le dan las instrucciones en español por privado.
 - No ocultar quejas ni preguntas de quien compró. Solo insultos y spam.
 - Al que ya compró y no le llega, siempre por privado: se le pide el correo o el número de pedido.
+- Si alguien escribe varios comentarios seguidos («Pagué 2», «No me llegaron», «Me estafaron»), se responde **uno solo**, el más reciente, y un privado.
+- Si compró otra persona («se la hicieron a mi esposa»), en el privado se pide el correo con el que compró esa persona.
+- Cuando una clienta cuenta en público que ya le llegó, se le agradece con R10: es la mejor respuesta a los que dicen «estafa» en el mismo hilo.
+- No se responden emojis sueltos (🤔) ni comentarios entre usuarios («Nos avisas si te funcionó»).
 
 ## Respuestas nuevas (usadas el 29 y 30-nov, falta aprobarlas)
 | Tipo | Ejemplo usado | Aprueba |
@@ -48,3 +52,4 @@
 | 1-dic | 4 (VisionPure) | R06 salud (carnosidad) · R08 Dr. Harryi · R09 no le funcionó (público + privado) · R02 pagar al recibir | 0 (Karla siguió sin cambios) |
 | 1-dic | 3 (VisionPure) + 1 oculto | R05 ¿quién ya lo probó? · R16 etiqueta a otra persona · R01 precio | 0 |
 | 1-dic | 3 (AlbaMed) | R18 ya probé otro (nueva) · R05 experiencias · R19 tienda física (nueva) | 0 · las 2 nuevas aprobadas sin cambios |
+| 1-dic | ~10 (hilo del anuncio AlbaMed de Revista Alquimia) | R05 · R10 (Isra, ya le llegó) · R04 no llega, público + privado (Marco por su esposa, Antoni, Ayde, Aby) · sin respuesta: emojis y comentarios entre usuarios | pendiente |
