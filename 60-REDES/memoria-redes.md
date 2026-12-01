@@ -38,6 +38,9 @@
 | Pedido viejo sin llegar, reenvío en curso | Público R04 + privado «ya pedimos que te envíen tus 3 AlbaMed… en cuanto tenga la guía te la mando» (Eduardo) | Karla |
 | Pendientes sin respuesta escrita todavía | tabique / desviación, tienda física, párpado o mácula, envíos a Baleares (Mallorca) | Martin (salud) / Karla (España) |
 
+## Arreglos de raíz que salieron de redes
+- **Caja Dr. Harryi (1-dic):** 4 comentarios en 2 días (Javier, Clean, Griselda, Ruth) dicen que no les llegó VisionPure, y en público parece que mandamos otro producto. Karla le pide a Jie que cada caja Dr. Harryi lleve una tarjeta en español («es VisionPure, misma fórmula» + forma de uso), y que los lotes nuevos salgan con la etiqueta VisionPure. Si Jie cobra por la tarjeta, el costo lo ve Martin. **Pendiente:** respuesta de Jie.
+
 ## Correcciones de Karla
 *(se agregan aquí, con fecha: qué cambió y por qué)*
 - **1-dic:** aprobó sin cambios la respuesta nueva a «¿en cuánto tiempo se ve el resultado?» (VisionPure). Quedó como **R17** en `06-respuestas-vigentes.md`.
@@ -52,4 +55,5 @@
 | 1-dic | 4 (VisionPure) | R06 salud (carnosidad) · R08 Dr. Harryi · R09 no le funcionó (público + privado) · R02 pagar al recibir | 0 (Karla siguió sin cambios) |
 | 1-dic | 3 (VisionPure) + 1 oculto | R05 ¿quién ya lo probó? · R16 etiqueta a otra persona · R01 precio | 0 |
 | 1-dic | 3 (AlbaMed) | R18 ya probé otro (nueva) · R05 experiencias · R19 tienda física (nueva) | 0 · las 2 nuevas aprobadas sin cambios |
-| 1-dic | ~10 (hilo del anuncio AlbaMed de Revista Alquimia) | R05 · R10 (Isra, ya le llegó) · R04 no llega, público + privado (Marco por su esposa, Antoni, Ayde, Aby) · sin respuesta: emojis y comentarios entre usuarios | pendiente |
+| 1-dic | ~10 (hilo del anuncio AlbaMed de Revista Alquimia) | R05 · R10 (Isra, ya le llegó) · R04 no llega, público + privado (Marco por su esposa, Antoni, Ayde, Aby) · sin respuesta: emojis y comentarios entre usuarios | 0 |
+| 1-dic | 4 | R01 precio AlbaMed · R05 ¿cómo sé que llega? · R14 cuántas veces al día · R08 Dr. Harryi | 0 |
