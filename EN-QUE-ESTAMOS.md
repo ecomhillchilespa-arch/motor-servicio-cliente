@@ -1,4 +1,5 @@
 ## 30-nov: Martin revisó los encargos de Karla
+- **Karla con acceso a n8n (30-nov):** Martin le mandó la llave por WhatsApp. En su Megafulfill tiene «Bienvenida a n8n»: conectar su Claude y, para practicar, arreglar que las tareas jt: no se archivan solas. Cuando conecte, revisar que ande.
 - **#7 cambio de etiqueta:** se apagaron los avisos de ParcelPanel «Excepción» e «Intento fallido». Quedan 588 pedidos con la guía vieja sin movimiento desde el 26-nov. Karla tiene en «🤝 Megafulfill» el mensaje para pedirle a Jie la lista completa. **Falta que Martin dé a la conexión de Shopify el permiso para editar envíos**, para que el motor cargue las guías sin avisar a la clienta. El issue sigue abierto.
 - **#6 salud:** Martin aprobó las 4 devoluciones totales: #8753, #11233, #10408 y **#6426** (no #3528; el monto es el mismo, $659). Hay 4 tareas en «✅ Tareas de Karla» con el texto listo: primero el reembolso en Shopify y después ✔ Enviar. Empezar por #8753. Issue cerrado.
 - **#2 molde «dato tarde»:** cerrado sin molde, porque la prueba en seco mostró que ya no servía.
