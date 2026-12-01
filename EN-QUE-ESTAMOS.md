@@ -1,3 +1,9 @@
+## 30-nov: Martin revisó los encargos de Karla
+- **#7 cambio de etiqueta:** se apagaron los avisos de ParcelPanel «Excepción» e «Intento fallido». Quedan 588 pedidos con la guía vieja sin movimiento desde el 26-nov. Karla tiene en «🤝 Megafulfill» el mensaje para pedirle a Jie la lista completa. **Falta que Martin dé a la conexión de Shopify el permiso para editar envíos**, para que el motor cargue las guías sin avisar a la clienta. El issue sigue abierto.
+- **#6 salud:** Martin aprobó las 4 devoluciones totales: #8753, #11233, #10408 y **#6426** (no #3528; el monto es el mismo, $659). Hay 4 tareas en «✅ Tareas de Karla» con el texto listo: primero el reembolso en Shopify y después ✔ Enviar. Empezar por #8753. Issue cerrado.
+- **#2 molde «dato tarde»:** cerrado sin molde, porque la prueba en seco mostró que ya no servía.
+- **#1 permisos:** solo falta que Carlos agregue a Karla como editora del Sheet.
+
 ## Cola de clientas: es del motor (reunión 27-nov, Martin: «la cola de las clientas sí pásasela al motor SAC») · vence vie 4-dic
 - **Medición inicial (28-nov, últimos 30 días, vista `ops_alegres_cola_real_v`):** 390 conversaciones sin respuesta nuestra. De esas, **227 clientas piden algo de verdad** (159 llevan más de 2 días hábiles y 127 más de 5); 114 respondieron al correo de datos faltantes (molde A: su dato va a Jie, no necesariamente una respuesta); 29 solo agradecen; 16 vienen vacías y 4 son spam.
 - La clasificación es por reglas y se validó con una muestra de 30. Falta afinar «vacío» (adjuntos) y sacar las que ya se resolvieron por otro lado (WhatsApp de Karla, reenvío ya hecho).
