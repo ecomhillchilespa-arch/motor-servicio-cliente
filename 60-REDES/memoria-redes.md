@@ -44,3 +44,5 @@
 |---|---|---|---|
 | 29 y 30-nov | ~17 | precio, ubicación, uso, Dr. Harryi, no llega, no funciona, salud | 0 registradas (antes de existir esta memoria) |
 | 1-dic | 3 (VisionPure) | R02 pago contra entrega · R10 positivo · R17 tiempo de resultados (nueva) | 0 · R02 y R10 sin cambios |
+| 1-dic | 4 (VisionPure) | R06 salud (carnosidad) · R08 Dr. Harryi · R09 no le funcionó (público + privado) · R02 pagar al recibir | 0 (Karla siguió sin cambios) |
+| 1-dic | 3 (VisionPure) + 1 oculto | R05 ¿quién ya lo probó? · R16 etiqueta a otra persona · R01 precio | pendiente |
