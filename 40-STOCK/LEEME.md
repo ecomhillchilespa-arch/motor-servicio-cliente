@@ -27,6 +27,7 @@ Martin: «Te dejo a cargo de la comunicación con ellos». Lo que explicó:
   - **Bolsas + manuales en español con nuestro logo** (los hace Kevin): 7 días + envío, unos **10 días**. Se piden con más anticipación y se llevan **aparte**. Si hay apuro, Kevin puede ir mandando lo que tenga listo.
   - **Férulas:** Martin dijo que suelen estar en stock en fábrica, pero **Kevin dijo el 2-dic que después de estas 1.000 hay que producir: 5 a 7 días, y en casos especiales 7 a 10**. Entonces, de pedido a bodega de Jie: **7 a 12 días**.
 - **Datos del 2-dic:** Jie pidió 1.000 a Kevin (600 enviadas el 2-dic, llegan el 3-dic; 400 llegan el 4-dic). Después quedan en fábrica **4.000 bolsas y 4.000 manuales**, y **0 férulas** (hay que producir). Jie dice que tenía 437 pedidos sin salir (desde el 28-nov) y que le quedarían 500 de reserva. Venta: ~95 pedidos y ~148 unidades al día.
+- **Kevin, 2-dic:** Jie todavía **no** hizo el pedido siguiente. Kevin produce **solo cuando recibe el pedido**; puede hacer **3.000 a 5.000 por semana**, según la cantidad que se le pida.
 
 ## El grupo de WeChat (desde el 19-nov)
 - Están Kevin, Jie, Martin y Karla. Sirve para la operación del stock: cuántas hay, cuándo salen, cuándo llegan.
