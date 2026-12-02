@@ -13,6 +13,17 @@
 - **Karla** aprueba las respuestas de venta, envío, uso y quejas de pedidos (desde el 30-nov decide la gestión de clientas).
 - **Martin** aprueba las que tocan **salud** (enfermedades, operaciones, embarazo, medicamentos, respiración), lo **legal** y la **plata** (garantía, reembolsos en público).
 
+## Cómo sonar como Mariana y no como robot (propuesta 2-dic, falta OK de Karla)
+Un usuario escribió en un anuncio: «cuando respondas no uses la IA, no queda cercano… la gente lo nota». Tiene razón en lo que se ve: el 2-dic se publicaron 6 respuestas **idénticas** en el mismo hilo, todas con «Hola,» sin nombre y con las mismas frases hechas.
+1. **Nunca dos respuestas iguales en el mismo anuncio.** Cada molde tiene la idea fija, pero la frase cambia. Se arman 3 o 4 versiones y se van rotando.
+2. **Siempre el nombre** de la persona («Hola Marco»). Si no se sabe, se saluda corto y natural («¡Hola!»), nunca «Hola,» solo.
+3. **Retomar algo que la persona dijo** con sus palabras («¿lo pediste hace 3 semanas?», «qué mal que llegó rota»). Es lo que más se nota humano.
+4. **Más corto en público:** 1 o 2 frases y el privado. Lo largo va al privado.
+5. **Fuera las muletillas** que se repiten en todo: «con mucho gusto te cuento 😊», «qué gusto que te interese», «de verdad 🙏». Máximo una por respuesta, y no siempre la misma.
+6. **Emoji solo a veces**, no en todas, y variado.
+7. Hablar como Karla escribe en WhatsApp: simple, cálido, sin frases de manual.
+8. A quien pregunta si es IA no se le miente: se agradece el consejo y se responde con algo concreto.
+
 ## Reglas que ya salieron de corregir comentarios
 - Tiempo de entrega antes de comprar: «una vez que sale tu pedido te llega en unos 15 días» (R03, Martin 27-nov).
 - «Envío gratis» sin nombrar el país (Karla, 30-nov).
