@@ -13,7 +13,7 @@
 - **Karla** aprueba las respuestas de venta, envío, uso y quejas de pedidos (desde el 30-nov decide la gestión de clientas).
 - **Martin** aprueba las que tocan **salud** (enfermedades, operaciones, embarazo, medicamentos, respiración), lo **legal** y la **plata** (garantía, reembolsos en público).
 
-## Cómo sonar como Mariana y no como robot (propuesta 2-dic, falta OK de Karla)
+## Cómo sonar como Mariana y no como robot (aprobado por Karla el 2-dic; vale para todo lo que se responda desde ahora)
 Un usuario escribió en un anuncio: «cuando respondas no uses la IA, no queda cercano… la gente lo nota». Tiene razón en lo que se ve: el 2-dic se publicaron 6 respuestas **idénticas** en el mismo hilo, todas con «Hola,» sin nombre y con las mismas frases hechas.
 1. **Nunca dos respuestas iguales en el mismo anuncio.** Cada molde tiene la idea fija, pero la frase cambia. Se arman 3 o 4 versiones y se van rotando.
 2. **Siempre el nombre** de la persona («Hola Marco»). Si no se sabe, se saluda corto y natural («¡Hola!»), nunca «Hola,» solo.

@@ -6,6 +6,8 @@
 
 *Se arma desde la carpeta `moldes/`, que es donde vive el texto vigente. Corregidas con Karla el 25-nov y todas pasan `scripts/revisar_redes.py`. Los motivos de cada cambio y lo que decide Martin están en `04-moldes.md`.*
 
+**Desde el 2-dic (Karla):** estos textos son la idea, no la letra. Nunca se publica la misma respuesta dos veces en el mismo anuncio: se cambia la frase, se usa el nombre, se retoma algo que dijo la persona y el público va corto. Reglas en `60-REDES/memoria-redes.md` («Cómo sonar como Mariana»).
+
 Cómo se usan a mano mientras no exista el motor: se copia el texto, se cambia `{nombre}` por el nombre de la persona del comentario y `{enlace del producto}` por el enlace limpio del producto del anuncio.
 
 ## R01 · Precio (AlbaMed) · comentario público
