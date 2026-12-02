@@ -68,3 +68,5 @@ Un usuario escribió en un anuncio: «cuando respondas no uses la IA, no queda c
 | 1-dic | 3 (AlbaMed) | R18 ya probé otro (nueva) · R05 experiencias · R19 tienda física (nueva) | 0 · las 2 nuevas aprobadas sin cambios |
 | 1-dic | ~10 (hilo del anuncio AlbaMed de Revista Alquimia) | R05 · R10 (Isra, ya le llegó) · R04 no llega, público + privado (Marco por su esposa, Antoni, Ayde, Aby) · sin respuesta: emojis y comentarios entre usuarios | 0 |
 | 1-dic | 4 | R01 precio AlbaMed · R05 ¿cómo sé que llega? · R14 cuántas veces al día · R08 Dr. Harryi | 0 |
+| 2-dic | 25 (lote desde Notion) | R04 no llega · férula rota · R05 · R02 · R08 · R06 · R11 · R12 · 4 archivados sin respuesta | 0 · después llegó el comentario «se nota que es IA» → reglas para sonar humana |
+| 2-dic | 20 (uno a uno desde Meta, ya con las reglas nuevas) | quejas de no llega buscadas por nombre (#14485, #13625, #13581, #12929, #14293, #12592, #14952) · bruxismo R07b · saliva · Amazon/ML · precio · botón de comprar no funciona | 0 · Karla: buscar por nombre antes de pedir el correo |
