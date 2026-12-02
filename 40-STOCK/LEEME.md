@@ -18,6 +18,16 @@ Por eso el riesgo de quiebre está casi todo en AlbaMed.
 ## Regla dura
 **Ni el Sheet ni Claude le sugieren a Martin pedidos ni montos a pagar.** Antes de marcarle algo como decisión, revisar lo que ya está acordado. Los pagos los hace Martin solo como última opción, y nunca se le propone pagar sin preguntarle. Los mensajes a Jie y a Kevin los mandan Martin o Karla, nunca Claude, con tono de socio que pide ayuda. Con los proveedores chinos todo se negocia: se pide cotización, nunca se encarga de entrada.
 
+## Karla a cargo de la comunicación con Kevin y Jie (Martin, 2-dic)
+Martin: «Te dejo a cargo de la comunicación con ellos». Lo que explicó:
+- **Cada 2 días Karla le pregunta a los dos:** a **Kevin** (fábrica), cuándo le hizo Jie un pedido y de cuántas piezas; a **Jie** (bodega), cuánto le queda. Así se ve si es momento de pedir stock rápido.
+- **No mezclar en el grupo las preguntas de stock con las de atención a clientas.**
+- **Tiempos:**
+  - Envío de Kevin a la bodega de Jie: 1 a 2 días hábiles.
+  - **Bolsas + manuales en español con nuestro logo** (los hace Kevin): 7 días + envío, unos **10 días**. Se piden con más anticipación y se llevan **aparte**. Si hay apuro, Kevin puede ir mandando lo que tenga listo.
+  - **Férulas:** Martin dijo que suelen estar en stock en fábrica, pero **Kevin dijo el 2-dic que después de estas 1.000 hay que producir: 5 a 7 días, y en casos especiales 7 a 10**. Entonces, de pedido a bodega de Jie: **7 a 12 días**.
+- **Datos del 2-dic:** Jie pidió 1.000 a Kevin (600 enviadas el 2-dic, llegan el 3-dic; 400 llegan el 4-dic). Después quedan en fábrica **4.000 bolsas y 4.000 manuales**, y **0 férulas** (hay que producir). Jie dice que tenía 437 pedidos sin salir (desde el 28-nov) y que le quedarían 500 de reserva. Venta: ~95 pedidos y ~148 unidades al día.
+
 ## El grupo de WeChat (desde el 19-nov)
 - Están Kevin, Jie, Martin y Karla. Sirve para la operación del stock: cuántas hay, cuándo salen, cuándo llegan.
 - **Los precios se hablan por privado**, no en el grupo.
