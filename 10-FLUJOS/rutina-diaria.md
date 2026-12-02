@@ -2,7 +2,7 @@
 
 *Karla, 1-dic: «quisiera llevarlo todo en Notion, crear las respuestas predeterminadas y aprobarlas para enviar, para crear la memoria del motor y no perder el hilo: tener todo en un solo lugar».*
 
-**Modo: PRUEBA** (en prueba no se escribe nada en Supabase ni en Notion: solo se arma el reporte para Karla. Pasa a **REAL** cuando Karla lo diga, y se cambia esta línea).
+**Modo: REAL** (desde el 2-dic, Karla: «pásala a real»). Se cargan los textos en `sac_respuestas` (K3 los sube a Notion), se cierran las conversaciones que no necesitan respuesta y se ponen al día las gestiones con Jie. Nunca se envía nada: todo sale con el «✔ Enviar» de Karla.
 
 ## Horario
 - **8:00, redes:** Karla pega los comentarios en su Claude y se responden con `60-REDES/memoria-redes.md` (todavía no llegan solos; ver issue #3 de Martin).
