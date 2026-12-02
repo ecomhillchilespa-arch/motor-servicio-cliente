@@ -68,6 +68,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **2-dic (rutina diaria):** a las clientas que recibieron el 1-dic el enlace de J&T con la guía nueva, la página no les mostraba nada y volvieron a escribir («no hay respuesta», «sigo sin ver información», algunas pidiendo reembolso). J&T muestra el pedido recién cuando lo recibe en México; ese día las guías estaban despegando de China. **Cuando se manda el enlace de J&T con un pedido que todavía no llega a México, se le dice que los avances aparecen apenas J&T lo reciba, en unos días**, y se manda cuando ya despegó, no antes.
+
 - **1-dic (Karla con Claude):** Jie también contesta con **un Excel** («tracking number.xls», columnas Order y tracking number) que Karla baja del WhatsApp. Se abre con Excel (en el PC de Karla no hay xlrd), se cruza con las gestiones `enviado` y cada guía se revisa en yuntrack antes de armar el correo. Así salieron 76 correos de guía nueva en un día. Si Jie manda 2 guías para un pedido, se usa la que se mueve.
 
 - **30-nov (Karla con Claude):** en el Sheet de Jie («Alegres - Address changes for Jie», Drive de contacto@) la respuesta de Jie está en la columna **«Done? (Yes/No)»**, con Yes o No, y su comentario o la guía nueva en «Jie's comment». No dice «Done». Nada la lee sola: 42 cambios que Jie ya había marcado Yes (24 al 26-nov) seguían como pendientes en el motor. **Antes de decir que algo espera a Jie, se lee el Sheet** (el conector de Drive lo baja en CSV) y se pasa cada Yes a `jie_hecho` y cada No a `jie_no_puede` con su comentario.

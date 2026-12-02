@@ -1,3 +1,6 @@
+## 2-dic: rutina diaria de correos (modo PRUEBA, no se cargó nada)
+- Cola: 485 esperando. ~116 se cerrarían (entregados después, viejos de más de 60 días, ya respondidos, «gracias», y 14 datos que Jie ya marcó «Yes»); 11 textos con molde pasaron el revisor y 2 propuestas para Karla (#13308 pide reembolso, #15109 quiere cambiar a la dirección del trabajo); ~160 esperan a Jie (71 con gestión abierta, 51 con cambio de etiqueta sin guía nueva, ~20 datos nuevos para el Sheet); el resto es uno por uno (76 sin número de pedido). Sheet de Jie: 30 «Yes» y 8 «No» que el motor todavía tiene abiertos. Las guías nuevas de Jie del 1-dic despegaron hoy hacia México (#12864 ya pasó la aduana).
+
 ## 1-dic: rutina diaria de correos (modo PRUEBA, no se cargó nada)
 - Cola: ~519 conversaciones esperando. ~79 se cerrarían (gracias, entregadas después, ya respondidas); 66 textos armados y pasados por el revisor (63 del aviso falso de «entrega fallida» con la guía nueva de Jie, que sí se mueve, y 3 «¿cuándo llega?» de hoy); ~145 esperan a Jie (31 sin guía nueva tras el cambio de etiqueta, 72 con gestión abierta, 39 datos para el Sheet); ~230 son uno por uno (producto equivocado, vencidos, sin número de pedido, viejos). Sheet de Jie al día con el motor; las 34 filas del 30-nov siguen sin «Done».
 
