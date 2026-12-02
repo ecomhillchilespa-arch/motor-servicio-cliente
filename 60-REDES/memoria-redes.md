@@ -39,7 +39,7 @@
 | Pendientes sin respuesta escrita todavía | tabique / desviación, tienda física, párpado o mácula, envíos a Baleares (Mallorca) | Martin (salud) / Karla (España) |
 
 ## Arreglos de raíz que salieron de redes
-- **Caja Dr. Harryi (1-dic):** 4 comentarios en 2 días (Javier, Clean, Griselda, Ruth) dicen que no les llegó VisionPure, y en público parece que mandamos otro producto. Propuesta: que cada caja Dr. Harryi lleve una tarjeta en español («es VisionPure, misma fórmula» + forma de uso) y que los lotes nuevos salgan con la etiqueta VisionPure. Como seguro tiene un cargo de Jie, **Karla decidió proponérsela primero a Martin** (1-dic). **Pendiente:** respuesta de Martin; si dice que sí, se le pide a Jie.
+- **Caja Dr. Harryi (1-dic):** 4 comentarios en 2 días (Javier, Clean, Griselda, Ruth) dicen que no les llegó VisionPure, y en público parece que mandamos otro producto. Propuesta: que cada caja Dr. Harryi lleve una tarjeta en español («es VisionPure, misma fórmula» + forma de uso) y que los lotes nuevos salgan con la etiqueta VisionPure. Como seguro tiene un cargo de Jie, **Karla decidió proponérsela primero a Martin** (1-dic). **Martin, 2-dic: «buen intento pero no sé si realmente ayude».** Queda descartado: se sigue respondiendo con R08.
 
 ## Correcciones de Karla
 *(se agregan aquí, con fecha: qué cambió y por qué)*
