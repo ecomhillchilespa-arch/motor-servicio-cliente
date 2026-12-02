@@ -70,6 +70,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **2-dic (rutina diaria):** en el Sheet de Jie había 14 filas (191 a 204) con «Yes» que no tenían gestión en el motor: se pegaron en el Sheet sin registrarlas. Así el motor no sabe que el dato ya está hecho y la conversación queda abierta. **Cada fila que se pega en el Sheet se registra como gestión `enviado`** (la rutina deja las filas listas y las registra como `por_enviar`; cuando Karla las pega, pasan a `enviado`). Además, la página de J&T no acepta los 4 dígitos del teléfono mientras J&T no recibe el paquete: el correo lo explica antes de que la clienta lo intente.
+
 - **2-dic (rutina diaria):** a las clientas que recibieron el 1-dic el enlace de J&T con la guía nueva, la página no les mostraba nada y volvieron a escribir («no hay respuesta», «sigo sin ver información», algunas pidiendo reembolso). J&T muestra el pedido recién cuando lo recibe en México; ese día las guías estaban despegando de China. **Cuando se manda el enlace de J&T con un pedido que todavía no llega a México, se le dice que los avances aparecen apenas J&T lo reciba, en unos días**, y se manda cuando ya despegó, no antes.
 
 - **1-dic (Karla con Claude):** Jie también contesta con **un Excel** («tracking number.xls», columnas Order y tracking number) que Karla baja del WhatsApp. Se abre con Excel (en el PC de Karla no hay xlrd), se cruza con las gestiones `enviado` y cada guía se revisa en yuntrack antes de armar el correo. Así salieron 76 correos de guía nueva en un día. Si Jie manda 2 guías para un pedido, se usa la que se mueve.
