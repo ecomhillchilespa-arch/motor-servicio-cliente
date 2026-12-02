@@ -64,7 +64,7 @@ Si Karla le pide a su Claude «revisa el stock», Claude hace esto:
 3. **Arma el mensaje del día para Jie o Kevin**, listo para pegar en WeChat: pedir el conteo, confirmar una llegada o pedir la fecha de los lotes que no tienen. Lo manda Karla.
 4. **Cuando Karla pega la respuesta**, Claude le dice qué campos llenar en la fila del Notion (o los llena él), y M2 la pasa al Sheet.
 
-Además, Karla pide el conteo a Jie **cada 2 días** (Martin, 30-nov: «día por medio presiones a Jie para que te diga stock»). **Si Jie no actualiza, Karla etiqueta a Martin en el grupo** y él le habla. A Karla le falta el contacto directo con Kevin Xu por WeChat: pedírselo a Martin.
+Además, Karla pide el conteo a Jie **cada 2 días** (Martin, 30-nov: «día por medio presiones a Jie para que te diga stock»). **Si Jie no actualiza, Karla etiqueta a Martin en el grupo** y él le habla. Desde el 30-nov Karla está en el grupo de WeChat con Martin, Jie y la fábrica («Liquor», que despacha a la bodega de Jie). El 2-dic la fábrica avisó ahí que mandó 600 AlbaMed que llegan a Jie el 3-dic. Lo que se acuerda en WeChat se anota en el Sheet.
 
 **A Martin se le escala solo** si:
 - hay pedidos esperando stock y van creciendo;
