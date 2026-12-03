@@ -1,3 +1,7 @@
+## 3-dic (9:00): la rutina diaria no pudo correr
+- **La conexión a Supabase estaba apagada en la sesión de la tarea programada**, así que no se leyó la cola, no se cargaron textos y no se cerró nada. Hay que volver a encenderla (menú «+» del cuadro de mensaje → Supabase) y correr la rutina a mano.
+- Sí se leyó el Sheet de Jie: **marcó «Yes» en las 18 filas que Karla pegó anoche (205 a 222)**, 6 con guía nueva (#15027, #14749, #14887, #14812, #15134 y #14820). Pasarlas a `jie_hecho` en la próxima corrida. Sin «No» nuevos.
+
 ## 3-dic: reclamo PayPal #13107 y devueltos
 - **#13107 (PayPal, $649 MXN), vencía el 3-dic 14:53 hora del Pacífico.** Tiene cambio de etiqueta del 26-nov, no hay guía nueva y no venía en el Excel de Jie. Karla respondió en PayPal (no está cancelado, ya pedimos la guía nueva) y le pidió la guía a Jie. **Cuando llegue, compartirla en el caso de PayPal.** Si en unos días no se mueve, se decide si se reembolsa.
 - Filas «pega la guía JMX»: 18 ya entregadas, archivadas. El correo de #9861 se cerró, porque se entregó el 1-dic. 5 devueltos por J&T (#11983, #12060, #12190, #12214, #12617): se le preguntó a Jie si J&T puede volver a entregarlos desde México. Después va el molde A2. Siguen con J&T #12232, #12741, #12742 (en reparto) y #12325, #12439, #12770, #12782 (con problema).
