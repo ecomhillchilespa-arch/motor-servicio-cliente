@@ -1,3 +1,10 @@
+## 2-dic (noche): Excel de Jie «tracking number2.xls» (62 guías nuevas, 61 pedidos de cambio de etiqueta)
+- Revisadas en yuntrack: todas se mueven (55 despegaron el 2-dic, 4 ya en México con J&T: #12950, #12943, #12939, #12892; 2 en el aeropuerto: #14064, #14043). #13708 trae 2 guías: se usa la que se mueve (…101775).
+- **53 correos de guía nueva cargados para Karla** (molde guía nueva J&T, todos pasaron el revisor). 3 son «DECIDE KARLA»: #13117 y #13710 pidieron cancelar, #12892 pidió devolución y mandó su CLABE.
+- **Fuera del lote, para revisar a mano:**
+  - 5 que habían mandado un dato de dirección sin gestión registrada: #13080, #13093, #13158, #13300, #14090. Antes de mandarles la guía, confirmar que el dato llegó a Jie.
+  - 3 sin correo abierto: #12853, #13625 y #13282. El mensaje para Marco (#13282) va por redes.
+
 ## 2-dic (noche): lo que Karla hizo después de la rutina
 - 18 filas pegadas en el Sheet de Jie (gestiones → `enviado`). Direcciones de 5 reenvíos mandadas a Jie (#10078, #11724, #9943, #5255, #10819 → `enviado`). #13597 sigue sin dirección correcta (Jie: envío y facturación no coinciden).
 - #12817: 2 frascos dañados (fotos) → reenvío de 2 VisionPure pedido a Jie; correo corregido en el motor.
