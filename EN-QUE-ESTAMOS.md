@@ -1,3 +1,10 @@
+## 3-dic (mediodía): rutina diaria de correos, modo REAL (esta vez con Supabase)
+- Sheet de Jie: las 18 filas «Yes» (205 a 222) pasaron a `jie_hecho`. #14579 sigue abierta (Jie espera a la paquetería).
+- **38 conversaciones cerradas** (17 solo mandaron un dato que Jie ya cargó, 14 solo agradecen o ya se entregaron, 5 vacías, 2 de agosto/octubre).
+- **26 textos en Notion**, todos pasaron el revisor: 12 con molde (#12893, #13280, #13337, #13581, #13864, #14605, #14635, #14904, #14651, #14000, #12555, #12811) y 14 para decidir (11 DECIDE KARLA: #13326, #13303, #13591, #13070, #12686, #12871, #13770, #12583, #12857, #15029 y 2 sin pedido; 2 DECIDE MARTIN: #12146 salud y la pregunta de bruxismo sin pedido).
+- **13 datos nuevos para el Sheet** (`para-sheet-jie-3dic.tsv`, gestiones `por_enviar` 417 a 429). **16 consultas para Jie** (gestiones 430 a 445): 12 con cambio de etiqueta sin guía nueva, #12857 compra doble, #12439 devuelto por teléfono, #12782 y #13638 dirección para J&T.
+- Quedan 261 sin texto, casi todas de días anteriores: ~56 con gestión abierta, 81 sin número de pedido y el resto uno por uno. Sin tocar hoy: #14832, #13496, #14090, #14925, #8374, #10596, #14410.
+
 ## 3-dic (9:00): la rutina diaria no pudo correr
 - **La conexión a Supabase estaba apagada en la sesión de la tarea programada**, así que no se leyó la cola, no se cargaron textos y no se cerró nada. Hay que volver a encenderla (menú «+» del cuadro de mensaje → Supabase) y correr la rutina a mano.
 - Sí se leyó el Sheet de Jie: **marcó «Yes» en las 18 filas que Karla pegó anoche (205 a 222)**, 6 con guía nueva (#15027, #14749, #14887, #14812, #15134 y #14820). Pasarlas a `jie_hecho` en la próxima corrida. Sin «No» nuevos.
