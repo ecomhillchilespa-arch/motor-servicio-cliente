@@ -2,6 +2,18 @@
 - **La conexión a Supabase estaba apagada en la sesión de la tarea programada**, así que no se leyó la cola, no se cargaron textos y no se cerró nada. Hay que volver a encenderla (menú «+» del cuadro de mensaje → Supabase) y correr la rutina a mano.
 - Sí se leyó el Sheet de Jie: **marcó «Yes» en las 18 filas que Karla pegó anoche (205 a 222)**, 6 con guía nueva (#15027, #14749, #14887, #14812, #15134 y #14820). Pasarlas a `jie_hecho` en la próxima corrida. Sin «No» nuevos.
 
+## 3-dic: respuestas de Jie en WhatsApp (chat exportado por Karla) pasadas al motor
+- 34 gestiones al día. **Guías nuevas:** #2610, #11305, #10613, #4562, #13713, #13578, #8686, #10410 (reenvío), #13977 (España). España con Ecoscooting: #12997, #13358. #12070: Jie mandó la prueba de entrega (fotos en el WhatsApp).
+- **Jie pide decisión o dato:**
+  - reenvíos con cargo (falló por teléfono o dirección de la clienta): #10078, #11724, #10819, #10067, #10655;
+  - dice entregado: #5255, #10628;
+  - rechazado por la clienta: #8894, #10656;
+  - #9943 (España), se devuelve desde Correos;
+  - #10356 y #11335 (aduana de España), «will be refunded directly»: aclarar quién reembolsa;
+  - los 5 devueltos vuelven a la bodega de México y J&T los entrega de nuevo con la dirección correcta (`esperando_dato`);
+  - #14583, dirección incorrecta.
+- #12951/#13070: va en camino y la dirección no se puede corregir. #13597: «el avión ya llegó». La guía «resent YT2633700703939567» es probablemente la de #12817 (confirmar). Sin respuesta todavía: #13107 (PayPal), #13874, #11726.
+
 ## 3-dic: reclamo PayPal #13107 y devueltos
 - **#13107 (PayPal, $649 MXN), vencía el 3-dic 14:53 hora del Pacífico.** Tiene cambio de etiqueta del 26-nov, no hay guía nueva y no venía en el Excel de Jie. Karla respondió en PayPal (no está cancelado, ya pedimos la guía nueva) y le pidió la guía a Jie. **Cuando llegue, compartirla en el caso de PayPal.** Si en unos días no se mueve, se decide si se reembolsa.
 - Filas «pega la guía JMX»: 18 ya entregadas, archivadas. El correo de #9861 se cerró, porque se entregó el 1-dic. 5 devueltos por J&T (#11983, #12060, #12190, #12214, #12617): se le preguntó a Jie si J&T puede volver a entregarlos desde México. Después va el molde A2. Siguen con J&T #12232, #12741, #12742 (en reparto) y #12325, #12439, #12770, #12782 (con problema).
