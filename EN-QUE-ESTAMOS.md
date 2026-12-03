@@ -1,3 +1,9 @@
+## 2-dic (noche): lo que Karla hizo después de la rutina
+- 18 filas pegadas en el Sheet de Jie (gestiones → `enviado`). Direcciones de 5 reenvíos mandadas a Jie (#10078, #11724, #9943, #5255, #10819 → `enviado`). #13597 sigue sin dirección correcta (Jie: envío y facturación no coinciden).
+- #12817: 2 frascos dañados (fotos) → reenvío de 2 VisionPure pedido a Jie; correo corregido en el motor.
+- **#13372, reclamo PayPal PP-R-JGQ-655767514 ($649 MXN), vence 11-dic 07:59 UTC: Karla decidió esperar** a que J&T lo reciba o lo entregue y responder en PayPal con la prueba. **Revisar el rastreo el 8-dic** y decidir a más tardar el 9-dic: responder con la prueba, o reembolsar si no se mueve.
+- Redes: #13282 (Marco, relabel sin guía) y Rico Flores (férula que no es AlbaMed, probable #10479, foto mandada a Jie) esperan respuesta de Jie.
+
 ## 2-dic (tarde): rutina diaria de correos, primera vez en modo REAL
 - Cola: 502 sin texto. **170 cerradas** (ya respondidas, entregadas después, más de 2 meses, solo agradecen, solo mandaron un dato que Jie ya cargó, duplicados). **28 textos en Notion** pasados por el revisor (20 con molde: guía nueva J&T, Dr. Harryi, libro digital, «¿dónde está?»; 8 «DECIDE KARLA»: #12888, #13308, #13372, #12800, #12583, #11449, #12817, #9669). Sheet de Jie: 30 «Yes» y 7 «No» pasados al motor; 14 filas (191 a 204) estaban en el Sheet sin gestión y se registraron. #11731 avisó que ya le llegó: reenvío descartado. Reenvíos con dirección lista para Jie: #10078, #11724, #9943, #5255, #10819. 18 datos nuevos para el Sheet (archivo para pegar en el chat de la rutina). Quedan ~59 con gestión abierta, ~65 con cambio de etiqueta sin guía nueva que se mueva, ~107 uno por uno sin texto todavía y 84 sin número de pedido.
 
