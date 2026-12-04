@@ -103,6 +103,24 @@ Hola {nombre}, con mucho gusto te cuento 😊 Una vez que sale tu pedido, te lle
 Mariana
 ```
 
+## R03 · ¿Cuánto tarda? · versiones vigentes desde el 3-dic (Karla cambió a «de 5 a 15 días»)
+Se rotan. Sin fecha exacta. Si ya compró y no le llega, no va este molde: es un reclamo.
+```
+Hola {nombre}, buena pregunta. Una vez que sale tu pedido, te llega de 5 a 15 días, con envío gratis. Desde que compras te mandamos a tu correo el enlace para que veas cada avance de tu paquete.
+{enlace del producto}
+Mariana
+```
+```
+Hola {nombre}, gracias por preguntar antes de comprar. Cuando tu pedido sale, tarda de 5 a 15 días en llegar a tu casa, sin costo de envío, y te vamos avisando por correo cómo va en cada paso.
+{enlace del producto}
+Mariana
+```
+```
+Hola {nombre}, te entiendo, a todos nos gusta saber cuándo llega. Una vez que sale tu pedido, te llega de 5 a 15 días, y con el enlace de rastreo que te mandamos puedes seguirlo hasta tu puerta.
+{enlace del producto}
+Mariana
+```
+
 ## R04 · Ya compré y no me llega · comentario público
 ```
 Hola {nombre}, mil disculpas por la espera, de verdad 🙏 Ya te escribí por mensaje privado para ubicar tu pedido contigo y contarte cuándo te llega. Aquí estoy para ayudarte.

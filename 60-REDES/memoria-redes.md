@@ -26,7 +26,7 @@ Un usuario escribió en un anuncio: «cuando respondas no uses la IA, no queda c
 8. A quien pregunta si es IA no se le miente: se agradece el consejo y se responde con algo concreto.
 
 ## Reglas que ya salieron de corregir comentarios
-- Tiempo de entrega antes de comprar: «una vez que sale tu pedido te llega en unos 15 días» (R03, Martin 27-nov).
+- Tiempo de entrega antes de comprar: «una vez que sale tu pedido te llega **de 5 a 15 días**» (R03, Martin 27-nov «unos 15 días»; Karla lo cambió a «de 5 a 15 días» el 3-dic). Sin fecha exacta.
 - «Envío gratis» sin nombrar el país (Karla, 30-nov).
 - Nunca prometer salud («te sirve», «cura», «100 % seguro»). Si preguntan por una condición, forma de uso y «consúltalo con tu médico o dentista».
 - Dr. Harryi: es el laboratorio que fabrica VisionPure, misma fórmula. Si viene en inglés, se le dan las instrucciones en español por privado.
@@ -61,6 +61,7 @@ Un usuario escribió en un anuncio: «cuando respondas no uses la IA, no queda c
 - **1-dic:** aprobó sin cambios la respuesta nueva a «¿en cuánto tiempo se ve el resultado?» (VisionPure). Quedó como **R17** en `06-respuestas-vigentes.md`.
 - **1-dic:** aprobó sin cambios **R18** («ya probé otro y no me funcionó», AlbaMed) y **R19** («¿tienda física o pago al recibir?»).
 - **1-dic (revisor):** en redes no va «buenos días» ni la hora, aunque la persona salude así.
+- **3-dic (calibrando «precio / información»):** «más empático pero con mejores palabras». Los textos cortos y secos («te dejo aquí el precio…») le sonaron fríos. Lo que va: agradecer el interés («gracias por tu interés en…»), un detalle concreto del producto (AlbaMed «se adapta a tu boca, con 25 niveles de ajuste»), «sin costo de envío» en vez de «envío gratis» suelto, y cerrar ofreciendo acompañar («con gusto te acompaño en tu compra»). Sin volver a las muletillas repetidas.
 
 ## Registro
 | Fecha | Comentarios | Tipos | Correcciones |
