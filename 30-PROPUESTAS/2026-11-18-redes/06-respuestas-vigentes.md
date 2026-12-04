@@ -249,6 +249,40 @@ Hola {nombre}, gracias por contarlo, y qué pena que todavía no hayas notado el
 Mariana
 ```
 
+## R09 · No me funcionó · versiones vigentes desde el 3-dic (aprobadas por Karla sin cambios)
+No se discute en público ni se promete nada; se lleva al privado. Si en el privado pide dinero, cuenta molestias de salud o le llegó roto, pasa a Karla (salud: Martin).
+VisionPure (público y privado):
+```
+Hola {nombre}, gracias por contarnos cómo te fue, nos importa mucho. Te escribí por privado para revisar contigo cómo lo estás usando y ver qué podemos ajustar.
+Mariana
+```
+```
+Hola {nombre}, gracias por tu sinceridad, y qué pena que todavía no notes el cambio.
+
+Queremos ayudarte a sacarle provecho. ¿Me cuentas cómo lo estás aplicando y desde hace cuánto? Lo que mejor resulta es así. Con los ojos cerrados, 2 rociadas sobre cada párpado a unos 10 cm, y dejar los ojos cerrados unos 30 segundos hasta que se seque. Se usa 2 o 3 veces al día, todos los días, porque la constancia es lo más importante.
+
+Con lo que me cuentes vemos juntas el siguiente paso.
+Mariana
+```
+AlbaMed (público y privado):
+```
+Hola {nombre}, gracias por decirnos, y lamento que no te haya ido como esperabas. Te escribí por privado para ayudarte a ajustarla, porque muchas veces el cambio está en encontrar el nivel adecuado.
+Mariana
+```
+```
+Hola {nombre}, gracias por contarnos, y una disculpa por el mal rato.
+
+Para ayudarte, ¿me cuentas cuántas noches la has usado y en qué nivel la tienes? Lo que mejor resulta es empezar con el nivel más suave e ir subiendo uno a la vez, esperando dos o tres noches entre cada cambio, hasta que dejes de roncar y amanezcas cómodo.
+
+Con lo que me cuentes vemos juntos el siguiente paso.
+Mariana
+```
+Comentario corto y enojado («no sirve, no lo compren»):
+```
+Hola {nombre}, lamento que no te haya funcionado como esperabas, y gracias por decirlo. Me encantaría ayudarte, escríbeme por privado y lo revisamos juntas.
+Mariana
+```
+
 ## R10 · Comentario positivo · comentario público
 ```
 Hola {nombre}, ¡qué alegría leerte! Muchas gracias por tomarte el tiempo de contarlo, nos hace el día 💛
