@@ -4,7 +4,7 @@
 - **#13446 (libro digital) no se cargó:** el revisor da un error falso porque el enlace del libro dice «4-Semanas» y la clienta también lo escribió. Hay que ajustar el revisor para que no mire los enlaces.
 - 21 gestiones nuevas para Jie (451 a 471): 9 datos para el Sheet (`para-sheet-jie-4dic.tsv`), 9 cambios de etiqueta sin guía nueva (#13499 y #13221 urgentes), #9896 (reenvío sin movimiento desde el 24-nov), #10596 (reenvío a la dirección vieja) y #12040 (devuelto a CDMX). #12857/#12858: el cliente quiere los dos.
 - Redes: 14 comentarios abiertos → 4 con molde listos, 7 propuestas (2 DECIDE MARTIN, de salud) y 3 archivados solos.
-- **No se avanzó el atraso viejo** (unos 250 sin texto, 80 sin número de pedido): queda para la próxima corrida, 60 por día.
+- **No se avanzó el atraso viejo** (unos 250 sin texto, 80 sin número de pedido): queda para la próxima corrida, 60 por día. **Hecho a mano el 4-dic (Karla con Claude):** de las 60 más viejas, 49 se cerraron (spam, vendedores, phishing, «gracias» y vacíos de pedidos entregados) y 11 quedaron en Notion: 8 libro digital de octubre, Mario (zeaxantina, DECIDE), 1 BUSCAR EN SHOPIFY y #8101 (QuietLab, DECIDE). Quedan 214 sin texto. La rutina ahora hace el atraso antes de redes y Jie.
 - La página de rastreo de la tienda (ParcelPanel) no carga desde este PC, así que los enlaces de España y Uruguay no se pudieron revisar: Karla los abre antes de enviar. iMile pide un captcha.
 
 ## 3-dic (mediodía): rutina diaria de correos, modo REAL (esta vez con Supabase)
