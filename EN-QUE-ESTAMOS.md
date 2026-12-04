@@ -1,3 +1,12 @@
+## 4-dic (9:00): rutina diaria de correos, modo REAL
+- Ayer Karla mandó 25 correos y solo cambió la hora del saludo en 1 (#14000). El Sheet de Jie no cambió desde el 3-dic: **las gestiones 417 a 450 de ayer siguen `por_enviar`** (13 filas del Sheet y 16 consultas). Si Karla ya las mandó, hay que pasarlas a `enviado`.
+- **55 conversaciones nuevas:** 8 cerradas (6 agradecen, 2 vacías). **2 salieron solas** («¿dónde está?» con guía J&T en México: #13728, #14118). **25 textos en Notion**: con molde #12555 (rescate J&T), #13620 y #12973 (Uruguay), #13670, #14785 y #14853 (España), #15027, #15107, #14655, #14905 y #15405 (guía que todavía no despega), #13112; DECIDE KARLA #14019, #13810, #13578, #13499, #13221, #12040, #10596, #12544, #15430, #14004, #12583 y Celeste Vidal (sin pedido, no enviar hasta encontrar su pago); DECIDE MARTIN la pregunta de marcado CE de AlbaMed (#2017).
+- **#13446 (libro digital) no se cargó:** el revisor da un error falso porque el enlace del libro dice «4-Semanas» y la clienta también lo escribió. Hay que ajustar el revisor para que no mire los enlaces.
+- 21 gestiones nuevas para Jie (451 a 471): 9 datos para el Sheet (`para-sheet-jie-4dic.tsv`), 9 cambios de etiqueta sin guía nueva (#13499 y #13221 urgentes), #9896 (reenvío sin movimiento desde el 24-nov), #10596 (reenvío a la dirección vieja) y #12040 (devuelto a CDMX). #12857/#12858: el cliente quiere los dos.
+- Redes: 14 comentarios abiertos → 4 con molde listos, 7 propuestas (2 DECIDE MARTIN, de salud) y 3 archivados solos.
+- **No se avanzó el atraso viejo** (unos 250 sin texto, 80 sin número de pedido): queda para la próxima corrida, 60 por día.
+- La página de rastreo de la tienda (ParcelPanel) no carga desde este PC, así que los enlaces de España y Uruguay no se pudieron revisar: Karla los abre antes de enviar. iMile pide un captcha.
+
 ## 3-dic (mediodía): rutina diaria de correos, modo REAL (esta vez con Supabase)
 - Sheet de Jie: las 18 filas «Yes» (205 a 222) pasaron a `jie_hecho`. #14579 sigue abierta (Jie espera a la paquetería).
 - **38 conversaciones cerradas** (17 solo mandaron un dato que Jie ya cargó, 14 solo agradecen o ya se entregaron, 5 vacías, 2 de agosto/octubre).
