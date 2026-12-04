@@ -9,7 +9,10 @@
 
 Un texto **sale solo** únicamente si cumple **todo** esto. Si falla una sola condición, va a Notion como siempre:
 1. El molde es uno de estos: **«¿dónde está?»** (con guía que se mueve), **guía nueva de J&T**, **etiqueta Dr. Harryi** o **libro digital**.
-2. El pedido es de **México** (`ops_alegres_datos_envio.pais`).
+2. **Cualquier país** (Karla, 3-dic: «también los que no sean de México, siempre y cuando se ajusten al molde y a las condiciones»), con las reglas de cada país:
+   - **México:** guía de Jie que no está en Shopify → enlace de J&T con la JMX; guía en Shopify → enlace de la tienda.
+   - **Colombia, Perú, Uruguay y España:** solo el enlace de la tienda (`/apps/parcelpanel?nums=GUIA`), nunca J&T ni nada de los 4 dígitos del teléfono. **Sin fecha** si no hay plazo medido para ese país. La guía tiene que verse en ese enlace con movimientos; si no, va a Notion.
+   - El saludo por país lo pone `ops_alegres_saludo_pais`.
 3. En el último correo de la clienta **no** hay pedido de reembolso, devolución o cancelación, ni pregunta de salud, ni cambio de dirección, ni enojo fuerte («estafa», «fraude», Profeco, abogado). Ante la duda, va a Notion.
 4. El nombre es de una persona (no «BBVA», ni empresas, ni apodos).
 5. **Guía nueva:** la guía ya **despegó** (en yuntrack dice «International flight has departed» o algo posterior) y el texto trae el párrafo de que J&T muestra los avances cuando lo recibe en México. Si la guía todavía está en bodega o en el aeropuerto, va a Notion o espera al día siguiente.

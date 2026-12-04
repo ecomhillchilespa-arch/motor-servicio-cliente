@@ -37,7 +37,7 @@
 - Cuando un tipo se repite, Claude propone un molde con 2 o 3 ejemplos reales; Karla corrige hasta que quede bien, lo aprueba y se guarda. La meta es que el motor le deje solo los casos complicados.
 - **Redes se trabaja por estado, no comentario por comentario.** Al empezar (de media hora a una hora), Claude dice qué tipos tiene cubiertos y con cuántas correcciones, y ofrece mostrar 3 ejemplos de lo que respondería. Karla corrige, y lo aprobado se guarda como molde y se aplica al resto.
 
-**Los 4 moldes más usados salen solos** (Karla, 3-dic, después de la prueba en seco: «Sí, enciéndelo»). Son «¿dónde está?», guía nueva de J&T (solo si ya despegó), etiqueta Dr. Harryi y libro digital, para pedidos de México y sin reembolso, cancelación, salud, cambio de dirección ni enojo fuerte. Las condiciones exactas están en `10-FLUJOS/rutina-diaria.md`, en «Envío solo». La rutina los encola con `origen_envio = 'auto'` y los lista en el reporte. Si Karla corrige uno, ese molde vuelve a pasar por Notion.
+**Los 4 moldes más usados salen solos** (Karla, 3-dic, después de la prueba en seco: «Sí, enciéndelo»). Son «¿dónde está?», guía nueva de J&T (solo si ya despegó), etiqueta Dr. Harryi y libro digital, para pedidos de cualquier país (Karla amplió a todos los países el mismo 3-dic, cada uno con sus reglas de enlace y fecha) y sin reembolso, cancelación, salud, cambio de dirección ni enojo fuerte. Las condiciones exactas están en `10-FLUJOS/rutina-diaria.md`, en «Envío solo». La rutina los encola con `origen_envio = 'auto'` y los lista en el reporte. Si Karla corrige uno, ese molde vuelve a pasar por Notion.
 
 ## Karla y su Notion
 
