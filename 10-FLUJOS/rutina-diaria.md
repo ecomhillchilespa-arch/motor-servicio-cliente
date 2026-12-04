@@ -2,7 +2,32 @@
 
 *Karla, 1-dic: «quisiera llevarlo todo en Notion, crear las respuestas predeterminadas y aprobarlas para enviar, para crear la memoria del motor y no perder el hilo: tener todo en un solo lugar».*
 
-**Modo: REAL** (desde el 2-dic, Karla: «pásala a real»). Se cargan los textos en `sac_respuestas` (K3 los sube a Notion), se cierran las conversaciones que no necesitan respuesta y se ponen al día las gestiones con Jie. Nunca se envía nada: todo sale con el «✔ Enviar» de Karla.
+**Modo: REAL** (desde el 2-dic, Karla: «pásala a real»). Se cargan los textos en `sac_respuestas` (K3 los sube a Notion), se cierran las conversaciones que no necesitan respuesta y se ponen al día las gestiones con Jie. Todo sale con el «✔ Enviar» de Karla, **salvo los 4 moldes de «Envío solo» (abajo), que desde el 3-dic Karla encendió para que salgan sin su marca.**
+
+## Envío solo (Karla, 3-dic: «Sí, enciéndelo»)
+*Prueba en seco del 3-dic: del 30-nov al 3-dic Karla mandó unos 157 correos de estos moldes y solo cambió el texto de 1. Pero el 23 % de los que recibieron una guía nueva volvió a escribir, sobre todo los del 1-dic, porque se mandó antes de que la guía despegara.*
+
+Un texto **sale solo** únicamente si cumple **todo** esto. Si falla una sola condición, va a Notion como siempre:
+1. El molde es uno de estos: **«¿dónde está?»** (con guía que se mueve), **guía nueva de J&T**, **etiqueta Dr. Harryi** o **libro digital**.
+2. El pedido es de **México** (`ops_alegres_datos_envio.pais`).
+3. En el último correo de la clienta **no** hay pedido de reembolso, devolución o cancelación, ni pregunta de salud, ni cambio de dirección, ni enojo fuerte («estafa», «fraude», Profeco, abogado). Ante la duda, va a Notion.
+4. El nombre es de una persona (no «BBVA», ni empresas, ni apodos).
+5. **Guía nueva:** la guía ya **despegó** (en yuntrack dice «International flight has departed» o algo posterior) y el texto trae el párrafo de que J&T muestra los avances cuando lo recibe en México. Si la guía todavía está en bodega o en el aeropuerto, va a Notion o espera al día siguiente.
+6. No hay otra gestión abierta con Jie para ese pedido, y nadie le respondió después de su último mensaje.
+7. Pasa `scripts/revisar_borrador.py` y `ops_alegres_revisor(texto)` sin errores.
+
+**Cómo se encola** (en vez de dejarlo para Notion), con el mismo saludo por país que usa K1:
+```sql
+update sac_respuestas set
+  texto_para_karla = :texto,
+  para_karla_nota = 'SALIÓ SOLO (molde ' || :molde || ', 3-dic). ' || :nota,
+  para_karla_at = now(),
+  texto_enviado = ops_alegres_saludo_pais(:texto, ops_alegres_pais(:pedido)),
+  mensaje_id = :ultimo_mensaje_de_la_clienta,
+  estado = 'en_cola', origen_envio = 'auto', editado_bool = false, updated_at = now()
+where id = :id and estado = 'esperando_humano' and ops_alegres_revisor(:texto) is null;
+```
+WF-R2 lo manda en menos de 3 minutos. **En el reporte** se listan aparte los números de pedido que salieron solos, por molde, para que Karla los revise. Si Karla corrige algo de un molde que salió solo, ese molde vuelve a pasar por Notion hasta que ella diga otra cosa.
 
 ## Horario
 - **8:00, redes:** Karla pega los comentarios en su Claude y se responden con `60-REDES/memoria-redes.md` (todavía no llegan solos; ver issue #3 de Martin).

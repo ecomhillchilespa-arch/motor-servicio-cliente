@@ -13,7 +13,7 @@
 | 4a | Dónde está mi pedido | Supabase `ops_alegres_plantilla_rpc` (plantilla de Mariana, sin IA) | ✅ alta | la única que sale sola. Aprobada por Martin |
 | 4b | Todo lo demás | n8n «WF-R1» `rcQyVDE8i8IzkNJz`, nodo «Redactar IA» (Haiku) con el guion de `sac_bot_guiones` | 🟡 en prueba (16-nov) | desde hoy usa los guiones del motor (19 motivos). Antes usaba los de Lorentina |
 | 5 | Freno de voz | Supabase trigger `ops_alegres_frenar_envio` → `ops_alegres_revisor` | ✅ alta | devuelve a revisión todo lo que rompe una regla. Copia del revisor de Python |
-| 6 | Aprobación | Martin en esta sesión → `sac_respuestas.estado = en_cola` | ✅ | hoy caso por caso; la meta es aprobar por molde |
+| 6 | Aprobación | Martin en esta sesión → `sac_respuestas.estado = en_cola` | ✅ | hoy caso por caso; la meta es aprobar por molde. **3-dic:** la rutina diaria encola sola 4 moldes (`origen_envio = 'auto'`, con `ops_alegres_revisor` y `ops_alegres_saludo_pais`) según «Envío solo» de `10-FLUJOS/rutina-diaria.md`; lo demás sigue con el «✔ Enviar» de Karla (K1) |
 | 7 | Envío | n8n «WF-R2 Alegres» `I7URIzqkTJWqnQ07`, cada 3 min | ✅ alta | |
 | 8 | Respuestas hechas a mano en Gmail | n8n «WF-E2 Alegres» `nfUaNZmA64KVIqP2` | ✅ | las concilia solas |
 | 9 | Gestiones con Jie | tabla `ops_alegres_gestiones_jie` + tarea del Mac «mensaje-diario-jie» (19:30) = puente del WhatsApp | 🟡 | el servidor de n8n no puede leer el WhatsApp (es personal, solo la base del Mac). La tarea marca jie_hecho / jie_no_puede. Desde el 16-nov ya NO escribe correos a clientas |
