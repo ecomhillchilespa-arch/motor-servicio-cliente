@@ -71,6 +71,24 @@ Hola {nombre}, muchas gracias por preguntar, qué bueno que te interesa 😊 Por
 Mariana
 ```
 
+## R02 · Pago al recibir · versiones vigentes desde el 3-dic (aprobadas por Karla sin cambios)
+Se rotan. La idea fija: no hay pago al recibir (ni OXXO), PayPal o Google Pay es seguro y no hay que registrar la tarjeta, y le avisamos de su pedido en cada paso.
+```
+Hola {nombre}, gracias por tu interés. Por ahora no manejamos pago al recibir, pero puedes pagar de forma segura con PayPal o Google Pay, sin necesidad de registrar tu tarjeta. En cuanto compras, te llega a tu correo el número de pedido y después el enlace para seguir tu paquete.
+{enlace del producto}
+Mariana
+```
+```
+Hola {nombre}, entiendo que prefieras pagar al recibirla. Por ahora no tenemos esa opción, pero con PayPal tu compra queda protegida, y te mantenemos al tanto de tu pedido desde que sale hasta que llega a tu casa, con envío gratis.
+{enlace del producto}
+Mariana
+```
+```
+Hola {nombre}, es muy válido querer pagar al recibir. Por el momento no tenemos esa opción ni pago en OXXO, pero puedes usar PayPal, que protege tu compra. Si quieres, escríbeme por privado y te acompaño paso a paso.
+{enlace del producto}
+Mariana
+```
+
 ## R02b · ¿Cómo se paga? · comentario público
 ```
 Hola {nombre}, con mucho gusto te cuento 😊 Puedes pagar con tarjeta Visa, Mastercard o American Express, con PayPal, con Shop Pay o con Google Pay. Si prefieres no registrar tu tarjeta, PayPal o Google Pay son lo más cómodo. El método lo eliges al final de tu compra.
