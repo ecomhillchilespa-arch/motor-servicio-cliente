@@ -272,6 +272,34 @@ https://alegrestiendamexico.com/products/visionpure-spray-lutein-ojos
 Mariana
 ```
 
+## R20 · ¿Cómo se usa? · versiones vigentes desde el 3-dic (aprobadas por Karla sin cambios)
+En AlbaMed se dice «nivel». Si cuenta dolor de mandíbula o de encías, es salud: lo decide Martin.
+AlbaMed, ya compró y pregunta cómo se ajusta (público y privado):
+```
+Hola {nombre}, qué bueno que ya tienes tu AlbaMed. Te escribí por privado con los pasos para colocarla y ajustarla a tu medida.
+Mariana
+```
+```
+Hola {nombre}, te cuento cómo usarla.
+
+Se coloca sobre los dientes, como un protector bucal, justo antes de dormir. Empieza con el nivel más suave. Cada mañana fíjate cómo amaneciste. Si sigues roncando pero estás cómodo, sube un nivel y espera dos o tres noches antes de volver a subir. Cuando ya no ronques y amanezcas cómodo, ese es tu nivel.
+
+Si te aprieta o te molesta la mandíbula, bájala un nivel esa noche. Por la mañana lávala con agua fría o tibia y el cepillo, nunca con agua hirviendo.
+
+Cualquier duda me escribes por aquí.
+Mariana
+```
+AlbaMed, saliva:
+```
+Hola {nombre}, es normal las primeras noches, mientras tu boca se acostumbra, y después disminuye. Te ayuda dormir de lado y poner una toalla sobre la almohada esos primeros días. Si ya pasó una semana y sigue igual, escríbeme por privado y lo vemos juntas.
+Mariana
+```
+VisionPure, cómo se aplica:
+```
+Hola {nombre}, con gusto te explico. Con los ojos cerrados, aplica 2 rociadas sobre cada párpado a unos 10 cm, y deja los ojos cerrados unos 30 segundos hasta que se seque. Úsalo 2 o 3 veces al día, todos los días, porque la constancia es lo que más ayuda.
+Mariana
+```
+
 ## R17 · ¿En cuánto tiempo se ve el resultado? (VisionPure) · comentario público
 *Aprobada por Karla, 1-dic. Sin plazo de resultados (sería una promesa de salud): forma de uso y la guía de 4 semanas.*
 ```
