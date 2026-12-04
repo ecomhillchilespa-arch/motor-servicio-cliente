@@ -9,6 +9,11 @@
 - **La conexión a Supabase estaba apagada en la sesión de la tarea programada**, así que no se leyó la cola, no se cargaron textos y no se cerró nada. Hay que volver a encenderla (menú «+» del cuadro de mensaje → Supabase) y correr la rutina a mano.
 - Sí se leyó el Sheet de Jie: **marcó «Yes» en las 18 filas que Karla pegó anoche (205 a 222)**, 6 con guía nueva (#15027, #14749, #14887, #14812, #15134 y #14820). Pasarlas a `jie_hecho` en la próxima corrida. Sin «No» nuevos.
 
+## 3-dic: de dónde salen los «cambios de dirección» (pregunta de Martin)
+- Desde el 15-nov hubo 221 gestiones `cambio_direccion` y 36 `dato_de_clienta`. **190 de las 221 (86 %) y 31 de las 36 llegaron después de nuestro correo de datos faltantes (molde A)**: la mayoría no son clientas que cambian de dirección, sino que responden lo que les pedimos.
+- El molde A salió 467 veces desde el 18-nov (168 en los últimos 7 días, contra 830 pedidos). Lo que más falta es el **teléfono**: en 225 correos es lo único que falta y en otros 116 falta junto con la colonia.
+- **Arreglo de raíz propuesto:** que el checkout de Shopify pida el teléfono (y la colonia) como obligatorios. Bajaría a menos de la mitad los correos, las filas para Jie y los cambios de etiqueta. Es una configuración de la tienda: se le propone a Martin.
+
 ## 3-dic: respuestas de Jie en WhatsApp (chat exportado por Karla) pasadas al motor
 - 34 gestiones al día. **Guías nuevas:** #2610, #11305, #10613, #4562, #13713, #13578, #8686, #10410 (reenvío), #13977 (España). España con Ecoscooting: #12997, #13358. #12070: Jie mandó la prueba de entrega (fotos en el WhatsApp).
 - **Jie pide decisión o dato:**
