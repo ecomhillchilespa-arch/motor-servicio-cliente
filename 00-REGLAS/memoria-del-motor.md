@@ -79,6 +79,10 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **4-dic (Karla con Claude, respuestas de Jie):** dos correos prometieron cosas que Jie no reconoce.
+  - **Cada AlbaMed trae su estuche y su cepillo dentro de la caja** (Jie, 4-dic; desde el 18-nov no van aparte y Jie devolvió lo cobrado de más). Si una clienta dice que solo le llegaron las férulas, **primero se le pide que revise dentro de cada caja**, antes de pedirle algo a Jie (#12871).
+  - **El regalo de una promoción del anuncio («3 por el precio de 2») no aparece en el pedido de Shopify**, así que Jie despacha solo lo que dice el pedido (#13770). No falta nada por su lado: se le explica que es la promo y se le pide el envío. **Arreglo de raíz pendiente:** que la oferta de la tienda agregue la unidad de regalo al pedido, o corregir el anuncio.
+
 - **2-dic (rutina diaria):** en el Sheet de Jie había 14 filas (191 a 204) con «Yes» que no tenían gestión en el motor: se pegaron en el Sheet sin registrarlas. Así el motor no sabe que el dato ya está hecho y la conversación queda abierta. **Cada fila que se pega en el Sheet se registra como gestión `enviado`** (la rutina deja las filas listas y las registra como `por_enviar`; cuando Karla las pega, pasan a `enviado`). Además, la página de J&T no acepta los 4 dígitos del teléfono mientras J&T no recibe el paquete: el correo lo explica antes de que la clienta lo intente.
 
 - **2-dic (rutina diaria):** a las clientas que recibieron el 1-dic el enlace de J&T con la guía nueva, la página no les mostraba nada y volvieron a escribir («no hay respuesta», «sigo sin ver información», algunas pidiendo reembolso). J&T muestra el pedido recién cuando lo recibe en México; ese día las guías estaban despegando de China. **Cuando se manda el enlace de J&T con un pedido que todavía no llega a México, se le dice que los avances aparecen apenas J&T lo reciba, en unos días**, y se manda cuando ya despegó, no antes.
