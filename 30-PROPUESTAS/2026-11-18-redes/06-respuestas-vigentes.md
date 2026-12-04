@@ -154,6 +154,24 @@ Hola {nombre}, es muy normal preguntarlo antes de comprar por internet 😊 En l
 Mariana
 ```
 
+## R05 · ¿Es confiable? ¿Alguien ya lo compró? · versiones vigentes desde el 3-dic (aprobadas por Karla sin cambios)
+Se rotan. No se promete que funcione. Si la persona cuenta que ya compró y no le llegó, no va este molde: es un reclamo y pasa a Karla.
+```
+Hola {nombre}, es muy válido preguntarlo antes de comprar por internet. Somos Alegres Tienda México y enviamos a todo el país. En la página puedes leer las opiniones de quienes ya lo usan, y al comprar te llega a tu correo el número de pedido y el enlace para seguir tu paquete.
+{enlace del producto}
+Mariana
+```
+```
+Hola {nombre}, gracias por la confianza de preguntarnos. En la página encuentras las opiniones de personas que ya la usan. Además, puedes pagar con PayPal, que protege tu compra, y te avisamos de tu pedido desde que sale hasta que llega a tu casa.
+{enlace del producto}
+Mariana
+```
+```
+Hola {nombre}, entiendo la duda, hoy hay que cuidarse mucho al comprar por internet. Nuestra única tienda es alegrestiendamexico.com, y desde que compras te acompañamos con tu número de pedido y el enlace de rastreo. Cualquier duda me escribes por privado.
+{enlace del producto}
+Mariana
+```
+
 ## R06 · Pregunta de salud (VisionPure) · comentario público
 ```
 Hola {nombre}, muchas gracias por tu pregunta, con gusto te cuento 😊 VisionPure es un spray de luteína que va por fuera, sobre el párpado cerrado, nunca directo al ojo. Es un producto de cuidado diario y no reemplaza el tratamiento que ya tengas indicado. En este enlace ves la fórmula completa y cómo se usa.
