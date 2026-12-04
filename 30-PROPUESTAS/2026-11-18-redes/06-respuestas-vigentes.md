@@ -24,6 +24,24 @@ https://alegrestiendamexico.com/products/visionpure-spray-lutein-ojos
 Mariana
 ```
 
+## R01 · Precio / información · versiones vigentes desde el 3-dic (Karla: «más empático pero con mejores palabras»)
+Se rotan, nunca dos iguales en el mismo anuncio. La idea fija: agradecer el interés, dar un detalle concreto del producto, el enlace y el envío sin costo.
+```
+Hola {nombre}, gracias por tu interés en VisionPure. Aquí encuentras el precio y todos los detalles, y te lo enviamos hasta tu casa sin costo de envío.
+https://alegrestiendamexico.com/products/visionpure-spray-lutein-ojos
+Mariana
+```
+```
+Hola {nombre}, con gusto te cuento. AlbaMed es una férula para dejar de roncar que se adapta a tu boca, con 25 niveles de ajuste para que encuentres el que te resulte más cómodo. En el enlace ves el precio y todos los detalles, y el envío es gratis.
+https://alegrestiendamexico.com/products/albamed-ferula-antirronquidos
+Mariana
+```
+```
+Hola {nombre}, qué alegría que quieras probarlo. Aquí ves el precio y puedes hacer tu pedido en pocos pasos. Si te surge cualquier duda, escríbeme por privado y con gusto te acompaño en tu compra.
+{enlace del producto}
+Mariana
+```
+
 ## R01b · No sé cómo comprarlo (AlbaMed) · comentario público
 ```
 Hola {nombre}, con mucho gusto te ayudo, es muy fácil 😊
