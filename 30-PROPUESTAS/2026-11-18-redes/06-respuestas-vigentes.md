@@ -179,6 +179,23 @@ Hola {nombre}, gracias por escribirnos, qué bueno que lo preguntas 😊 Es el m
 Mariana
 ```
 
+## R08 · Etiqueta Dr. Harryi · versiones vigentes desde el 3-dic (aprobadas por Karla sin cambios)
+Una por cada forma en que llega. Si la persona pide su dinero, no va este molde: pasa a Karla.
+```
+Hola {nombre}, gracias por avisarnos y entiendo la sorpresa. El frasco Dr. Harryi es el mismo VisionPure, con la misma fórmula de luteína. Ese lote salió con la etiqueta del laboratorio que lo fabrica, así que puedes usarlo con toda tranquilidad.
+Mariana
+```
+Desconfianza («es falso», «pirata»), con un privado para buscar el pedido:
+```
+Hola {nombre}, comprendo tu desconfianza, y gracias por decirlo. Lo que recibiste es VisionPure original, con la etiqueta del laboratorio que lo fabrica, Dr. Harryi. Te escribí por privado para revisar tu pedido contigo y explicarte cómo usarlo.
+Mariana
+```
+Viene en inglés y no sabe cómo usarlo:
+```
+Hola {nombre}, con gusto te ayudo. Viene en inglés porque es la etiqueta del laboratorio que fabrica VisionPure. Se usa con los ojos cerrados, 2 rociadas sobre cada párpado, 2 o 3 veces al día. Si tienes otra duda, escríbeme por privado.
+Mariana
+```
+
 ## R09 · No me funcionó (VisionPure) · mensaje privado
 ```
 Hola {nombre}, muchas gracias por contarnos cómo te fue, y qué pena que no hayas notado el cambio.
