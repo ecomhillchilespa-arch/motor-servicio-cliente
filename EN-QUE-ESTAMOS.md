@@ -1,3 +1,8 @@
+## 4-dic (tarde): redes con nombre
+- Meta entrega los comentarios como «Sin nombre» (173 de 174), así que las respuestas quedan con {nombre} y sin buscar el pedido. Se le sumó a Martin en el issue #9 el permiso para leer el autor.
+- Mientras tanto, la idea es leer los nombres desde el Chrome de Karla (Claude in Chrome, en Meta Business Suite, solo lectura). El 4-dic la extensión no conectaba con la cuenta de la app: **pendiente que Karla revise la sesión de la extensión.**
+- Los comentarios que llegan después de las 9:00 quedan sin respuesta hasta la mañana siguiente. Se propuso agregar pasadas a las 13:00 y 18:00 (sin decidir).
+
 ## 4-dic (9:00): rutina diaria de correos, modo REAL
 - Ayer Karla mandó 25 correos y solo cambió la hora del saludo en 1 (#14000). El Sheet de Jie no cambió desde el 3-dic: **las gestiones 417 a 450 de ayer siguen `por_enviar`** (13 filas del Sheet y 16 consultas). Si Karla ya las mandó, hay que pasarlas a `enviado`.
 - **55 conversaciones nuevas:** 8 cerradas (6 agradecen, 2 vacías). **2 salieron solas** («¿dónde está?» con guía J&T en México: #13728, #14118). **25 textos en Notion**: con molde #12555 (rescate J&T), #13620 y #12973 (Uruguay), #13670, #14785 y #14853 (España), #15027, #15107, #14655, #14905 y #15405 (guía que todavía no despega), #13112; DECIDE KARLA #14019, #13810, #13578, #13499, #13221, #12040, #10596, #12544, #15430, #14004, #12583 y Celeste Vidal (sin pedido, no enviar hasta encontrar su pago); DECIDE MARTIN la pregunta de marcado CE de AlbaMed (#2017).
