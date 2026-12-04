@@ -3,6 +3,7 @@
 *Karla, 1-dic: «el propósito es dejar memoria en el motor y que llegue un punto en que pueda responder solo». Cada comentario que respondemos juntas queda aquí: qué preguntó, qué tipo es, qué respuesta se usó y qué corrigió Karla. Cuando un tipo lleve varias respuestas seguidas sin correcciones, se propone que salga solo (igual que la plantilla «¿dónde está mi pedido?» del correo).*
 
 ## Cómo se usa
+0. **Antes de responder (Martin, 3-dic):** Claude muestra el estado del motor de redes, es decir, qué tipos tiene cubiertos, cuántas veces se usaron y con cuántas correcciones, y ofrece 3 ejemplos de lo que respondería para un tipo. Karla corrige, y lo aprobado se guarda como molde.
 1. Karla pega el comentario (nombre, producto o anuncio, y el texto).
 2. Claude ubica el tipo en `30-PROPUESTAS/2026-11-18-redes/06-respuestas-vigentes.md` (R01 a R16). Si no hay uno, usa una respuesta nueva de abajo o arma una.
 3. Toda respuesta pasa `scripts/revisar_redes.py comentario|privado archivo` (máximo 420 caracteres, sin dos puntos dentro de una frase, una exclamación, un emoji, firma «Mariana»).
