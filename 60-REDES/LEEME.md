@@ -16,7 +16,14 @@ Martin (20-nov): «pásale el motor de redes así ella lo puede empezar a trabaj
 4. **Proponer el orden de construcción** (decisión 7). El primer paso propuesto es solo lectura: traer los comentarios de los anuncios a una lista de Notion para Karla, sin responder nada.
 
 ## Horario (desde el 1-dic)
-Redes a las **8:00**, antes de los correos (la rutina de correos corre a las 9:00, `10-FLUJOS/rutina-diaria.md`). Mientras los comentarios no lleguen solos, Karla los pega en su Claude.
+Redes a las **8:00**, antes de los correos (la rutina de correos corre a las 9:00, `10-FLUJOS/rutina-diaria.md`).
+
+**Los comentarios ya llegan solos (desde el 27-nov):** flujo `2jcmB4drgM1xhswR`, cada 30 minutos, a `ops_alegres_redes_comentarios` y a «✅ Tareas de Karla». Desde el 28-nov las filas se llaman **«Redes (Facebook): «…»»** o **«Redes (Instagram): «…»»**, con Ref motor `rd:…`. **Para buscarlas o archivarlas, se filtra por `Ref motor` que empieza con `rd:`, no por el título.** El 3-dic se buscó por «Redes:» y se escaparon 78. Meta no entrega el nombre de quien comenta («Sin nombre»).
+
+**Lo que falta (3-dic):**
+- **Paso 2:** que una rutina deje en cada fila `rd:` la respuesta propuesta con los moldes vigentes.
+- **Paso 3:** publicar desde Notion con «✔ Enviar». Requiere un flujo de n8n y el permiso de Meta para responder comentarios, que decide Martin.
+- **Paso 4:** que los moldes aprobados salgan solos.
 
 ## Memoria de redes (desde el 1-dic)
 Cada comentario que Karla responde con Claude y cada corrección quedan en **`memoria-redes.md`**. La meta (Karla, 1-dic) es que, cuando un tipo de comentario lleve varias respuestas sin correcciones, salga solo. Leerla antes de responder cualquier comentario.
