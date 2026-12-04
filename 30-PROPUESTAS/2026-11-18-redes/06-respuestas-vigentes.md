@@ -121,7 +121,42 @@ Hola {nombre}, te entiendo, a todos nos gusta saber cuándo llega. Una vez que s
 Mariana
 ```
 
-## R04 · Ya compré y no me llega · comentario público
+## R04 · Ya compré y no me llega · versiones vigentes desde el 3-dic (aprobadas por Karla)
+Nunca sale solo. **Orden (regla de Karla, 2 y 3-dic):**
+1. Buscar el pedido por el nombre en el motor (`ordenes`).
+2. **Si el motor no lo encuentra, Karla lo busca en Shopify por nombre** (y por apellido o variantes) **antes** de mandar el privado de «no lo encuentro».
+3. Si aparece, se revisa el rastreo de hoy y va el privado con el estado real. Solo si tampoco aparece en Shopify se le pide el correo o el número de pedido.
+
+Público, cuando ya se encontró el pedido:
+```
+Hola {nombre}, lamento mucho la espera y entiendo tu molestia. Ya ubiqué tu pedido y te escribí por privado para contarte dónde viene.
+Mariana
+```
+Público, cuando no se encuentra:
+```
+Hola {nombre}, tienes razón en preguntar, y una disculpa por la espera. Te escribí por privado para buscar tu pedido contigo y darte una respuesta clara.
+Mariana
+```
+Privado, cuando se encontró (el segundo párrafo cambia según el rastreo de hoy: en camino, cambio de etiqueta, devuelto, en reparto):
+```
+Hola {nombre}, ya encontré tu pedido, el #{pedido} del {fecha}, y una disculpa por la espera.
+
+Tu pedido va en camino. Hoy ya tomó su vuelo hacia México, y en este enlace vas a poder ver cada avance apenas J&T lo reciba, en unos días.
+{enlace}
+
+Cualquier duda me escribes por aquí.
+Mariana
+```
+Privado, cuando no aparece ni en el motor ni en Shopify:
+```
+Hola {nombre}, gracias por escribirnos y una disculpa por la espera.
+
+Aquí en Facebook solo veo tu nombre y no logro encontrar tu pedido con él. ¿Me ayudas con el correo o el número de pedido con el que compraste? Con eso lo ubico de inmediato y te cuento dónde viene.
+
+Mariana
+```
+
+## R04 · Ya compré y no me llega · comentario público (versión anterior)
 ```
 Hola {nombre}, mil disculpas por la espera, de verdad 🙏 Ya te escribí por mensaje privado para ubicar tu pedido contigo y contarte cuándo te llega. Aquí estoy para ayudarte.
 Mariana
