@@ -283,7 +283,22 @@ Hola {nombre}, lamento que no te haya funcionado como esperabas, y gracias por d
 Mariana
 ```
 
-## R10 · Comentario positivo · comentario público
+## R10 · Comentario positivo · versiones vigentes desde el 3-dic (aprobadas por Karla sin cambios)
+Siempre se agradece: es la mejor respuesta pública a los «estafa» del mismo hilo. Se retoma lo que dijo, sin prometer nada.
+```
+Hola {nombre}, qué alegría leerte, y muchas gracias por contarlo. Nos hace muy felices saber que ya lo tienes en tus manos. Disfrútalo mucho.
+Mariana
+```
+```
+Hola {nombre}, gracias por compartir tu experiencia, de verdad nos motiva. Qué gusto que {lo que contó}. Aquí estamos para lo que necesites.
+Mariana
+```
+```
+Hola {nombre}, muchas gracias por tomarte el tiempo de escribirnos. Comentarios como el tuyo ayudan mucho a quienes todavía tienen dudas.
+Mariana
+```
+
+## R10 · Comentario positivo · comentario público (versión anterior)
 ```
 Hola {nombre}, ¡qué alegría leerte! Muchas gracias por tomarte el tiempo de contarlo, nos hace el día 💛
 Mariana
