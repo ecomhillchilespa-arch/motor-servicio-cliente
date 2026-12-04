@@ -114,7 +114,8 @@ def revisar(texto, clienta=''):
     # 10. Repetirle sus propios datos (4+ palabras seguidas de su mensaje)
     if clienta:
         pal_c = re.findall(r'\w+', sin_acentos(clienta.lower()))
-        pal_t = sin_acentos(low)
+        # Los enlaces no cuentan: el del libro dice «4-Semanas» y la clienta puede escribir «4 semanas» (#13446, 4-dic)
+        pal_t = sin_acentos(re.sub(r'https?://\S+', ' ', low))
         vistos = set()
         for i in range(len(pal_c) - 3):
             trozo = ' '.join(pal_c[i:i + 4])
