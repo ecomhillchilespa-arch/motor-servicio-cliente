@@ -64,6 +64,8 @@
 
 **No se le sugieren pedidos ni pagos a Martin** (Martin, 18-nov). Encargar a la fábrica lo resuelve Jie, que cobra al despachar. Ni el Sheet ni Claude proponen cuánto pedir ni cuánto pagar. A Martin se le pasan datos, no «hay que pedir N». Los pagos son de Martin y solo como última opción. Ver `40-STOCK/LEEME.md`.
 
+**Si se ve venir un quiebre de stock, Karla pide el pedido de inmediato** (Martin a Karla por WhatsApp, 3-dic: «siempre que detectes una proyección hacia un posible quiebre de stock, solicitas que se haga el pedido lo antes posible»). Cuando las unidades que vienen no alcanzan para los pedidos pendientes más la venta diaria durante lo que tarda producir (5 a 10 días, más 1 o 2 de envío), Karla le pide a Jie y a Kevin por WeChat que encarguen ya. El mensaje lleva los datos (pendientes, venta diaria, días que alcanza) y pide la fecha y la cantidad del próximo pedido. No hace falta esperar a Martin para pedirlo; los pagos siguen siendo de él.
+
 **Karla lleva la comunicación de stock con Kevin y Jie** (Martin, 2-dic: «te dejo a cargo de la comunicación con ellos»). Cada 2 días pregunta a Kevin qué le pidió Jie y a Jie cuánto le queda; no mezcla stock con atención a clientas: son **dos mensajes separados** (stock en el WeChat con Kevin y Jie; pedidos de clientas en el WhatsApp «Alegres Store»). Al armar mensajes para Jie, Claude los entrega siempre separados. Las férulas ya no están en stock en fábrica: producir toma 5 a 10 días, más 1 o 2 de envío; bolsas y manuales unos 10 días. Detalle en `40-STOCK/LEEME.md`.
 
 **El Sheet es la memoria del stock.** Lo que se acuerda en WeChat (que el motor no puede leer) se anota en el Sheet, o no existe. Los mensajes a Jie y a Kevin los mandan Martin o Karla, nunca Claude.
