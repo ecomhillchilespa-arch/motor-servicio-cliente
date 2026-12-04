@@ -56,6 +56,23 @@ WF-R2 lo manda en menos de 3 minutos. **En el reporte** se listan aparte los nú
 7. **Reporte para Karla** en el chat de la tarea: cuántos se cerraron, cuántos quedaron en Notion (con molde y para decidir), cuántos esperan a Jie, el mensaje para Jie listo para copiar y lo aprendido en el paso 1.
 8. Anotar en `EN-QUE-ESTAMOS.md` una línea con el resumen del día, commit y `git push`.
 
+## Redes: proponer la respuesta en cada comentario (Karla, 3-dic: «como en los correos, responder las que tienen molde y en las demás proponer la respuesta, y así alimentando la info»)
+Después de los correos, la rutina revisa las filas abiertas de «✅ Tareas de Karla» con **Ref motor `rd:…`**. Se buscan por la Ref, no por el título. Para cada comentario:
+1. Se lee el texto, el anuncio (VisionPure o AlbaMed) y si está oculto, y se ubica el tipo en `30-PROPUESTAS/2026-11-18-redes/06-respuestas-vigentes.md` y `60-REDES/memoria-redes.md`.
+2. **Tiene molde aprobado** (precio o información, pago al recibir, Dr. Harryi, ¿es confiable?, ¿cómo se usa?, ¿cuánto tarda?, no me funcionó o positivo):
+   - en «Texto para la clienta» va la respuesta pública (y la privada debajo, si el molde la lleva), rotando las versiones para no repetir en el mismo anuncio;
+   - en «Nota Claude», arriba: «✅ MOLDE {tipo}: lista para publicar».
+3. **Sin molde, reclamo, salud, enojo, «no me llega» o pide dinero:**
+   - se arma igual una propuesta;
+   - en «Nota Claude», arriba: «✍️ PROPUESTA: revísala» (o «DECIDE MARTIN» si es salud);
+   - en «no me llega» se busca el pedido por lo que diga el comentario y, si no aparece, la nota pide buscarlo en Shopify.
+4. **Etiquetas a amigos, emojis sueltos o comentarios entre usuarios:** se archivan solos, con la nota «sin respuesta».
+5. Saludo: Meta no da el nombre, así que va «Hola,». Karla agrega el nombre que ve en Meta al publicar.
+6. Todo pasa por `scripts/revisar_redes.py`. Si el revisor exige el nombre, se usa «{nombre}» para que Karla lo reemplace.
+7. **Hasta que exista el paso 3 (publicar desde Notion), Karla copia la respuesta en Meta y marca «Archivar». No se marca «✔ Enviar» en las filas de redes**, porque ese botón es del correo.
+8. **Aprender:** si Karla escribe en «Nota Karla» lo que cambió, se anota en `60-REDES/memoria-redes.md` («Correcciones de Karla»). Si un tipo sin molde se repite 3 veces, se proponen 3 ejemplos para volverlo molde.
+9. En el reporte: cuántos comentarios llegaron, cuántos con molde listos, cuántas propuestas y cuántos se archivaron solos.
+
 ## Moldes (los aprobados; el ejemplo manda)
 - «¿Dónde está?»: `voz.md` + `20-CASOS/2026-11-24-orden-eliminada-guia-nueva.md` (guía nueva / cambio de etiqueta).
 - J&T salió a entregar o no encontró a la clienta: `20-CASOS/2026-11-17-datos-faltantes-y-rescate-jt.md` (B), con WhatsApp 55 7100 1047 y la JMX.
