@@ -63,7 +63,7 @@ Se arma el sistema, no se atiende caso a caso. Por cada tipo de caso: 1 o 2 ejem
   - `ops_alegres_config`: `dias_llegada_mx` = 18.
 - **Para enviar una respuesta aprobada:** actualizar su fila de `sac_respuestas` con `texto_enviado`, `mensaje_id` = el último mensaje de la clienta, `estado` = 'en_cola', `origen_envio` = 'humano' y `editado_bool` = true. Lo envía WF-R2 (`I7URIzqkTJWqnQ07`) cada 3 minutos. Antes de encolar, el texto pasa el revisor.
 - **n8n:**
-  - WF-R1 `rcQyVDE8i8IzkNJz` redacta. Solo sale sola la plantilla de "¿dónde está mi pedido?". Los cambios de datos, las cancelaciones y las preguntas de producto pasan siempre por una persona.
+  - WF-R1 `rcQyVDE8i8IzkNJz` redacta. Solo sale sola la plantilla de "¿dónde está mi pedido?". Desde el 3-dic, además, la rutina diaria manda solos 4 moldes que Karla encendió (ver «Envío solo» en `10-FLUJOS/rutina-diaria.md`). Los cambios de datos, las cancelaciones y las preguntas de producto pasan siempre por una persona.
   - El webhook `mensaje-suppliers` publica texto en Slack #suppliers.
 - **WhatsApp**, solo lectura: `~/Library/Group Containers/group.net.whatsapp.WhatsApp.shared/ChatStorage.sqlite` (abrir con mode=ro). Grupo Alegres Store `120363224787040227@g.us`. En el Mac de Martin, el miembro 1375 es Jie y el 1343 es Karla; en otro Mac esos números cambian, así que hay que buscarlos por nombre en `ZWAGROUPMEMBER`. En el Mac de Karla, sus propios mensajes son los que tienen `ZISFROMME = 1`.
 - **Tareas programadas:** «mensaje-diario-jie» (19:30) y «control-semanal-megafulfill» (10:00, de la otra sesión). Corren en el Mac de Martin; desde otro Mac no se tocan.
