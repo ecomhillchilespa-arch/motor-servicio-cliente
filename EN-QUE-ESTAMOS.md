@@ -1,3 +1,9 @@
+## 5-dic (9:00): rutina diaria de correos, modo REAL
+- Ayer salieron 163 correos; Karla no cambió el cuerpo de ninguno. **#15405 salió con la plantilla de WF-R1** (con fecha) en vez del texto de Notion: revisar WF-R1.
+- **El Sheet de Jie no cambia desde el 3-dic:** las gestiones de 3 y 4-dic (417 a 476) siguen `por_enviar`. Hay que pegar `para-sheet-jie-3y4dic.tsv` y `para-sheet-jie-5dic.tsv` y mandarle a Jie las consultas.
+- 133 conversaciones sin texto en la cola, 67 atendidas: **20 cerradas**, **1 salió sola** (#13709, guía nueva J&T en reparto), **46 textos en Notion** (19 con molde, 27 DECIDE KARLA / BUSCAR EN SHOPIFY), 16 gestiones nuevas para Jie (490 a 505) y la 363 (#10700) y la 12 (#8894) pasaron a `por_enviar`.
+- Quedan 66 sin texto: casi todas solo mandaron un dato y esperan a Jie (sin pregunta), más los reenvíos viejos de octubre (#7913, #9703, #7357, #11679, #8982, #4862, #11621, #2610, #11724, #11897) y España/Colombia con cambio de dirección sin respuesta (#14532 ya tiene texto).
+
 ## 4-dic (tarde): redes con nombre
 - Meta entrega los comentarios como «Sin nombre» (173 de 174), así que las respuestas quedan con {nombre} y sin buscar el pedido. Se le sumó a Martin en el issue #9 el permiso para leer el autor.
 - Mientras tanto, la idea es leer los nombres desde el Chrome de Karla (Claude in Chrome, en Meta Business Suite, solo lectura). El 4-dic la extensión no conectaba con la cuenta de la app: **pendiente que Karla revise la sesión de la extensión.**
