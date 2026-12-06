@@ -1,3 +1,11 @@
+## 6-dic (10:00): rutina diaria de correos, modo REAL
+- Ayer (sábado) no salió nada desde Notion: **los 48 textos del 5-dic siguen esperando el «✔ Enviar»**. Solo salieron 2 automáticos (#13709 y #15058).
+- **El Sheet de Jie sigue sin cambios desde el 3-dic** y ahora hay **77 gestiones `por_enviar`** (417 a 515). Falta pegar `para-sheet-jie-3y4dic.tsv`, `-5dic.tsv` y `-6dic.tsv` y mandarle a Jie las consultas.
+- 83 sin texto → **3 cerradas** (#13709 agradece; #13914 y #13635 se entregaron después de escribir), **20 textos en Notion** (4 con molde: #14305 España, #14526 y #12468 Uruguay, más 4 «espera a Jie» con algo real: #13629, #12858, #12914, #13682; 11 DECIDE KARLA: #14749, #14004, #13490, #12629, #12790, #9408, #12859, #2610, #8982, #11897, #12370; 1 DECIDE MARTIN: #10744 «se ahoga»; 1 BUSCAR EN SHOPIFY: probable #11757). **Nada salió solo** (la página de rastreo de la tienda no carga desde este PC, así que ningún enlace se pudo verificar).
+- 10 gestiones nuevas (506 a 515): 7 datos para el Sheet, #13629 guía nueva, #11897 prueba de entrega, #12859 bandeja superior. **#12629: mandó su dirección el 27-nov y nunca se le pasó a Jie** (gestión 167 → `por_enviar`). #14749: la guía nueva de Jie todavía no despega.
+- Redes: 11 abiertos → 5 con molde, 3 propuestas, 1 DECIDE MARTIN (QuietLab «muy doloroso»), 2 archivados solos.
+- Quedan 61 sin texto: casi todos solo mandaron un dato y esperan a Jie, más reenvíos viejos de octubre (#7913, #9703, #7357, #11679, #4862, #11621, #11724) y España/Colombia con cambio de dirección.
+
 ## 5-dic (9:00): rutina diaria de correos, modo REAL
 - Ayer salieron 163 correos; Karla no cambió el cuerpo de ninguno. **#15405 salió con la plantilla de WF-R1** (con fecha) en vez del texto de Notion: revisar WF-R1.
 - **El Sheet de Jie no cambia desde el 3-dic:** las gestiones de 3 y 4-dic (417 a 476) siguen `por_enviar`. Hay que pegar `para-sheet-jie-3y4dic.tsv` y `para-sheet-jie-5dic.tsv` y mandarle a Jie las consultas.
