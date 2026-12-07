@@ -1,3 +1,10 @@
+## 7-dic (tarde): respuestas de Jie leídas del chat exportado (Karla con Claude)
+- Del chat de WhatsApp y los Excel del 2 y 5-dic: **26 gestiones pasaron a `jie_hecho` / `jie_no_puede`** (guías nuevas revisadas en yuntrack hoy; el navegador de Claude sí abre yuntrack). **12 conversaciones cerradas** porque el paquete se entregó después de que escribieron (#12782, #12858, #12914, #13022, #13054, #13151, #13186, #13269, #13341, #13343, #13682, #13878) y sus 43 filas de Notion archivadas. Quedan 136 conversaciones (69 en Notion) y 119 gestiones abiertas (61 `por_enviar`).
+- Con guía nueva pero con alerta de J&T (pedir teléfono o dirección a la clienta): #13104 y #13578 (teléfono equivocado), #13112 (no contesta). #13691 se devolvió a China (dirección incorrecta).
+- **PayPal #12853:** entregado el 4-dic en Naucalpan (JMX101872512225 / YT2632800713590417). Ya se puede responder el caso.
+- Jie confirmó que canceló #14626, #14967 y #14997 (5-dic): se pueden reembolsar. **#12068 no se pudo cancelar** (salió hace un mes).
+- #12439: Jie dice entregado el 4-dic con foto, pero la clienta escribió el 6-dic que no lo recibió.
+
 ## 7-dic (9:00): rutina diaria de correos, modo REAL
 - El domingo no salió nada desde Notion: **siguen esperando el «✔ Enviar» los textos del 5 y 6-dic** (65 con texto, ahora 81). Sheet de Jie sin cambios desde el 3-dic; hay **81 gestiones `por_enviar`** (43 para el Sheet: faltan `para-sheet-jie-3y4dic.tsv`, `-5dic`, `-6dic` y `-7dic`).
 - **yuntrack.com responde «405 Not Allowed» desde este PC**: no se pudo ver el rastreo de hoy ni sacar las JMX. Se usó el rastreo guardado (5 y 6-dic). Por eso **nada salió solo**; 3 textos de guía nueva llevan `JMX_PEGAR` para que Karla ponga la guía JMX.

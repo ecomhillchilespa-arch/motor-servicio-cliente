@@ -79,6 +79,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **7-dic (Karla con Claude, chat exportado de WhatsApp):** Jie ya había contestado en el grupo y en 2 Excel («tracking number.xls» del 2 y el 5-dic) **26 gestiones** que en el motor seguían como pendientes. La rutina las mostraba como «esperan a Jie» y armaba textos de «ya pedimos la guía» para clientas que **ya habían recibido** su paquete (12 conversaciones). **Cada vez que Jie manda un Excel o responde en el grupo, se cruza ese mismo día con las gestiones abiertas y se revisa cada guía en yuntrack** (en el PC de Karla yuntrack sí abre en el navegador de Claude). El chat se exporta desde el celular («Exportar chat» con archivos) y se guarda fuera de esta carpeta.
+
 - **7-dic (rutina diaria):** el 4-dic se le escribió a #13901 como si fuera de España («Para España todavía no tenemos un plazo…»), pero el pedido es de Colombia y el cliente nos corrigió. **El país sale siempre de `ops_alegres_datos_envio.pais`**, nunca de la paquetería ni del formato del teléfono.
 
 - **4-dic (Karla con Claude, respuestas de Jie):** dos correos prometieron cosas que Jie no reconoce.
