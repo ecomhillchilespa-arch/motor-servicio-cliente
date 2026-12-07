@@ -1,3 +1,11 @@
+## 7-dic (9:00): rutina diaria de correos, modo REAL
+- El domingo no salió nada desde Notion: **siguen esperando el «✔ Enviar» los textos del 5 y 6-dic** (65 con texto, ahora 81). Sheet de Jie sin cambios desde el 3-dic; hay **81 gestiones `por_enviar`** (43 para el Sheet: faltan `para-sheet-jie-3y4dic.tsv`, `-5dic`, `-6dic` y `-7dic`).
+- **yuntrack.com responde «405 Not Allowed» desde este PC**: no se pudo ver el rastreo de hoy ni sacar las JMX. Se usó el rastreo guardado (5 y 6-dic). Por eso **nada salió solo**; 3 textos de guía nueva llevan `JMX_PEGAR` para que Karla ponga la guía JMX.
+- 27 nuevas → **4 cerradas** (#9815 y #11005 no eran consultas, #10613 agradece, #13635 repetida). **16 textos en Notion**: con molde #13907, #13975, #14457, #13294 (Perú), #13901 (Colombia, corrige el «España» del 4-dic), #14072 (revisar dentro de la caja), #15513 (España, dato vacío); DECIDE KARLA #14334, #12439, #13142, #13072, #10288, #12997, #4862, #14997; DECIDE MARTIN #12146 (salud).
+- 7 esperan a Jie sin texto (solo mandaron un dato): #15552, #15485, #15550, #15544, #15563, #15575, #15534. Gestiones nuevas 516 a 519 (3 para el Sheet + #13072 guía nueva). #12040 mandó la dirección (gestión 471).
+- **#14997:** el 4-dic se le dijo «quedó cancelado y te devolvemos el total», pero sigue pagado y el paquete salió. Revisar en Shopify.
+- Redes: 11 abiertos; 2 nuevos con texto (R19 «¿dónde están?» y 1 propuesta «solo te da un mes»), los otros 9 ya tenían texto del 4 al 6-dic y esperan a Karla.
+
 ## 6-dic (10:00): rutina diaria de correos, modo REAL
 - Ayer (sábado) no salió nada desde Notion: **los 48 textos del 5-dic siguen esperando el «✔ Enviar»**. Solo salieron 2 automáticos (#13709 y #15058).
 - **El Sheet de Jie sigue sin cambios desde el 3-dic** y ahora hay **77 gestiones `por_enviar`** (417 a 515). Falta pegar `para-sheet-jie-3y4dic.tsv`, `-5dic.tsv` y `-6dic.tsv` y mandarle a Jie las consultas.

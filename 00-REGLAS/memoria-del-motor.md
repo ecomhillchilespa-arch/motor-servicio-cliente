@@ -79,6 +79,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **7-dic (rutina diaria):** el 4-dic se le escribió a #13901 como si fuera de España («Para España todavía no tenemos un plazo…»), pero el pedido es de Colombia y el cliente nos corrigió. **El país sale siempre de `ops_alegres_datos_envio.pais`**, nunca de la paquetería ni del formato del teléfono.
+
 - **4-dic (Karla con Claude, respuestas de Jie):** dos correos prometieron cosas que Jie no reconoce.
   - **Cada AlbaMed trae su estuche y su cepillo dentro de la caja** (Jie, 4-dic; desde el 18-nov no van aparte y Jie devolvió lo cobrado de más). Si una clienta dice que solo le llegaron las férulas, **primero se le pide que revise dentro de cada caja**, antes de pedirle algo a Jie (#12871).
   - **El regalo de una promoción del anuncio («3 por el precio de 2») no aparece en el pedido de Shopify**, así que Jie despacha solo lo que dice el pedido (#13770). No falta nada por su lado: se le explica que es la promo y se le pide el envío. **Arreglo de raíz pendiente:** que la oferta de la tienda agregue la unidad de regalo al pedido, o corregir el anuncio.
