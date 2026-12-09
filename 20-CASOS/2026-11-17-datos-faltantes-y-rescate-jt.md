@@ -63,7 +63,7 @@ Hola Daniela, buenos días.
 
 ¡Tu pedido #13250 ya está en tu ciudad! Muchas gracias por tu paciencia. J&T salió a entregarlo, pero no logró dar con tu domicilio.
 
-Para que no se regrese, escríbeles por WhatsApp al 55 7100 1047 con tu número de guía JMX0000000000 y tu dirección completa, con colonia, código postal, referencias para encontrar tu casa y un teléfono de contacto. Así acuerdas la entrega directo con ellos.
+Para que no se regrese, escríbeles en el chat de su página jtexpress.mx (el botón "J&T chat", abajo a la derecha, de 9:00 a 20:00) con tu número de guía JMX0000000000 y tu dirección completa, con colonia, código postal, referencias para encontrar tu casa y un teléfono de contacto. Así acuerdas la entrega directo con ellos.
 
 Lo ideal es hacerlo hoy o mañana, porque J&T lo intenta solo por unos días.
 
@@ -86,4 +86,5 @@ Mariana
 - **Cuánto pasa:** en 30 días, 85 pedidos de México tuvieron una de esas fallas: 53 se entregaron igual, 19 se devolvieron y 13 siguen abiertos. Son unos 15 a 20 avisos por semana.
 - **Cómo sale:** el motor deja el texto en «✅ Tareas de Karla» con «{GUÍA JMX}». Karla copia la guía JMX desde ParcelPanel, la pega y marca «✔ Enviar». Si falta la guía, si no son JMX y 12 números o si aparece una guía YT, se le devuelve con la corrección. Lo manda el flujo `63BbJp1q9gTVVbjb`.
 - **Dos versiones:** «no logró dar con tu domicilio» (la aprobada el 17-nov) y, cuando J&T no logró hablar con la clienta (2 de cada 3 casos), «no logró comunicarse contigo… escríbeles… con tu número de guía {GUÍA JMX} y un teléfono donde te encuentren, con el horario en que puedes recibirlo». Martin aprobó la segunda el 27-nov («apruebo el texto»).
+- **9-dic (Karla): el WhatsApp de J&T 55 7100 1047 no existe** (lo dijeron #11757, #14300 y #13553). Se cambió por el chat de la página oficial, jtexpress.mx, botón "J&T chat", de 9:00 a 20:00. Cambiado en la función `ops_alegres_rescate_pendientes` y en los 30 textos que esperaban la guía JMX.
 - Los 10 rescates viejos del 17/18-nov (con la guía YT) quedaron en `viejo` y no salen nunca.

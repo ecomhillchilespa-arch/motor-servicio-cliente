@@ -79,6 +79,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **9-dic (Karla con Claude):** el molde B mandaba a las clientas al «WhatsApp de J&T 55 7100 1047», y 3 dijeron que ese WhatsApp no existe (#11757, #14300, #13553). En la página oficial de J&T no hay WhatsApp. Lo que sí hay es el chat «J&T chat» en jtexpress.mx, de 9:00 a 20:00. **A la clienta se le da el chat de jtexpress.mx con su guía JMX, nunca un número sacado de un directorio de internet.** Antes de dar un canal de una paquetería, se comprueba en su página oficial.
+
 - **7-dic (Karla con Claude, chat exportado de WhatsApp):** Jie ya había contestado en el grupo y en 2 Excel («tracking number.xls» del 2 y el 5-dic) **26 gestiones** que en el motor seguían como pendientes. La rutina las mostraba como «esperan a Jie» y armaba textos de «ya pedimos la guía» para clientas que **ya habían recibido** su paquete (12 conversaciones). **Cada vez que Jie manda un Excel o responde en el grupo, se cruza ese mismo día con las gestiones abiertas y se revisa cada guía en yuntrack** (en el PC de Karla yuntrack sí abre en el navegador de Claude). El chat se exporta desde el celular («Exportar chat» con archivos) y se guarda fuera de esta carpeta.
 
 - **7-dic (rutina diaria):** el 4-dic se le escribió a #13901 como si fuera de España («Para España todavía no tenemos un plazo…»), pero el pedido es de Colombia y el cliente nos corrigió. **El país sale siempre de `ops_alegres_datos_envio.pais`**, nunca de la paquetería ni del formato del teléfono.

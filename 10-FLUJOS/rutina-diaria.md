@@ -77,7 +77,7 @@ Después de los correos, la rutina revisa las filas abiertas de «✅ Tareas de 
 
 ## Moldes (los aprobados; el ejemplo manda)
 - «¿Dónde está?»: `voz.md` + `20-CASOS/2026-11-24-orden-eliminada-guia-nueva.md` (guía nueva / cambio de etiqueta).
-- J&T salió a entregar o no encontró a la clienta: `20-CASOS/2026-11-17-datos-faltantes-y-rescate-jt.md` (B), con WhatsApp 55 7100 1047 y la JMX.
+- J&T salió a entregar o no encontró a la clienta: `20-CASOS/2026-11-17-datos-faltantes-y-rescate-jt.md` (B), con el chat de jtexpress.mx (botón "J&T chat", de 9:00 a 20:00) y la JMX. Nunca el WhatsApp 55 7100 1047: no existe.
 - Cambio de dirección hecho por Jie: `20-CASOS/2026-11-16-cambio-direccion-retenido.md`.
 - Devuelto / reenvío: `20-CASOS/2026-11-17-devuelto-a1-a2.md` y `2026-11-16-reenvio-error-nuestro.md`.
 - AlbaMed atrasada: `20-CASOS/2026-11-17-albamed-atraso-stock.md`.

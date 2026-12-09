@@ -3,7 +3,7 @@
 *Martin, 16-nov-2026: «la lógica siempre es ayudar al cliente, pero con el menor impacto económico en la empresa… o si no, el servicio al cliente va a matar el negocio». La meta es que nada escale a contracargo.*
 
 ## Orden para resolver
-1. **Que la persona lo resuelva sola, con los pasos exactos.** Ejemplo: WhatsApp de J&T 55 7100 1047 con su guía JMX.
+1. **Que la persona lo resuelva sola, con los pasos exactos.** Ejemplo: el chat de la página de J&T, jtexpress.mx (botón "J&T chat", abajo a la derecha, de 9:00 a 20:00), con su guía JMX. **El WhatsApp 55 7100 1047 no existe: no se da nunca** (Karla, 9-dic, después de que 3 clientas lo dijeran).
 2. **Reenvío.** Lo pide Jie en el mensaje del día (ver CONEXIONES.md).
 3. **Reembolso, la última opción: la que menos queremos** (Martin, 16-nov). Aunque la clienta lo pida, el primer correo ofrece el reenvío **y no nombra el reembolso**. Se escribe con buen copy para que elija el reenvío, que sale mucho más barato:
    - perdón sentido;

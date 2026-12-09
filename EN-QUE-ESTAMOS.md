@@ -2,7 +2,7 @@
 - Ayer Karla mandó 43 correos sin cambiar el cuerpo de ninguno. **Sheet de Jie: respondió «Yes» en las 15 filas del 8-dic (263 a 277)** → gestiones 545 a 559 en `jie_hecho`. Ojo: puso la misma guía (YT2634300710134523) en #15622 y #15611.
 - 94 sin texto → **31 cerradas** (15 datos que Jie ya cargó, 10 «gracias»/«ok», 2 datos tarde solo teléfono, 2 vacíos, 1 duplicada, 1 ya entregada). **5 salieron solos**: «¿dónde está?» #13883, #13904 (Uruguay), #14404 (Colombia), #14568 (España) y etiqueta Dr. Harryi #14423. **20 textos en Notion**: con molde #15276, #14605, #15546, #13574, #12301, #14402 y 1 sin pedido (pago contra entrega); DECIDE KARLA #13059, #12544, #13816, #13553, #14137, #14118, #13623, #10976, #15491, #13356; DECIDE MARTIN #10172 (Profeco); BUSCAR EN SHOPIFY «FLCLV9HTM» y 1 sin pedido.
 - **Gestiones nuevas 578 a 585, 588 y 589**: 11 filas para el Sheet (`para-sheet-jie-9dic.tsv`, incluye las 573 a 576 de ayer), reenvío #13874 (mandó su dirección, molesto), guía nueva #13059 y reintento de J&T #13553.
-- **El WhatsApp de J&T 55 7100 1047 no existe** (ya van 3: #11757, #14300, #13553). Hay que sacarlo del molde B.
+- ~~El WhatsApp de J&T 55 7100 1047 no existe~~ **Arreglado el 9-dic:** el molde B ahora manda al chat de jtexpress.mx (botón "J&T chat", de 9:00 a 20:00). Se cambió en la función, en los 30 textos que esperaban guía, en los 16 de Notion y en los guiones. Otros WhatsApp que circulan (55 7383 6134) no están confirmados por J&T.
 - Quedan 38 sin texto: 11 datos que esperan a Jie, #13874, #12960 y #12790 (esperan a Jie, respondidos ayer) y 24 viejos de octubre y noviembre. **Redes sin hacer hoy.** La página de rastreo de la tienda ya carga desde este PC.
 
 ## 8-dic (9:00): rutina diaria de correos, modo REAL
