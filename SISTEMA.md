@@ -161,6 +161,20 @@ Dos números semanales que se calculan solos. Son funciones de solo lectura en S
 - Al encenderlo eran 22. Ojo: `ops_alegres_datos_envio.respondio_at` nunca se llena (0 de 172 respuestas); la regla mira los correos del hilo.
 - Hallazgo aparte: algunos correos del molde A rebotan (dirección mala o bandeja llena), así que esa clienta nunca recibió el pedido de datos.
 
+## Correo nuevo a una clienta que nunca respondió (9-dic, Karla)
+- **Por qué:** el motor solo contestaba sobre un correo de la clienta (`sac_respuestas.mensaje_id`). Si nunca escribió (por ejemplo, Mona avisa que su dirección no existe y ella no respondió el molde A), no había cómo escribirle. Caso que lo destapó: #15131.
+- **Cómo funciona:** `ops_alegres_correo_nuevo(pedido, texto, asunto, aplicar)`.
+  - Sin `aplicar` es una prueba en seco: devuelve el texto tal como sale.
+  - Con `aplicar = true` deja la fila de `ops_alegres_datos_envio` en `correo_estado = 'karla_aprobado'`, con `correo_texto` y `correo_asunto` (columna nueva). Lo que había antes queda en `nota`.
+  - Frenos:
+    - toma el correo de la clienta de `ordenes`;
+    - pasa el revisor;
+    - el nombre del saludo tiene que ser el de la persona del pedido;
+    - el texto tiene que nombrar el pedido.
+- **Quién lo manda:** el mismo flujo `63BbJp1q9gTVVbjb` («[SAC] Datos de envío», cada 15 min), sin tocar n8n. `ops_alegres_registrar_datos_envio` ahora entrega primero las filas `karla_aprobado` y respeta el tope de 15 por vuelta. Usa su asunto y no exige que el pedido siga en la bodega. Al salir, `ops_alegres_marcar_datos_envio` la deja en `enviado` con el hilo nuevo. Si la clienta responde, aparece la tarea `dt:` de siempre.
+- **Interruptor:** `ops_alegres_config.correo_nuevo_enviar`, que parte en `false`.
+- **Quién aprueba:** Karla da el OK al texto en el chat; todavía no hay casillero en Notion.
+
 ## Comentarios de los anuncios → Notion de Karla (27-nov, issue #3, solo lectura)
 - Flujo `2jcmB4drgM1xhswR` «[SAC] Redes: comentarios de anuncios → Notion de Karla», cada 30 minutos (:10 y :40). Lee los anuncios activos de la cuenta JP2 `act_3066900430267301`, los comentarios de Facebook (también los ocultos) y de Instagram de las últimas 48 h, sin los de la propia página. Los guarda en `ops_alegres_redes_comentarios` (para no repetir) y crea una fila por comentario en «✅ Tareas de Karla» (Ref `rd:<id>`, con el enlace a Meta).
 - No responde, no oculta y no manda privados. El flujo viejo de diagnóstico `Cxh26r6KdaCnJ55x` sigue apagado.
