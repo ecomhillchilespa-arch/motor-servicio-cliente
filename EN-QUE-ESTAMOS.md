@@ -221,6 +221,11 @@
 - **Ojo con los textos que se arman solos:** el 23-nov 3 de 5 venían mal. #12051 decía «ya está en México» cuando estaba en el aeropuerto de salida, porque la etapa `transito_nacional` se marca antes de que el paquete salga de China. En #12788 y #13340, Jie cambió la guía después de que se armó el texto. Hay que revisar si conviene proponerle a Martin un arreglo de raíz.
 
 ## Esperando a Martin (decisiones)
+- **Para destrabar a Karla (8-dic, Martin pidió hacerlas):**
+  - **Llave de n8n:** trabada, porque n8n pide la clave de Martin. Martin entra a n8n, regenera la llave del MCP y se la manda a Karla.
+  - **Shopify (issue #7):** la app «dashboard» ya tiene el permiso de editar envíos (versión dashboard-3). Falta que Martin reconecte en n8n la credencial «Shopify Alegres mex».
+  - **Sheet «Alegres Mexico»:** solo lo puede compartir Carlos (es el dueño). Martin le pide que se lo comparta a Karla como Editora.
+  - **Meta (issue #9):** trabado. El Facebook del Chrome de Martin no tiene acceso a la cuenta de JP2. Hay que entrar con la cuenta que administra JP2.
 - **Salud (issue #6, 27-nov):** 4 clientas con molestia en los ojos o con una contraindicación piden su dinero: #11233, #8753 (visión nublada), #10408 (quiere publicarlo) y Fernando (AlbaMed sin usar, desde septiembre). Se propone la devolución total en los 4 y cambiar «parpadear 5 veces» por «ojos cerrados 30 segundos» en la guía. #9417 se cerró.
 - **Alerta de entregas fallidas de J&T (issue #5, 26-nov):** que el molde B se arme solo en Notion, pero solo para fallas reales en México. Karla copia la guía JMX desde ParcelPanel. De 444 avisos de «excepción» en 14 días, 76 eran cambios de etiqueta en China y solo unos 4 eran fallas reales. Arreglo de raíz: que ParcelPanel no avise por un cambio de etiqueta.
 - **Respuestas de redes (issue #4, 25-nov):** Karla corrigió las 28 respuestas (`30-PROPUESTAS/2026-11-18-redes/06-respuestas-vigentes.md`). Martin decide: aprobarlas, el plazo «5 a 15 días hábiles», bruxismo, etiquetas, Mercado Libre, «materiales resistentes» y el enlace de rastreo en el privado. Mientras tanto, Karla las usa a mano en Meta.
