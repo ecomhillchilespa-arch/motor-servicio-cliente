@@ -81,6 +81,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **9-dic (Karla con Claude):** Mona avisó que la dirección de #15131 está mal, y el correo se armó sobre un mensaje que decía «Pedido #15131». Pero ese mensaje era de la clienta de #15134, que se equivocó de número; la de #15131 nunca respondió. El freno de Supabase (una conversación por persona) lo cerró y no salió. **El pedido de un correo se confirma por el correo de la clienta en `ordenes.email_clienta`, nunca por el número que ella escribe.**
+
 - **9-dic (Karla con Claude):** el molde B mandaba a las clientas al «WhatsApp de J&T 55 7100 1047», y 3 dijeron que ese WhatsApp no existe (#11757, #14300, #13553). En la página oficial de J&T no hay WhatsApp. Lo que sí hay es el chat «J&T chat» en jtexpress.mx, de 9:00 a 20:00. **A la clienta se le da el chat de jtexpress.mx con su guía JMX, nunca un número sacado de un directorio de internet.** Antes de dar un canal de una paquetería, se comprueba en su página oficial.
 
 - **7-dic (Karla con Claude, chat exportado de WhatsApp):** Jie ya había contestado en el grupo y en 2 Excel («tracking number.xls» del 2 y el 5-dic) **26 gestiones** que en el motor seguían como pendientes. La rutina las mostraba como «esperan a Jie» y armaba textos de «ya pedimos la guía» para clientas que **ya habían recibido** su paquete (12 conversaciones). **Cada vez que Jie manda un Excel o responde en el grupo, se cruza ese mismo día con las gestiones abiertas y se revisa cada guía en yuntrack** (en el PC de Karla yuntrack sí abre en el navegador de Claude). El chat se exporta desde el celular («Exportar chat» con archivos) y se guarda fuera de esta carpeta.
