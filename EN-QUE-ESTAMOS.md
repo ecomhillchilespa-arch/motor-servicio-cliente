@@ -223,7 +223,7 @@
 ## Esperando a Martin (decisiones)
 - **Para destrabar a Karla (8-dic, Martin pidió hacerlas):**
   - **Llave de n8n:** trabada, porque n8n pide la clave de Martin. Martin entra a n8n, regenera la llave del MCP y se la manda a Karla.
-  - **Shopify (issue #7):** la app «dashboard» ya tiene el permiso de editar envíos (versión dashboard-3). Falta que Martin reconecte en n8n la credencial «Shopify Alegres mex».
+  - **Shopify (issue #7):** listo el 9-dic. La credencial «Shopify Alegres mex» ya puede editar envíos. Sigue: que Karla arme el flujo que carga las guías nuevas de Jie (588 pedidos) con `notifyCustomer: false`.
   - **Sheet «Alegres Mexico»:** solo lo puede compartir Carlos (es el dueño). Martin le pide que se lo comparta a Karla como Editora.
   - **Meta (issue #9):** trabado. El Facebook del Chrome de Martin no tiene acceso a la cuenta de JP2. Hay que entrar con la cuenta que administra JP2.
 - **Salud (issue #6, 27-nov):** 4 clientas con molestia en los ojos o con una contraindicación piden su dinero: #11233, #8753 (visión nublada), #10408 (quiere publicarlo) y Fernando (AlbaMed sin usar, desde septiembre). Se propone la devolución total en los 4 y cambiar «parpadear 5 veces» por «ojos cerrados 30 segundos» en la guía. #9417 se cerró.
