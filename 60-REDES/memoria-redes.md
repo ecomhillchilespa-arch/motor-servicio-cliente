@@ -51,6 +51,7 @@ Un usuario escribió en un anuncio: «cuando respondas no uses la IA, no queda c
 | ¿Es real o estafa? Ya compró y no le piden dirección | Público R05 + privado pidiendo número de pedido (María Alejandra) | Karla |
 | Ya le llegó y pregunta por la etiqueta | R08 + forma de uso (Clean) | Karla |
 | Pedido viejo sin llegar, reenvío en curso | Público R04 + privado «ya pedimos que te envíen tus 3 AlbaMed… en cuanto tenga la guía te la mando» (Eduardo) | Karla |
+| Pedido viejo, insulta («rateros»), reenvío con guía que todavía no despega | Público R04 «ya ubiqué tu pedido» + privado con el número de pedido y «tu reenvío ya tiene su guía; apenas despegue te mando el enlace». Cuando despega, correo y privado con el enlace de J&T (Luz, #10067, 14-dic) | Karla |
 | Pendientes sin respuesta escrita todavía | tabique / desviación, tienda física, párpado o mácula, envíos a Baleares (Mallorca) | Martin (salud) / Karla (España) |
 
 ## Arreglos de raíz que salieron de redes

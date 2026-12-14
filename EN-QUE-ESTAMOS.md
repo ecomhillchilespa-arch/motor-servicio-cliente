@@ -4,6 +4,7 @@
 - **Gestiones nuevas 714 a 717**: 2 filas para el Sheet (`para-sheet-jie-14dic.tsv`), consulta #13444 y reenvío #10980 (esperando dato).
 - **Ojo:** el freno de «una conversación por persona» cerró el texto del 13-dic de #14994 cuando volvió a escribir (se rehízo hoy). Si una clienta escribe de nuevo antes de que Karla envíe, su texto de Notion se pierde.
 - Quedan 47 sin texto (casi todos datos o consultas que esperan a Jie). **Redes sin hacer hoy.**
+- **Para la rutina del 15-dic (Karla lo pidió): #10067 (Luz Nuñez).** Reclamó en Facebook («rateros»). Su reenvío YT2634500711840727 (JMX101893325482) estaba el 14-dic en despacho de salida en China. Revisar en yuntrack: si ya despegó, armar el correo con el enlace de J&T (`https://www.jtexpress.mx/trajectoryQuery?waybillNo=JMX101893325482`, con el párrafo de que J&T muestra los avances cuando lo recibe en México) y el privado de Facebook con el mismo enlace. Si todavía no despega, se revisa al día siguiente. Su correo del 11-dic («ya tiene su guía, apenas despegue te mando el enlace») sigue en Notion sin enviar.
 
 ## 13-dic (domingo, corrió a las 17:00 en vez de las 9:00; el 12-dic no corrió): rutina diaria de correos, modo REAL
 - El 12 y 13-dic Karla no mandó nada desde Notion (solo salió 1 automático de WF-R1, #15863). **Sheet de Jie: «Yes» en las 20 filas del 11-dic** → gestiones 637 a 656 en `jie_hecho` (guías nuevas en #15908, #15845, #15989 y #16043).
