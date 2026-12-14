@@ -224,6 +224,12 @@ Hola {nombre}, entiendo la duda, hoy hay que cuidarse mucho al comprar por inter
 {enlace del producto}
 Mariana
 ```
+**En el anuncio de VisionPure, se agrega siempre la línea de la etiqueta Dr. Harryi** (Karla, 14-dic: «déjalo como parte del R05»), sobre todo si preguntan si es original. Así no piensan que es falso cuando les llega con esa etiqueta:
+```
+Hola {nombre}, entiendo la duda, hoy hay que cuidarse mucho al comprar por internet. Nuestra única tienda es alegrestiendamexico.com, y desde que compras te acompañamos con tu número de pedido y el enlace de rastreo. VisionPure puede llegarte con la etiqueta del laboratorio que lo fabrica, Dr. Harryi: es el mismo producto, con la misma fórmula. Cualquier duda me escribes por privado.
+https://alegrestiendamexico.com/products/visionpure-spray-lutein-ojos
+Mariana
+```
 
 ## R06 · Pregunta de salud (VisionPure) · comentario público
 ```
