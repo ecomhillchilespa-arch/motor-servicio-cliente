@@ -155,6 +155,11 @@ Dos números semanales que se calculan solos. Son funciones de solo lectura en S
 - **Seguimiento de AlbaMed:** M1 `oUURcRFeWw1vskWM`, 09:00 Chile.
   - Lee el Sheet (registro y encargos) y `ops_alegres_stock_por_dia`.
   - Arma un semáforo y el mensaje para Jie. Nunca sugiere pedidos ni pagos.
+- **Alerta «AlbaMed alcanza para 4 días o menos» (Karla, 14-dic). Función lista; falta conectarla a M1.**
+  - Por qué: el stock se acabó el viernes 11-dic y M1 no lo marcaba, porque solo cuenta pedidos con 6 días o más sin salir. Karla pidió que le avise cuando quede stock para 4 días.
+  - Función de solo lectura `ops_alegres_stock_dias_albamed(p_conteo_fecha, p_en_bodega, p_por_despachar, p_llegadas, p_hoy, p_umbral_dias = 4)`. Con el último conteo de Jie y las llegadas que vinieron después (los dos del Sheet), resta las férulas vendidas desde el día siguiente al conteo, divide por la venta diaria (regla de `40-STOCK`: 7 días, o 3 si es más de 15 % mayor) y devuelve `dias`, `stock_libre`, `alerta` y `texto` (🔴 o 🟢). No cuenta lo que viene en camino: avisa antes, aunque haya una llegada confirmada.
+  - Prueba en seco con los conteos reales (7-dic: 803 en bodega y 196 por despachar; 10-dic: llegaron 420 con 286 por despachar): habría avisado el martes 8-dic (3,7 días), 3 días antes de que se acabara.
+  - **Falta en M1** (cuando el Claude de Karla vuelva a entrar a n8n; el 14-dic la llave fue rechazada): un nodo después de leer «STOCK registro» y «STOCK encargos» que llame la función con el último conteo y la suma de lo que llegó después, y si `alerta` es verdadero, que la fila del día salga en 🔴 con el `texto` arriba de «Qué pasa».
 
 ## Dato del molde A que no llegaba a Jie (27-nov, issue #2, arreglo de raíz)
 - Nueva rama `dt:<pedido>` en `ops_alegres_tareas_karla`: la clienta respondió al molde A (`ops_alegres_datos_envio`, `correo_estado = 'enviado'`) en los últimos 14 días, el pedido sigue en `origen`, no hay gestión `cambio_direccion` y el hilo no está cerrado. Le aparece a Karla «Pasar a Jie el dato de la clienta: #…» con la respuesta, para que la pase al Sheet de Jie (o la archive si no trae el dato). Se excluyen los rebotes de correo (mailer-daemon y «** …»).
