@@ -1,7 +1,7 @@
 # Reclamos de PayPal: qué aprendimos de nuestro historial y cómo se atienden
 
 *Fuente: los 23 reclamos de PayPal de Alegres (tabla `disputas`, que n8n sincroniza todos los días), revisados el 17-nov-2026.
-Shopify Payments tiene su propia app de contracargos; esto es solo para PayPal.*
+Esto es solo para PayPal: Chargeflow no lo tiene conectado. Los contracargos de tarjeta van en `disputas-shopify-chargeflow.md`, y la app no lo hace todo sola.*
 
 ## Lo que dice nuestro historial
 | Motivo | Total | Ganados | Perdidos | Cerrados |

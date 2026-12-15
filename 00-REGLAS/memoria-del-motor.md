@@ -10,7 +10,7 @@
 - Karla aprueba los moldes nuevos de gestión: envíos, datos, rastreo, cambios y avisos de la tienda (como ParcelPanel).
 - Antes de encender uno, se corre en seco sobre casos reales y ella mira los ejemplos.
 - **Desde el 30-nov, Karla arma y arregla ella misma los flujos de n8n del servicio al cliente** (Martin: «la idea es que ella vaya entrenando y haciendo ese n8n, ya enseñé mi forma de trabajar, que siga eso»; eligió darle acceso al n8n de hoy). Se sigue `00-REGLAS/como-se-toca-n8n.md`. No toca los flujos de otras áreas ni crea credenciales.
-- Siguen pasando por Martin: los reembolsos fuera de `soluciones.md` o de más de ~US$200, la salud, lo legal y los permisos o accesos.
+- Siguen pasando por Martin: la salud, lo legal y los permisos o accesos. Las devoluciones las decide Karla desde el 15-dic.
 
 **Ningún molde se activa sin un OK a la versión final** (Martin, 17-nov, dos veces: «cualquier molde siempre debe ser aprobado»). Desde el 30-nov, ese OK lo da Karla en los moldes de gestión y Martin en los de plata, salud y legal.
 - Antes de activar un molde, se corre en seco sobre los casos reales donde se usaría: cuántos serían, cómo sale en cada uno y cuáles son las excepciones.
@@ -23,6 +23,8 @@
 - Primero se entiende el caso y, si hace falta, se pide evidencia.
 - Solo se trabajan los casos en que la clienta habló última.
 - Al presentarle un caso a Martin va el contexto completo: qué dijo ella, qué hicimos antes y por qué la propuesta tiene sentido. Las reglas están en `soluciones.md`.
+
+**Karla está a cargo de las devoluciones y decide caso a caso** (Martin, 15-dic: «karla es la encargada de devoluciones. ella puede tomar las decisiones según los casos»). Reemplaza el OK de Martin por cada caso. Antes de devolver se revisa si hay un contracargo, para no pagar dos veces (`10-FLUJOS/disputas-shopify-chargeflow.md`). Claude prepara; nunca ejecuta la devolución.
 
 **Antes de decir «nunca se hizo», revisar el WhatsApp** (Martin, 18-nov). Karla gestiona mucho a mano con Jie. De 13 pedidos que se daban como «nunca pedidos», Karla ya había pedido 8. Se busca el número de pedido en el grupo Alegres Store, en solo lectura, antes de cargar un reenvío o pedir algo de nuevo.
 

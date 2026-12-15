@@ -13,8 +13,8 @@
    - el molde de este tipo de correo se crea con el copy chief de servicio; después los correos usan el molde.
    Solo si responde que no quiere el reenvío, se le pide perdón de nuevo y el reembolso va sin demora.
    **Si falta información, primero se junta** (preguntarle a Jie, revisar el rastreo) y recién ahí se decide. Reembolsar es lo último.
-   **Nunca se escribe «ya está tu reembolso» ni «ya cancelamos» antes de que la devolución esté registrada en Shopify** (Martin, 17-nov: el bot viejo lo escribió a 6 clientas sin hacerlo). El freno de Supabase lo bloquea.
-   Reembolso: Claude **no ejecuta reembolsos**: los hace Martin o Karla en Shopify o en la pasarela, con el OK explícito de Martin para cada caso.
+   **Nunca se escribe «ya está tu reembolso» ni «ya cancelamos» antes de que la devolución esté registrada en Shopify** (Martin, 17-nov: el bot viejo lo escribió a 6 clientas sin hacerlo). **Ojo (15-dic): el freno de Supabase NO lo bloquea.** Antes de marcar «✔ Enviar» se abre el pedido en Shopify y tiene que decir «Reembolsado». Nuestra base no sirve para comprobarlo.
+   Reembolso: Claude **no ejecuta reembolsos**: **Karla está a cargo de las devoluciones y decide cada caso** (Martin, 15-dic: «ella puede tomar las decisiones según los casos»), con los criterios de este documento. **Antes de devolver se mira si el pedido tiene un contracargo, para no pagar dos veces** (cómo: `10-FLUJOS/disputas-shopify-chargeflow.md`).
 
 Siempre propone Claude la solución de cada caso. Martin aprueba o da contexto: no se le deja la decisión abierta.
 

@@ -5,7 +5,7 @@ Atiende los correos de las clientas de Alegres México (VisionPure y AlbaMed) co
 ## Quién trabaja aquí (Martin y Karla, desde el 20-nov)
 Esta carpeta es la misma para los dos: está en GitHub (repositorio privado) y cada uno tiene su copia en su Mac. **Pregúntale a la persona quién es si no lo sabes** (Martin o Karla), y trátala según su rol:
 - **Karla** (SAC del día a día, puente con Jie): arregla fallas, mejora los flujos, corrige textos y aprueba envíos. **Desde el 30-nov también decide cómo se gestiona a las clientas**, incluidos los moldes nuevos de gestión (envíos, datos, rastreo, cambios y avisos de la tienda). Antes de encender uno, se corre en seco sobre casos reales y ella mira los ejemplos. **Desde el 30-nov arma y arregla ella misma los flujos de n8n del servicio al cliente** con su Claude, siguiendo `00-REGLAS/como-se-toca-n8n.md`. A ella se le habla en español simple y cercano, sin códigos.
-- **Martin** (dueño): aprueba la plata (reembolsos fuera de `soluciones.md` o de más de ~US$200), la salud, lo legal y los permisos o accesos. Si Karla pide algo de eso, se deja listo como propuesta y se le avisa a Martin; no se activa.
+- **Martin** (dueño): aprueba la plata (salvo las devoluciones, que decide Karla desde el 15-dic), la salud, lo legal y los permisos o accesos. Si Karla pide algo de eso, se deja listo como propuesta y se le avisa a Martin; no se activa.
 
 **Sincronizar siempre:**
 - Al empezar, `git pull` para traer lo que cambió el otro.
