@@ -2,6 +2,9 @@
 - Llegan como aviso de Shopify («Nuevo mensaje de cliente…»), así que el motor no les crea fila en `sac_respuestas` y Karla no los ve en Notion. Desde el 1-nov son 287 y ninguno entró.
 - **134 personas de los últimos 30 días sin ningún correo nuestro después de escribir.** Si alguien respondió por WhatsApp o dentro de Shopify, aquí no se ve.
 - Falta el arreglo: crear la fila con el correo de la persona, que viene en el cuerpo, y cuidar que la respuesta le llegue a ella y no a Shopify. Espera el OK de Martin o de Karla.
+- **Parte 1 hecha (Karla con Claude, 15-dic tarde), sin enviar nada:** 139 personas de los últimos 30 días sin correo nuestro después del formulario (250 mensajes). Por tipo: 34 piden su dinero, cancelar o dicen «estafa»; 82 «¿dónde está?»; 2 datos; 11 preguntas de producto o de compra; 10 otros. Por situación: 39 sin pedido con ese correo; 17 ya se entregaron después de que escribieron (se pueden cerrar); 12 dicen que no llegó, pero figura entregado; 64 sin entregar; 7 ya respondidos por otro hilo, con texto en Notion o reembolsados.
+  - **El grueso viene del cambio de etiqueta del 25 y 26-nov:** 43 tienen la guía vieja «cancelada» y **36 no tienen guía nueva** en el motor ni en los Excel de Jie (lista en el chat de Karla del 15-dic) → pedírselas a Jie antes de responder.
+  - Para los que tienen pedido se puede responder ya con `ops_alegres_correo_nuevo` (sale al correo de la persona, no a Shopify). Para los 39 sin pedido hace falta el arreglo del flujo (parte 2).
 
 ## 15-dic: tablero de indicadores para Martin
 - https://claude.ai/artifact/N7Tg1mhM9wcY4kpvGE5X2B (privado, lee Supabase en vivo al abrirlo). Las cuentas están al pie de la página.
