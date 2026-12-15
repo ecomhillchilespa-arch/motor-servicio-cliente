@@ -14,6 +14,10 @@
 - Piden más pruebas: #11335 (subirlas a más tardar el 20-dic), #13586, #13544 y #12617. Con guía muerta en Shopify: #12925, #13169, #14028, #13586 y #13544; falta la guía nueva de Jie.
 - Espera a Martin: sumar el correo del cliente a #11759 antes del 16-dic a las 20:00, quién entra al Shopify de Fresia (FS11065) y el acceso que pide Chargeflow.
 
+## 16-dic: Año Nuevo Chino 2027 (pedido de Martin a Karla)
+- Martin pide las fechas de cierre y vuelta de cada fábrica (férulas, bolsas y manuales, VisionPure y Lu) y de las paqueterías, para calcular la fecha límite para asegurar stock de cada producto. Quiere la respuesta el jueves 17 o el viernes 18-dic. Martin deja la venta diaria que espera.
+- Método, tabla para llenar y ejemplo: `40-STOCK/ano-nuevo-chino-2027.md`. Preguntas listas para WeChat (Kevin y Jie) y para Lu en el chat de Karla del 16-dic.
+
 ## 15-dic (martes): rutina diaria de correos, modo REAL
 - **Stock AlbaMed en rojo:** el último conteo de Jie es del 7-dic (803 en bodega, 196 por despachar) y después llegaron 400. Con la venta (~155 al día) faltan unas 150 férulas para lo ya vendido; con lo que dijo Jie el 10-dic, unas 580. Toca pedirle el conteo y que encargue ya (mensaje en el reporte).
 - Ayer Karla mandó 33 correos sin cambiar el cuerpo de ninguno (solo la hora del saludo). **Sheet de Jie: respondió las 27 filas del 13 y 14-dic** → 25 `jie_hecho` (guías nuevas en #16222, #16201, #16243, #16210, #16291, #15926, #16241 y #16396) y 2 `jie_no_puede` (#15849 y #15598, ya en tránsito).
