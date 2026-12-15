@@ -431,6 +431,14 @@ Hola {nombre}, muchas gracias por preguntar, qué bueno que te interesa 😊 Por
 Mariana
 ```
 
+## R20 · «El video es muy largo» (AlbaMed) · comentario público · aprobado por Karla el 15-dic
+Queja de que el anuncio tarda en explicar. No se oculta. Se le da la razón con buen humor y se resume en una línea, con el enlace.
+```
+Hola {nombre}, tienes razón, te lo resumo 😊 AlbaMed es una férula que se usa al dormir: lleva la mandíbula un poquito hacia adelante para que el aire pase mejor, y se ajusta en 25 posiciones. En este enlace ves el precio y los detalles.
+https://alegrestiendamexico.com/products/albamed-ferula-antirronquidos
+Mariana
+```
+
 ## R15 · Me llegó un producto diferente · comentario público
 ```
 Hola {nombre}, qué pena el mal rato, y muchas gracias por avisarnos 🙏 Ya te escribí por mensaje privado para revisar contigo lo que te llegó y resolverlo lo antes posible.
