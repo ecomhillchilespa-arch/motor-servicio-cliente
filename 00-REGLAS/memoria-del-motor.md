@@ -81,6 +81,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **15-dic (Karla con Claude):** el 3-dic Jie dijo que 5 paquetes devueltos por J&T (#11983, #12060, #12190, #12214, #12617) estaban en su bodega de México y que con la dirección y el teléfono los entregaban de nuevo. Las gestiones quedaron en `esperando_dato`, pero **a ninguna clienta se le escribió**: como no tenían conversación abierta, nada las sacaba a Notion. Una reclamó en Facebook («no se fíen»). **Cuando Jie pide un dato de una clienta que no tiene conversación abierta, ese mismo día se le escribe con `ops_alegres_correo_nuevo`** (Karla aprueba el texto en el chat). Una gestión `esperando_dato` sin correo a la clienta es un pendiente nuestro, no de ella.
+
 - **9-dic (Karla con Claude):** Mona avisó que la dirección de #15131 está mal, y el correo se armó sobre un mensaje que decía «Pedido #15131». Pero ese mensaje era de la clienta de #15134, que se equivocó de número; la de #15131 nunca respondió. El freno de Supabase (una conversación por persona) lo cerró y no salió. **El pedido de un correo se confirma por el correo de la clienta en `ordenes.email_clienta`, nunca por el número que ella escribe.**
 
 - **9-dic (Karla con Claude):** el molde B mandaba a las clientas al «WhatsApp de J&T 55 7100 1047», y 3 dijeron que ese WhatsApp no existe (#11757, #14300, #13553). En la página oficial de J&T no hay WhatsApp. Lo que sí hay es el chat «J&T chat» en jtexpress.mx, de 9:00 a 20:00. **A la clienta se le da el chat de jtexpress.mx con su guía JMX, nunca un número sacado de un directorio de internet.** Antes de dar un canal de una paquetería, se comprueba en su página oficial.
