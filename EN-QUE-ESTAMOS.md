@@ -5,6 +5,9 @@
 - **Gestiones nuevas 726 a 740** + 715 y 657 reabiertas: 14 filas para el Sheet (`para-sheet-jie-15dic.tsv`, incluye 721 a 723), consultas #13190, #12649, #13439, #13639, #15622 (Jie puso la misma guía en #15611) y #13466 (prueba de entrega). 251 (#13204) y 259 (#13370) pasaron a `por_enviar` con los datos para que J&T los entregue de nuevo.
 - **Ojo:** a #14997 se le dijo el 14-dic que la devolución ya estaba hecha: hacerla en Shopify. La clienta del hilo de #13466 escribe desde otro correo (confirmar que es ella). #10067: el reenvío sigue en el aeropuerto, se revisa mañana.
 - Quedan 36 sin texto (esperan a Jie). **Redes sin hacer hoy.**
+- **Tarde (Karla con Claude):**
+  - **Devueltos del 3-dic a los que nunca se les pidieron los datos:** #11983 (Monterrey), #12060 (Chalma), #12190 (Ensenada), #12214 (Guadalupe) y #12617 (San Cristóbal). J&T los regresó a su bodega de México a fines de noviembre; Jie dijo el 3-dic que con la dirección y el teléfono los vuelven a entregar, pero nadie les escribió. Correo nuevo armado y probado en seco con `ops_alegres_correo_nuevo` (pasa los frenos). **No se cargó: espera el OK de Karla** (el interruptor está encendido, sale en menos de 15 min).
+  - 4 conversaciones que entraron durante la rutina: #16523 (¿cuándo llega?, con molde), #12544 (DECIDE KARLA: el 9-dic se le prometió la devolución y no está en Shopify), #16663 (Uruguay, pedido duplicado #16664: gestión 743 para cancelarlo) y #16670 (dato, gestión 742, fila en `para-sheet-jie-15dic-tarde.tsv`).
 
 ## 14-dic (lunes): rutina diaria de correos, modo REAL
 - Desde el 10-dic Karla no ha mandado nada desde Notion: **hay 60 textos esperando su «✔ Enviar»** y 44 gestiones `por_enviar` para Jie. Las 25 filas del 13-dic (`para-sheet-jie-13dic.tsv`) todavía no están en el Sheet; las 20 del 11-dic ya tienen «Yes».
