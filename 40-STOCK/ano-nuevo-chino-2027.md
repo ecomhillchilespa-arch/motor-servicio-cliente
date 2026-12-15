@@ -12,12 +12,30 @@
 | Bolsas y manuales (papel) | | | | | | | |
 | VisionPure (fábrica del spray, por Jie) | | | | | | | |
 | VisionPure (Lu, si se trabaja con ella) | | | | | | | |
+| Fresia (fábrica de Fresia) | | | | | | | |
 | Bodega de Megafulfill (Jie empaca y despacha) | | | | — | — | — | |
 | Envío a México (YunExpress) | último retiro: | vuelve: | | — | — | — | |
 | Envío a Colombia, Perú y Uruguay (Sunyou) | último retiro: | vuelve: | | — | — | — | |
 | Envío a España (línea SFYD) | último retiro: | vuelve: | | — | — | — | |
 
 J&T Express en México no cierra por el Año Nuevo Chino: el atraso solo viene del lado de China.
+
+## Venta diaria que usa Martin para planificar (Martin a Karla, 16-dic)
+| Producto | Venta por día |
+|---|---|
+| AlbaMed | 150 |
+| VisionPure | 80 |
+| Fresia | 40 |
+
+**Unidades según los días que haya que cubrir** (venta diaria × días; falta sumar los pedidos que esperen salir ese día):
+
+| Días a cubrir | AlbaMed (150) | VisionPure (80) | Fresia (40) |
+|---|---|---|---|
+| 30 | 4.500 | 2.400 | 1.200 |
+| 35 | 5.250 | 2.800 | 1.400 |
+| 40 | 6.000 | 3.200 | 1.600 |
+| 45 | 6.750 | 3.600 | 1.800 |
+| 50 | 7.500 | 4.000 | 2.000 |
 
 ## 2. Cómo se calcula la fecha límite (lo explicó Martin)
 
