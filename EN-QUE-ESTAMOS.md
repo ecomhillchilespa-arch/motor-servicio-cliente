@@ -1,3 +1,11 @@
+## 🚩 15-dic: los mensajes del formulario de la tienda no entran a la cola
+- Llegan como aviso de Shopify («Nuevo mensaje de cliente…»), así que el motor no les crea fila en `sac_respuestas` y Karla no los ve en Notion. Desde el 1-nov son 287 y ninguno entró.
+- **134 personas de los últimos 30 días sin ningún correo nuestro después de escribir.** Si alguien respondió por WhatsApp o dentro de Shopify, aquí no se ve.
+- Falta el arreglo: crear la fila con el correo de la persona, que viene en el cuerpo, y cuidar que la respuesta le llegue a ella y no a Shopify. Espera el OK de Martin o de Karla.
+
+## 15-dic: tablero de indicadores para Martin
+- https://claude.ai/artifact/N7Tg1mhM9wcY4kpvGE5X2B (privado, lee Supabase en vivo al abrirlo). Las cuentas están al pie de la página.
+
 ## 15-dic: contracargos de tarjeta (Chargeflow)
 - La app carga las pruebas, pero **Alerts no evita contracargos desde el 16-oct** (Martin tiene un ticket abierto). Cómo funciona y cómo se vigila: `10-FLUJOS/disputas-shopify-chargeflow.md`.
 - Piden más pruebas: #11335 (subirlas a más tardar el 20-dic), #13586, #13544 y #12617. Con guía muerta en Shopify: #12925, #13169, #14028, #13586 y #13544; falta la guía nueva de Jie.
