@@ -6,6 +6,11 @@
 - **Gestiones nuevas 761 a 771**: 4 filas para el Sheet (`para-sheet-jie-16dic.tsv`), reenvíos #13691 y #14334 (mandaron dirección), J&T de nuevo #14122 y #13041 (esperando datos), prueba de entrega #14870, aduana España #12877, etiqueta VisionPure #14822. La 719 (#15829) pasó a `por_enviar` con la dirección; la 259 (#13370) suma teléfono y referencias.
 - Quedan 28 sin texto (esperan a Jie). **Redes sin hacer hoy.**
 
+## 🚩 16-dic: Fresia Skin entra al motor (Karla, con OK de Martin)
+- Su motor ya existía (correo, borradores, envío y rastreo), pero desde el 23-nov no salió ninguna respuesta: 55 borradores esperando, sin Notion y con el clasificador sin etiquetar.
+- **Paso 1 (16-dic):** 15 borradores para las clientas atrasadas, sin enviar. 8 con molde y 7 que decide Karla (FS11302, FS11305, FS11253 y FS11070 siguen sin salir de bodega; FS11249 se entregó en otra ciudad; a FS11064 le falta 1 crema; a FS11144 le llegó «otra marca»). Lu debe responder sobre los que no salen. Karla respondió algunos a mano en el correo de Fresia (desde aquí no se ven).
+- Siguen: que los correos de Fresia lleguen al Notion de Karla, que la rutina diaria incluya Fresia y que el clasificador reconozca los pedidos «FS».
+
 ## 🚩 15-dic: los mensajes del formulario de la tienda no entran a la cola
 - Llegan como aviso de Shopify («Nuevo mensaje de cliente…»), así que el motor no les crea fila en `sac_respuestas` y Karla no los ve en Notion. Desde el 1-nov son 287 y ninguno entró.
 - **134 personas de los últimos 30 días sin ningún correo nuestro después de escribir.** Si alguien respondió por WhatsApp o dentro de Shopify, aquí no se ve.
