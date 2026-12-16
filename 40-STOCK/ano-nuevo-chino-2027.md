@@ -12,7 +12,7 @@
 | Bolsas y manuales (papel) | | | | | | | |
 | VisionPure (fábrica del spray, por Jie) | | | | | | | |
 | VisionPure (Lu, si se trabaja con ella) | | | | | | | |
-| Fresia (fábrica de Fresia) | | | | | | | |
+| Fresia (fábrica de Fresia, por Lu) | **lunes 1-feb-2027** (también último despacho) | **sábado 13-feb** | 12 | **12 a 15** (producto personalizado, desde que se confirma) | — (Lu despacha directo) | No produce, pero **puede dejar stock hecho antes si se le da la demanda estimada** | Lu, WhatsApp «Martin-VIP-Fresia Skin», 16-dic 3:39: «The last day of production and delivery before the festival is February 1, 2027… Production will resume on February 13». **Pedido personalizado confirmado a más tardar el viernes 16-ene**; recomienda pedir a principios de enero. |
 | Bodega de Megafulfill (Jie empaca y despacha) | | | | — | — | — | |
 | Envío a México (YunExpress) | último retiro: | vuelve: | | — | — | — | |
 | Envío a Colombia, Perú y Uruguay (Sunyou) | último retiro: | vuelve: | | — | — | — | |
@@ -61,6 +61,14 @@ Se cuentan tres tramos, para no quedarse ningún día sin producto:
 - **Días que hay que cubrir:** 26 + 10 + 5 = 41.
 - Con una venta de 150 al día: **150 × 41 = 6.150 férulas** en la bodega de Jie el 25-ene, más los pedidos que esperen salir.
 - Si Kevin hace 4.000 por semana, 6.150 le toman unas 2 semanas, más 3 días de envío y 3 de margen. **Fecha límite para pedir: alrededor del 4-ene.**
+
+## Fresia: la cuenta con lo que dijo Lu (16-dic)
+- Cerrada del 1 al 13-feb: **12 días**. Al volver tarda **12 a 15 días** en producir (se toma 15). Colchón: 5 días.
+- **Días que hay que cubrir:** 12 + 15 + 5 = **32**.
+- **Unidades que tienen que estar listas el 1-feb:** 40 al día × 32 = **1.280 cremas**, más los pedidos que ese día esperen salir.
+- **Fecha límite:** confirmar el pedido a Lu **antes del viernes 16-ene**. Lu sugiere hacerlo a principios de enero.
+- Ojo: Martin ya encargó 1.000 cremas con la etiqueta Fresia el 14-dic. Lu dice que se van a terminar pronto. Esas 1.000 no alcanzan para cubrir el cierre si se venden 40 al día desde ahora.
+- Falta preguntarle a Lu: ¿hasta qué día retira la paquetería (YunExpress) y cuándo vuelve a retirar? En esos días los pedidos se atrasan aunque haya stock.
 
 ## 3. Lo que falta
 - [ ] Mandar las preguntas a Kevin y Jie (WeChat) y a Lu.
