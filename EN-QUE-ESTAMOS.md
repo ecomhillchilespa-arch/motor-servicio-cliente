@@ -6,6 +6,11 @@
 - **Gestiones nuevas 761 a 771**: 4 filas para el Sheet (`para-sheet-jie-16dic.tsv`), reenvíos #13691 y #14334 (mandaron dirección), J&T de nuevo #14122 y #13041 (esperando datos), prueba de entrega #14870, aduana España #12877, etiqueta VisionPure #14822. La 719 (#15829) pasó a `por_enviar` con la dirección; la 259 (#13370) suma teléfono y referencias.
 - Quedan 28 sin texto (esperan a Jie). **Redes sin hacer hoy.**
 
+## 16-dic tarde: chat Alegres Store (5) cruzado
+- Pasaron a `jie_hecho`: #9888 (reenvío YT2635000707056015), #11679 (reenvío de 1 frasco, YT2635000706877403), #13204, #13370 y #13578 (J&T reentrega con la dirección nueva) y #14064 (por error se le mandaron 2 juegos: no falta nada). Las consultas 752 a 760 (CO/PE/UY) pasaron a `enviado`.
+- **Decide Karla:** #8152 (frasco vacío de fábrica, Mona cobra el reenvío), #12029 (sigue en J&T desde el 20-nov y Mona no respondió al reenvío), #10212 (J&T ya no reentrega, Jie nos devuelve el costo, pero a la clienta le prometimos reenvío) y #11874 (falta el teléfono: pedírselo).
+- **Faltan 2 Excel de Mona del 15-dic** («New tracking number.xls», que serían las guías de los 36 con cambio de etiqueta, y «Logistics Update for South American Countries (2).xlsx», la respuesta de CO/PE/UY). El zip vino sin archivos.
+
 ## 🚩 16-dic: Fresia Skin entra al motor (Karla, con OK de Martin)
 - Su motor ya existía (correo, borradores, envío y rastreo), pero desde el 23-nov no salió ninguna respuesta: 55 borradores esperando, sin Notion y con el clasificador sin etiquetar.
 - **Paso 1 (16-dic):** 15 borradores para las clientas atrasadas, sin enviar. 8 con molde y 7 que decide Karla (FS11302, FS11305, FS11253 y FS11070 siguen sin salir de bodega; FS11249 se entregó en otra ciudad; a FS11064 le falta 1 crema; a FS11144 le llegó «otra marca»). Lu debe responder sobre los que no salen. Karla respondió algunos a mano en el correo de Fresia (desde aquí no se ven).
