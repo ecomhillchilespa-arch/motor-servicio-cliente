@@ -49,9 +49,10 @@ Equipo Fresia Skin
 - Textos completos: `scratchpad/fresia_tel.py` del 16-dic.
 
 ## Pedidos con algo pendiente (16-dic)
-- **Esperan teléfono o dirección:** #1002, FS11134, 11155, 11214, 11245, 11252, 11253, 11302, 11305, 11365, 11438, 11474, 11547, 11549, 11550, 11554 y 11579. FS11476 ya respondió (7711830430 → Lu).
+- **Esperan teléfono o dirección:** #1002, FS11134, 11155, 11214, 11252, 11302, 11305, 11365, 11438, 11474, 11547, 11549, 11550, 11554 y 11579.
+- **Ya respondieron y se le pasó a Lu (16-dic):** FS11476 (teléfono), FS11253 (dirección completa y teléfono), FS11245 (teléfono). Esperar sus guías.
+- **FS11213:** Ana mandó la dirección completa en Mérida y se le pasó a Lu para el reenvío (16-dic). Se le pidió confirmar el teléfono.
 - **FS11070:** teléfono pasado a Lu el 16-dic. Esperar su guía.
 - **FS11452:** la dirección queda fuera de zona. Se le pidió otra dirección o, si no tiene, se le ofrece la devolución.
 - **FS11249:** Lu lo está reenviando a Querétaro (4-dic). Pedir la guía.
 - **FS11064:** dice que le faltó 1 crema del 2x1, pero Lu dice que compró 1 (pagó $649, el precio de 1). Falta decidir.
-- **FS11213:** devuelto por dirección incompleta. Se le pidió la dirección para reenviar con Lu.
