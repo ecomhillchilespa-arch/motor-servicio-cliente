@@ -9,6 +9,7 @@
 ## 🚩 16-dic: Fresia Skin entra al motor (Karla, con OK de Martin)
 - Su motor ya existía (correo, borradores, envío y rastreo), pero desde el 23-nov no salió ninguna respuesta: 55 borradores esperando, sin Notion y con el clasificador sin etiquetar.
 - **Paso 1 (16-dic):** 15 borradores para las clientas atrasadas, sin enviar. 8 con molde y 7 que decide Karla (FS11302, FS11305, FS11253 y FS11070 siguen sin salir de bodega; FS11249 se entregó en otra ciudad; a FS11064 le falta 1 crema; a FS11144 le llegó «otra marca»). Lu debe responder sobre los que no salen. Karla respondió algunos a mano en el correo de Fresia (desde aquí no se ven).
+- **16-dic 7:22 (hora de México): salieron 7** por el WF-R2 de Fresia: FS11519, FS11373, FS11452, Lourdes (sin pedido), FS11329, FS11244 y FS11213. FS11297 no se mandó porque la clienta escribió el 12-dic «Confirmo el pedido. Gracias». A FS11244 el 26-nov se le prometió la guía digital «en unos minutos» y nunca se le mandó: falta el enlace del PDF «Protocolo Piel Lisa».
 - Siguen: que los correos de Fresia lleguen al Notion de Karla, que la rutina diaria incluya Fresia y que el clasificador reconozca los pedidos «FS».
 
 ## 🚩 15-dic: los mensajes del formulario de la tienda no entran a la cola
