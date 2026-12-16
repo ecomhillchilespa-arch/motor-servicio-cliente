@@ -70,7 +70,8 @@ def revisar(tipo, texto):
         errores.append(f'muy largo: {len(t)} caracteres (máximo {limite} en un {tipo})')
 
     # Saludo con nombre. En redes no va la hora del día: no sabemos cuándo lo lee.
-    if not re.match(r'^hola[ ,]', low):
+    # «¡Hola!» vale cuando no se sabe el nombre (Karla, 2-dic); «Hola,» solo, no.
+    if not (re.match(r'^hola [^,]', low) or re.match(r'^¡hola!', low)):
         errores.append('parte con "Hola {nombre}," (sin "estimado", sin hora del día)')
     if re.search(r'estimad[oa]', low):
         errores.append('nada de "estimado/a": suena a corporación')
