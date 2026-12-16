@@ -9,7 +9,8 @@
 ## 16-dic tarde: chat Alegres Store (5) cruzado
 - Pasaron a `jie_hecho`: #9888 (reenvío YT2635000707056015), #11679 (reenvío de 1 frasco, YT2635000706877403), #13204, #13370 y #13578 (J&T reentrega con la dirección nueva) y #14064 (por error se le mandaron 2 juegos: no falta nada). Las consultas 752 a 760 (CO/PE/UY) pasaron a `enviado`.
 - **Decide Karla:** #8152 (frasco vacío de fábrica, Mona cobra el reenvío), #12029 (sigue en J&T desde el 20-nov y Mona no respondió al reenvío), #10212 (J&T ya no reentrega, Jie nos devuelve el costo, pero a la clienta le prometimos reenvío) y #11874 (falta el teléfono: pedírselo).
-- **Faltan 2 Excel de Mona del 15-dic** («New tracking number.xls», que serían las guías de los 36 con cambio de etiqueta, y «Logistics Update for South American Countries (2).xlsx», la respuesta de CO/PE/UY). El zip vino sin archivos.
+- **Excel de Mona leídos (16-dic):** «New tracking number» trae las guías de los **36 con cambio de etiqueta, y las 36 ya se entregaron entre el 3 y el 11-dic** (yuntrack). 35 escribieron antes de la entrega: no se responden. **#13639 (Edgar) escribió el 15-dic** que no le llegó, pero J&T lo marca entregado el 4-dic en Tulancingo de Bravo: correo de reclamo armado (espera el OK de Karla). Colombia: la bodega de Prindel está saturada y el segundo tramo salía el 16-dic. Perú y Uruguay: en tránsito con el correo local. Gestiones 752 a 760 en `jie_hecho`.
+- **Faltaban 2 Excel de Mona del 15-dic** («New tracking number.xls», que serían las guías de los 36 con cambio de etiqueta, y «Logistics Update for South American Countries (2).xlsx», la respuesta de CO/PE/UY). El zip vino sin archivos.
 
 ## 🚩 16-dic: Fresia Skin entra al motor (Karla, con OK de Martin)
 - Su motor ya existía (correo, borradores, envío y rastreo), pero desde el 23-nov no salió ninguna respuesta: 55 borradores esperando, sin Notion y con el clasificador sin etiquetar.
