@@ -8,13 +8,13 @@
 
 | | Último día que produce o despacha | Día que vuelve | Días cerrada | Días para producir al volver | Días de envío a la bodega de Jie | ¿Tiene stock durante el cierre? | Fuente y fecha |
 |---|---|---|---|---|---|---|---|
-| Férulas AlbaMed (Kevin, Xiamen Situ Crafts) | | | | | 1 a 3 | | |
-| Bolsas y manuales (papel) | | | | | | | |
+| Férulas AlbaMed (fábrica «Liquor» en el WeChat) | **domingo 25-ene-2027** | **domingo 14-feb** (y despacha 1 semana después, ~21-feb) | 20 (+7 sin despachar) | 8 a 10 desde el pedido hasta la bodega de Jie | incluido en los 8 a 10 | No dijo que deje stock | Liquor, WeChat 15-dic 21:52: «Our Chinese New Year holiday is from January 25 to February 14… it is best to place the final order by January 17… Shipment can be made one week after the holiday ends». |
+| Bolsas y manuales (papel) | 25-ene (igual que las férulas) | 14-feb | 20 | | | **Quedan 2.300 bolsas y manuales** después de los pedidos actuales | Liquor, WeChat 15-dic 21:34 y 21:52 |
 | VisionPure (fábrica del spray, por Jie) | | | | | | | |
 | VisionPure (Lu, si se trabaja con ella) | | | | | | | |
 | Fresia (fábrica de Fresia, por Lu) | **lunes 1-feb-2027** (también último despacho) | **sábado 13-feb** | 12 | **12 a 15** (producto personalizado, desde que se confirma) | — (Lu despacha directo) | No produce, pero **puede dejar stock hecho antes si se le da la demanda estimada** | Lu, WhatsApp «Martin-VIP-Fresia Skin», 16-dic 3:39: «The last day of production and delivery before the festival is February 1, 2027… Production will resume on February 13». **Pedido personalizado confirmado a más tardar el viernes 16-ene**; recomienda pedir a principios de enero. |
 | Bodega de Megafulfill (Jie empaca y despacha) | | | | — | — | — | |
-| Envío a México (YunExpress) | último retiro: | vuelve: | | — | — | — | |
+| Envío a México (YunExpress) | último retiro: | vuelve: | | — | — | — | Jie, WeChat 15-dic 21:41: «Logistics companies don't usually announce their holiday schedules this early. I don't have any information yet.» Volver a preguntar a principios de enero. |
 | Envío a Colombia, Perú y Uruguay (Sunyou) | último retiro: | vuelve: | | — | — | — | |
 | Envío a España (línea SFYD) | último retiro: | vuelve: | | — | — | — | |
 
@@ -61,6 +61,14 @@ Se cuentan tres tramos, para no quedarse ningún día sin producto:
 - **Días que hay que cubrir:** 26 + 10 + 5 = 41.
 - Con una venta de 150 al día: **150 × 41 = 6.150 férulas** en la bodega de Jie el 25-ene, más los pedidos que esperen salir.
 - Si Kevin hace 4.000 por semana, 6.150 le toman unas 2 semanas, más 3 días de envío y 3 de margen. **Fecha límite para pedir: alrededor del 4-ene.**
+
+## AlbaMed: la cuenta con lo que dijo la fábrica (15-dic)
+- La fábrica cierra el 25-ene y vuelve el 14-feb, pero **despacha una semana después** (~21-feb) y llega a Jie unos 2 días más tarde (~23-feb).
+- **Días que hay que cubrir sin férulas nuevas:** del 25-ene al 23-feb = 29 días, más 5 de colchón = **34 días**.
+- **Férulas que tienen que estar en la bodega de Jie el 25-ene:** 150 al día (cifra de Martin) × 34 = **5.100**, más los pedidos que ese día esperen salir. Con la venta real de diciembre (~130 al día), son 4.420.
+- **Bolsas y manuales:** se necesitan los mismos ~5.100, y **quedan 2.300**. Hay que encargar unos 2.800 más (o lo que Martin decida), con su propio plazo (unos 10 días).
+- **Fecha límite:** la fábrica dice «el último pedido, antes del 17-ene», pero eso vale para un pedido normal (8 a 10 días). 5.100 férulas son mucho más que un lote normal, y la fábrica hace de 3.000 a 5.000 por semana (antes del Año Nuevo hay fila). **Conviene confirmar el pedido grande a principios de enero** y preguntarle a la fábrica cuánto tarda con esa cantidad.
+- Esto se suma al problema de hoy: el 16-dic hay **785 férulas vendidas sin salir** y faltan unas 600 para el 26-dic (ver «Lo que falta»).
 
 ## Fresia: la cuenta con lo que dijo Lu (16-dic)
 - Cerrada del 1 al 13-feb: **12 días**. Al volver tarda **12 a 15 días** en producir (se toma 15). Colchón: 5 días.
