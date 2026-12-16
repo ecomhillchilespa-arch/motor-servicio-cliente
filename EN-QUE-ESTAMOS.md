@@ -1,3 +1,11 @@
+## 16-dic (miércoles, 9:00): rutina diaria de correos, modo REAL
+- **Stock AlbaMed en rojo** (último conteo de Jie: 7-dic, hace 9 días; faltan ~275 férulas para lo vendido). Toca pedir el conteo y que encargue ya. **Contracargo #11335 vence en 9 días** (subir pruebas a más tardar el 20-dic).
+- Ayer Karla no cambió el cuerpo de ningún texto. **#16523 salió con la plantilla de WF-R1** en vez del texto de Notion (ya pasó el 5-dic con #15405): revisar WF-R1. **Sheet de Jie: «Yes» en las 23 filas del 14 al 16-dic** → gestiones 715 y 721 a 751 en `jie_hecho` (guías nuevas en #16585, #16598, #16601, #16614, #16618).
+- 88 sin texto → **25 cerradas** (20 datos que Jie ya cargó, #15442, #13439 ya llegó, #15622, #15115 agradecen, #13268 vacío). **1 salió sola**: guía nueva J&T #15546 (despegó hoy). **29 textos en Notion**: con molde #16068, #16710, #16378, #15445, #15595, #14461, #16614, #16676, #16598, #12881, Julio (pago contra entrega); espera a Jie con algo real #14122, #13142, #8152; DECIDE KARLA #15169, #14870, #13041, #12877, #12997, #12544, #13816, #14822, #14747, #14526, #12389, #12060; DECIDE MARTIN #10172 (Profeco) y la pregunta de cataratas (sin pedido); BUSCAR EN SHOPIFY Eduardo.
+- **Ojo, devoluciones dichas y no hechas:** #12997 (8-dic) y #12544 (ayer salió «ya quedó completa») siguen pagados en la base y piden comprobante. Revisarlo hoy en Shopify.
+- **Gestiones nuevas 761 a 771**: 4 filas para el Sheet (`para-sheet-jie-16dic.tsv`), reenvíos #13691 y #14334 (mandaron dirección), J&T de nuevo #14122 y #13041 (esperando datos), prueba de entrega #14870, aduana España #12877, etiqueta VisionPure #14822. La 719 (#15829) pasó a `por_enviar` con la dirección; la 259 (#13370) suma teléfono y referencias.
+- Quedan 28 sin texto (esperan a Jie). **Redes sin hacer hoy.**
+
 ## 🚩 15-dic: los mensajes del formulario de la tienda no entran a la cola
 - Llegan como aviso de Shopify («Nuevo mensaje de cliente…»), así que el motor no les crea fila en `sac_respuestas` y Karla no los ve en Notion. Desde el 1-nov son 287 y ninguno entró.
 - **134 personas de los últimos 30 días sin ningún correo nuestro después de escribir.** Si alguien respondió por WhatsApp o dentro de Shopify, aquí no se ve.
