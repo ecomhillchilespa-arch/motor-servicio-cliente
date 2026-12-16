@@ -14,6 +14,10 @@
 - Piden más pruebas: #11335 (subirlas a más tardar el 20-dic), #13586, #13544 y #12617. Con guía muerta en Shopify: #12925, #13169, #14028, #13586 y #13544; falta la guía nueva de Jie.
 - Espera a Martin: sumar el correo del cliente a #11759 antes del 16-dic a las 20:00, quién entra al Shopify de Fresia (FS11065) y el acceso que pide Chargeflow.
 
+## 16-dic: Karla con Claude
+- **Contracargo #11759 respondido en Shopify** (captura del correo del cliente del 6-nov + texto con compra y entrega). Falta avisarle a Martin.
+- **23 filas pegadas en el Sheet de Jie** (15 del 14 y 15-dic + 8 datos nuevos, gestiones 744 a 751) → `enviado`. #9888 mandó su dirección para el reenvío (gestión 62, `por_enviar`, va en el mensaje a Jie con la plantilla).
+
 ## 16-dic: Año Nuevo Chino 2027 (pedido de Martin a Karla)
 - Martin pide las fechas de cierre y vuelta de cada fábrica (férulas, bolsas y manuales, VisionPure y Lu) y de las paqueterías, para calcular la fecha límite para asegurar stock de cada producto. Quiere la respuesta el jueves 17 o el viernes 18-dic. Martin deja la venta diaria que espera.
 - Método, tabla para llenar y ejemplo: `40-STOCK/ano-nuevo-chino-2027.md`. Preguntas listas para WeChat (Kevin y Jie) y para Lu en el chat de Karla del 16-dic.
