@@ -3,6 +3,8 @@
 - Ayer Karla no cambió el cuerpo de ningún texto. **#16710 salió con la plantilla de WF-R1** en vez del de Notion: es la 3.ª vez (#15405, #16523, #16710). El Sheet de Jie no cambió desde el 16-dic.
 - 65 conversaciones nuevas → **5 cerradas** (#13175, #15546, #15960 agradecen; #14747 y #13816 agradecen pero esperan su devolución: **#14747 recibió «ya quedó hecha» y la base dice 0**, confirmarlo en Shopify). **1 salió sola**: «¿dónde está?» #15853 (despegó hoy). **30 textos en Notion**: con molde #13204, #13370 (J&T los entrega de nuevo), #9888 (reenvío), #13444, #15970 (Colombia), #14098, #13526 (aduana UY/PE), #15642, #15633 (España), #16585, #16241 (guía nueva), #16614, #16430 (fecha), #16676, #15127 (molde B), #16832 (respondió vacío), Sergio (¿caduca?); DECIDE KARLA #13466, #12544, #12997 (ARN), #6712, #14004, #12287, #14863, #13810, #14728, #12699, #16692 (viaja hoy), #5651; BUSCAR EN SHOPIFY 1 sin pedido.
 - **Gestiones nuevas 781 a 792** (11 filas para el Sheet en `para-sheet-jie-17dic.tsv`, más #16412 reabierta) y #15750 (dato tarde, ya despegó: pasarlo a J&T). La 768 (#13041) pasó a `por_enviar` con los datos para la nueva entrega.
+- **WF-R1 pisa los textos de Notion:** propuesto a Martin en el issue #13. La plantilla automática de las ~15:00 UTC sale sin mirar si la fila ya tiene `texto_para_karla`.
+- **Devoluciones que siguen sin verse en Shopify (17-dic 17:42):** #12544, #12997, #16664 y #14747. Karla las revisa en Shopify. Sus textos no se mandan hasta que aparezcan.
 - Quedan 36 sin texto (datos que esperan a Jie, reenvíos #13691 y #14334, #7702 espera cómo se ajusta AlbaMed, y los viejos de octubre y noviembre). **Redes sin hacer hoy.**
 
 ## 16-dic (miércoles, 9:00): rutina diaria de correos, modo REAL
