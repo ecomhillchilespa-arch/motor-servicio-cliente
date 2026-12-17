@@ -78,6 +78,9 @@ Se cuentan tres tramos, para no quedarse ningún día sin producto:
 - Ojo: Martin ya encargó 1.000 cremas con la etiqueta Fresia el 14-dic. Lu dice que se van a terminar pronto. Esas 1.000 no alcanzan para cubrir el cierre si se venden 40 al día desde ahora.
 - Falta preguntarle a Lu: ¿hasta qué día retira la paquetería (YunExpress) y cuándo vuelve a retirar? En esos días los pedidos se atrasan aunque haya stock.
 
+## Reporte parcial para Martin (17-dic, armado con Karla)
+Se le pasó lo que había el 17-dic para que vaya sacando números. Faltan: la fábrica de VisionPure (por Jie), el último día de la bodega de Jie, si las fechas de Lu valen para VisionPure y las paqueterías (en enero).
+
 ## 3. Lo que falta
 - [ ] Mandar las preguntas a Kevin y Jie (WeChat) y a Lu.
 - [ ] Anotar las respuestas en la tabla de arriba, con la frase textual y la fecha.
