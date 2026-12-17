@@ -55,6 +55,7 @@ Un usuario escribió en un anuncio: «cuando respondas no uses la IA, no queda c
 | Pendientes sin respuesta escrita todavía | tabique / desviación, tienda física, párpado o mácula, envíos a Baleares (Mallorca) | Martin (salud) / Karla (España) |
 
 ## Arreglos de raíz que salieron de redes
+- **Pago en OXXO o en efectivo (dato para Martin, 16-dic):** en una semana lo pidieron Violeta Pérez («no tengo tarjeta, ¿dónde pago en efectivo?»), Francisco Javier Ibáñez («si se pudiera pagar en OXXO… muchas personas como yo») y Julio (pago contra entrega, en correo), además de los R02 de siempre. A Francisco se le dijo que se le pasó al equipo. Decide Martin (es plata y pasarela de pago).
 - **Caja Dr. Harryi (1-dic):** 4 comentarios en 2 días (Javier, Clean, Griselda, Ruth) dicen que no les llegó VisionPure, y en público parece que mandamos otro producto. Propuesta: que cada caja Dr. Harryi lleve una tarjeta en español («es VisionPure, misma fórmula» + forma de uso) y que los lotes nuevos salgan con la etiqueta VisionPure. Como seguro tiene un cargo de Jie, **Karla decidió proponérsela primero a Martin** (1-dic). **Martin, 2-dic: «buen intento pero no sé si realmente ayude».** Queda descartado: se sigue respondiendo con R08.
 
 ## Correcciones de Karla
