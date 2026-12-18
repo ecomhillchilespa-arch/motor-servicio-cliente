@@ -53,6 +53,11 @@ def revisar(texto, clienta=''):
     t = texto.strip()
     low = t.lower()
 
+    # 0. Palabras para rellenar que quedaron sin cambiar (#12997 recibió «ARN_PEGAR», 17-dic)
+    m = re.search(r'\w*PEGAR\b|\{[^}]*\}', t)
+    if m:
+        errores.append(f'"{m.group(0)}": quedó una palabra para rellenar; poner el dato o quitar la frase')
+
     # 1. Dos puntos dentro de una frase (se permiten links, horas y líneas de formulario "Campo:")
     for n, linea in enumerate(t.splitlines(), 1):
         l = linea.strip()

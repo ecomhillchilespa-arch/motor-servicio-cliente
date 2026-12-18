@@ -1,3 +1,13 @@
+## 18-dic (viernes, 9:00): rutina diaria de correos, modo REAL
+- **Stock AlbaMed en rojo:** último conteo de Jie del 7-dic (hace 11 días). Hay unas 978 férulas vendidas del 11 al 17-dic sin primer escaneo y se venden ~145 al día. Jie dijo ayer que llegan 1.300 a más tardar el lunes 21 y 400 el 17: falta confirmar si las 400 llegaron y si son parte de las 1.300. **Contracargos:** ninguno vence en 10 días o menos (el más cercano es #13586, el 3-ene). Ya no aparecen #11335 ni #9534 en «needs_response».
+- **Sheet de Jie: respondió las 17 filas del 17-dic** → 16 «Yes» y 1 «No» (#15750, ya en camino).
+- **20 cerradas, 3 salen solas** («¿dónde está?» #15836, #15036 España, #15031 Colombia) **y 43 textos en Notion** (46 textos pasaron el revisor). Quedan 21 sin texto: 11 datos para el Sheet, 6 que esperan a J&T o a Mona, #7702 (ajuste de AlbaMed) y los reenvíos viejos #7357, #9703 y #7913.
+- **🚩 12 datos del 30-nov nunca llegaron al Sheet de Jie** aunque figuraban como enviados (#14612, #14678, #14733, #14591, #14977, #14532, #14543, #14670, #14657, #13867, #14457, #14907), más #14913 del 4-dic. Los 5 cambios de dirección y #14913 (J&T falló el 13-dic) volvieron a `por_enviar`.
+- **🚩 #12997 recibió ayer un correo con «ARN_PEGAR» escrito.** El revisor de Python ya frena esos textos; falta `ops_alegres_revisor` en Supabase.
+- **🚩 Devoluciones prometidas que siguen en $0 en la base:** #6712 (muy molesto, prometida 3 veces) y #11621 (desde el 3-nov). Sus textos dicen «hoy sale»: primero Shopify, después «✔ Enviar».
+- **Gestiones 793 a 809:** 12 filas para el Sheet (`para-sheet-jie-18dic.tsv`) y los mensajes para Mona (en el chat de la rutina). Con datos listos: #14122, #13365, #13142, #11117 (figura «abandonado» desde el 16-dic), #13874 (otro código postal, 72477) y #13810 (reenvío con regalo). 10 gestiones viejas se cerraron porque el pedido ya se entregó.
+- **Factura (#16399, empresa de España):** decide Martin si emitimos facturas (pendiente desde noviembre).
+- **Redes sin hacer: 241 comentarios abiertos en Notion, sin texto, desde el 9-dic.**
 ## 17-dic (jueves, 9:00, corrió a las 10:00): rutina diaria de correos, modo REAL
 - **Stock AlbaMed en rojo:** último conteo de Jie del 7-dic (hace 10 días); con 803 en bodega, 196 por despachar y 400 llegadas, faltan unas 419 férulas para lo ya vendido (~147 al día). Toca pedir el conteo y que encargue ya. **Contracargos:** #11335 vence en 8 días (20-dic para subir pruebas) y #9534 en 10 días.
 - Ayer Karla no cambió el cuerpo de ningún texto. **#16710 salió con la plantilla de WF-R1** en vez del de Notion: es la 3.ª vez (#15405, #16523, #16710). El Sheet de Jie no cambió desde el 16-dic.
