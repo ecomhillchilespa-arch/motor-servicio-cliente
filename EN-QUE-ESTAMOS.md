@@ -1,3 +1,17 @@
+## 19-dic (sábado, 9:00): rutina diaria de correos, modo REAL
+- **Stock AlbaMed en rojo:** último conteo de Jie del 7-dic (hace 12 días). Contando solo las 400 del 10-dic, faltan unas 698 férulas para lo ya vendido (~144 al día). Hay unas 1.250 vendidas del 11 al 19-dic sin primer movimiento. Esperadas: 1.300 a más tardar el lunes 21. **Contracargos:** ninguno vence en 10 días o menos. Nuevo hoy: #15628 (fraude, $699, vence en 14 días).
+- **Sheet de Jie:** «Yes» en las 12 filas del 18-dic (gestiones 793 a 804 en `jie_hecho`). #14913 ya se había entregado el 14-dic (476 cerrada).
+- **15 cerradas, 1 salió sola** («¿dónde está?» #15094, España) **y 27 textos en Notion:** 13 con molde, 2 que esperan a Mona, 11 DECIDE KARLA y 1 DECIDE MARTIN (#10172, ya puso la queja en Profeco). Quedan 19 sin texto: 12 datos para el Sheet, 4 que esperan a Mona (#13204, #13810, #14122, #13365) y los reenvíos viejos #7357, #9703 y #7913, pedidos el 24-nov y sin guía.
+- **Desde el 18-dic en la mañana esperan el «✔ Enviar» unos 40 textos de Notion.** Urgentes: #14922 (ya está en el punto de entrega con la calle mala), #14612 y #14678.
+- **🚩 #13874:** su reenvío volvió al remitente en China hoy. Hay que pedir otro con la dirección completa (gestión 585 en `por_enviar`).
+- **🚩 #14334:** J&T lo marcó entregado en San Quintín el 18-dic y el cliente vive en Puerto Vallarta. El pago sigue pendiente: mirar Shopify antes de reenviar (766 en `por_enviar`).
+- **🚩 #12617:** mandó sus datos para recibirlo, pero tiene un contracargo abierto desde el 2-dic. No se pide la entrega hasta que Karla decida.
+- **🚩 #10067:** J&T no encontró la calle el 18-dic. Su fila de Notion ya tiene la guía JMX101893325482.
+- **Devoluciones por comprobar en Shopify (la base dice $0 y los clientes preguntan):** #13117 ($899, dicha el 14-dic) y #10172 ($659, dicha el 16-dic). Celeste, sin pedido, espera desde el 9-oct.
+- **La del «#2548» es #12199:** J&T lo marca entregado el 13-dic y ella escribió el 14-dic que no lo tiene.
+- **Gestiones nuevas 824 a 837** (13 filas en `para-sheet-jie-19dic.tsv` y #14300 para Mona); 251 (#13204), 585 y 766 reabiertas.
+- **Promesas con guía ya en movimiento, sin correo abierto:** #9408 despegó hoy (JMX101892706132). #14491, #10656 y #9888 están en el aeropuerto. #10085 y #10700 se entregaron el 18-dic.
+- **Redes: 31 comentarios** → 14 con molde listos, 8 propuestas, 4 que conviene archivar sin responder, 4 DECIDE MARTIN (salud) y 1 archivado solo.
 ## 18-dic (viernes, 9:00): rutina diaria de correos, modo REAL
 - **Stock AlbaMed en rojo:** último conteo de Jie del 7-dic (hace 11 días). Hay unas 978 férulas vendidas del 11 al 17-dic sin primer escaneo y se venden ~145 al día. Jie dijo ayer que llegan 1.300 a más tardar el lunes 21 y 400 el 17: falta confirmar si las 400 llegaron y si son parte de las 1.300. **Contracargos:** ninguno vence en 10 días o menos (el más cercano es #13586, el 3-ene). Ya no aparecen #11335 ni #9534 en «needs_response».
 - **Stock, respuesta de Jie (18-dic, por privado):** «The factory doesn't need 8–10 days for production; they told me they can complete it within 5 days. Therefore, I will purchase another 500 units today.» Liquor había dicho el 15-dic que de pedido a bodega son 8 a 10 días. No aclaró si las 400 llegaron ni si son parte de las 1.300. Pasarlo al Sheet de stock («STOCK encargos»).

@@ -85,6 +85,7 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **19-dic (rutina diaria):** a #13204 se le mandó el 17-dic el enlace de J&T con la guía JMX de siempre, y J&T le dijo por teléfono que esa es la del envío devuelto y que la nueva entrega lleva otro número. **Cuando J&T entrega de nuevo un paquete devuelto, no se manda el enlace de la guía vieja: se le pide a Mona el número nuevo y recién ahí se escribe con el enlace.** Vale para #13142, #14122, #13365, #13370, #13578, #14300 y #11117.
 - **18-dic (rutina diaria):** tres fallas que se repiten.
   - **Una gestión `enviado` no prueba que la fila esté en el Sheet de Jie.** 12 datos del 30-nov y 1 del 4-dic figuraban como enviados y nunca se pegaron; 5 eran cambios de dirección y nadie lo vio en 18 días. **Cada día se cruzan los números de los `para-sheet-jie-*.tsv` con el CSV del Sheet**, y lo que no esté vuelve a `por_enviar`.
   - **Un correo con el cuerpo vacío en la base (`correos.cuerpo` nulo), o que parece no traer el dato, se abre en Gmail antes de decir «nos llegó vacío».** #13142 mandó su dirección completa el 9-dic y se la pedimos otra vez; #16832 había escrito sus datos dentro de nuestro propio correo citado.
