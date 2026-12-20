@@ -12,7 +12,7 @@
 - **España tarda más de 18 días:** de los entregados desde noviembre, la mitad llegó en 17 días y el 90 % en 22. Propuesta para Karla y Martin: subir `dias_llegada_es` de 18 a 22.
 - **J&T no pudo entregar:** #15629 y #15978 ya tienen la guía JMX puesta en Notion. #15665, #15725 y #15942 se entregaron y se archivaron.
 - Quedan 25 sin texto: 22 datos para el Sheet y los reenvíos viejos #7357, #9703 y #7913.
-- **Redes: 39 comentarios nuevos** → 19 con molde listos, 12 propuestas, 4 DECIDE MARTIN (salud), 1 que conviene archivar y 3 archivados solos.
+- **Redes: 41 comentarios nuevos** → 19 con molde listos, 13 propuestas, 4 DECIDE MARTIN (salud), 2 que conviene archivar y 3 archivados solos.
 ## 19-dic (sábado, 9:00): rutina diaria de correos, modo REAL
 - **Stock AlbaMed en rojo:** último conteo de Jie del 7-dic (hace 12 días). Contando solo las 400 del 10-dic, faltan unas 698 férulas para lo ya vendido (~144 al día). Hay unas 1.250 vendidas del 11 al 19-dic sin primer movimiento. Esperadas: 1.300 a más tardar el lunes 21. **Contracargos:** ninguno vence en 10 días o menos. Nuevo hoy: #15628 (fraude, $699, vence en 14 días).
 - **Sheet de Jie:** «Yes» en las 12 filas del 18-dic (gestiones 793 a 804 en `jie_hecho`). #14913 ya se había entregado el 14-dic (476 cerrada).
