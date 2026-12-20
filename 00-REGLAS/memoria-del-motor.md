@@ -85,6 +85,9 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **20-dic (rutina diaria):** dos respuestas que casi se pierden.
+  - **Si una persona escribe en un hilo nuevo, su fila anterior se cierra aunque tenga un texto listo.** Pasó con #12199: reclamó el 14-dic que no le llegó, el 20-dic preguntó otra cosa y el reclamo quedó cerrado sin respuesta. **Cada fila sin número de pedido se busca por el correo de la persona en `correos` y en las filas `cerrado` de los últimos días**, y la respuesta nueva une los dos temas.
+  - **Un correo con el cuerpo vacío puede traer todo el mensaje en el asunto** (#15623). Antes de decir que llegó vacío, se lee también `asunto`.
 - **19-dic (rutina diaria):** a #13204 se le mandó el 17-dic el enlace de J&T con la guía JMX de siempre, y J&T le dijo por teléfono que esa es la del envío devuelto y que la nueva entrega lleva otro número. **Cuando J&T entrega de nuevo un paquete devuelto, no se manda el enlace de la guía vieja: se le pide a Mona el número nuevo y recién ahí se escribe con el enlace.** Vale para #13142, #14122, #13365, #13370, #13578, #14300 y #11117.
 - **18-dic (rutina diaria):** tres fallas que se repiten.
   - **Una gestión `enviado` no prueba que la fila esté en el Sheet de Jie.** 12 datos del 30-nov y 1 del 4-dic figuraban como enviados y nunca se pegaron; 5 eran cambios de dirección y nadie lo vio en 18 días. **Cada día se cruzan los números de los `para-sheet-jie-*.tsv` con el CSV del Sheet**, y lo que no esté vuelve a `por_enviar`.

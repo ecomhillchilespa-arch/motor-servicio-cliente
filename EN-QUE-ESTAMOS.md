@@ -1,3 +1,18 @@
+## 20-dic (domingo, 6:00 hora de México): rutina diaria de correos, modo REAL
+- **Stock AlbaMed en rojo:** último conteo de Jie del 7-dic (hace 13 días). Contando solo las 400 del 10-dic, faltan unas 831 férulas para lo ya vendido (~148 al día). Si llegaron otras 400 el 17-dic, faltarían unas 431. Del 11 al 20-dic hay 1.075 férulas vendidas sin primer movimiento. Esperadas: 1.300 a más tardar mañana lunes 21. Hoy salieron de China algunos pedidos del 11 al 13-dic. **Contracargos:** ninguno vence en 10 días o menos (#15628 en 13 y #13586 en 14).
+- **🚩 Perú, Uruguay y Colombia:** los 53 pedidos de noviembre a Perú y los 24 a Uruguay siguen en aduana (los más viejos, del 12 y el 16-nov). De los 151 de noviembre a Colombia, ninguno figura entregado. Puede que el rastreo no registre la entrega, pero 4 clientes de Perú y Uruguay ya reclaman. Se sumó al mensaje de Mona. **Es un tema para Martin:** se siguen vendiendo AlbaMed en los 3 países.
+- **Karla no envía nada desde el 18-dic en la tarde.** Hay 86 textos esperando el «✔ Enviar».
+- **2 cerradas de las nuevas** (#15942, ya entregado, y un aviso de Instagram) **y 1 con texto viejo** (#14785, entregado). **2 salieron solas** («¿dónde está?» España: #16045 y #15507). **22 textos nuevos en Notion:** 6 con molde, 6 que esperan a Mona, 9 DECIDE KARLA y 1 DECIDE MARTIN. Se rehicieron 5 que quedaron viejos (#16201, #14612, #14922, #15815 y #16430).
+- **Sheet de Jie:** las 13 filas del 19-dic no se pegaron. Van juntas con 10 nuevas en `para-sheet-jie-20dic-completo.tsv` (23 filas). Gestiones nuevas 838 a 853, y 353 (#14532) reabierta porque su dato nunca llegó al Sheet.
+- **El mensaje para Mona** (`para-sheet-jie-20dic-mensajes-mona.tsv`) reemplaza el del 19-dic, que no consta como enviado.
+- **🚩 #15801 (legal, España):** pide borrar sus datos por la ley europea, con plazo de un mes (20-ene). Avisar a Martin.
+- **🚩 #17246:** compró hoy por error y pide cancelar. Frenarlo con Mona y cancelar en Shopify.
+- **🚩 #11897:** el 10-dic se le prometió un reenvío que nunca se pidió. Decide Karla.
+- **🚩 #13424 ($1,996):** J&T no lo mueve desde el 27-nov.
+- **España tarda más de 18 días:** de los entregados desde noviembre, la mitad llegó en 17 días y el 90 % en 22. Propuesta para Karla y Martin: subir `dias_llegada_es` de 18 a 22.
+- **J&T no pudo entregar:** #15629 y #15978 ya tienen la guía JMX puesta en Notion. #15665, #15725 y #15942 se entregaron y se archivaron.
+- Quedan 25 sin texto: 22 datos para el Sheet y los reenvíos viejos #7357, #9703 y #7913.
+- **Redes: 39 comentarios nuevos** → 19 con molde listos, 12 propuestas, 4 DECIDE MARTIN (salud), 1 que conviene archivar y 3 archivados solos.
 ## 19-dic (sábado, 9:00): rutina diaria de correos, modo REAL
 - **Stock AlbaMed en rojo:** último conteo de Jie del 7-dic (hace 12 días). Contando solo las 400 del 10-dic, faltan unas 698 férulas para lo ya vendido (~144 al día). Hay unas 1.250 vendidas del 11 al 19-dic sin primer movimiento. Esperadas: 1.300 a más tardar el lunes 21. **Contracargos:** ninguno vence en 10 días o menos. Nuevo hoy: #15628 (fraude, $699, vence en 14 días).
 - **Sheet de Jie:** «Yes» en las 12 filas del 18-dic (gestiones 793 a 804 en `jie_hecho`). #14913 ya se había entregado el 14-dic (476 cerrada).
