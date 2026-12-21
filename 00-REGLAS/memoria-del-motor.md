@@ -85,6 +85,7 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **21-dic (Karla con Claude):** del 14 al 18-dic, 5 correos (#14994, #13498, #14747, #14379 y uno sin pedido) y 2 respuestas de Facebook dijeron que AlbaMed «se moldea» antes de usarla. **Nuestra guía (Protocolo 30 Noches, páginas 6 y 7) no habla de moldear:** se enjuaga con agua tibia, se alinea con los dientes de arriba y de abajo, se cierra la boca sin forzarla, y después se sube o se baja una posición según cómo amaneció. La que se moldea con agua caliente es otra férula. **No se escribe «moldear» ni «agua caliente» para AlbaMed**, salvo que la fábrica lo confirme con su manual. Falta que Jie y Liquor expliquen cómo se cambia de posición (se les pidió el 14-dic).
 - **20-dic (rutina diaria):** dos respuestas que casi se pierden.
   - **Si una persona escribe en un hilo nuevo, su fila anterior se cierra aunque tenga un texto listo.** Pasó con #12199: reclamó el 14-dic que no le llegó, el 20-dic preguntó otra cosa y el reclamo quedó cerrado sin respuesta. **Cada fila sin número de pedido se busca por el correo de la persona en `correos` y en las filas `cerrado` de los últimos días**, y la respuesta nueva une los dos temas.
   - **Un correo con el cuerpo vacío puede traer todo el mensaje en el asunto** (#15623). Antes de decir que llegó vacío, se lee también `asunto`.
