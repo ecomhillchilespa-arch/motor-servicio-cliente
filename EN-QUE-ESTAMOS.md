@@ -1,3 +1,13 @@
+## 22-dic (martes, 6:40 hora de México): rutina diaria de correos, corrida por Karla en el chat, modo REAL
+- **La rutina de hoy YA SE HIZO aquí. Si la tarea programada corre después, solo trabaja lo que llegó después de las 6:40 y no repite lo de abajo.**
+- **Sheet de Jie:** las 48 filas del 21-dic quedaron pegadas y contestadas: 47 «Yes» (gestiones en `jie_hecho`) y 1 «No» (#16484, ya iba en camino). 44 conversaciones cerradas porque solo mandaron un dato, y 3 que solo agradecen.
+- **Salió solo:** #16241 (guía nueva J&T, despegó hoy). **En Notion, esperan «✔ Enviar»:** 16 textos (#13466, #11897, #16692, #14632, #16726, #15587, #16756, #16489, #16014, #16676, #16917, #15623, #17357, #17455, #15702 y Jorge, sin pedido).
+- **Textos que NO se cargan en Notion a propósito, porque dependen de una devolución o de Mona:** #14004 (devolución prometida el 7 y el 17-dic, en la base $0), #17088 (España, pide cancelar; no ha salido), #15414 (18 días sin guía), #15606 (España, no está en casa hasta el 29), #14532, #15340, #8982, #13204, #14423 y #17440 (cambiar su correo en Shopify).
+- **#15807 y #15940:** entregados el 21-dic.
+- **7 filas nuevas para Jie:** `para-sheet-jie-22dic.tsv`.
+- **Contracargos que vencen pronto:** #15628 ($699, 2-ene) y #13586 ($927.02, 3-ene).
+- **Stock AlbaMed:** el último conteo en el Sheet es del 7-dic: toca pedirlo.
+
 ## 21-dic (lunes, 6:00 hora de México): rutina diaria de correos, modo REAL
 - **«J&T no pudo entregar» (21-dic):** 38 filas revisadas en yuntrack, 23 entregadas y archivadas. **13 están devueltas en CDMX:** a #13882, #14232, #14985, #15207 y #15249 se les pidió la dirección y el teléfono el 21-dic (correo aprobado por Karla; gestiones en `esperando_dato`); #11983, #12190 y #12214 no responden desde el 15-dic; #12060, #12439, #12617, #14057 y #14122 ya reclamaron o mandaron sus datos. Quedan abiertas además #14334 (dice que no lo recibió) y #12876 (España, parado desde el 15-dic).
 - **Correos urgentes (21-dic, con Karla):** aprobados y enviados #14922, #14678, #14612, #15552 y #15623. **#15340, #14532 y #8982 salen cuando Karla le mande a Mona lo pendiente; #14863 y #12146 cuando confirme sus devoluciones en Shopify.**
