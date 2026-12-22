@@ -7,6 +7,11 @@
 - **7 filas nuevas para Jie:** `para-sheet-jie-22dic.tsv`.
 - **Contracargos que vencen pronto:** #15628 ($699, 2-ene) y #13586 ($927.02, 3-ene).
 - **Stock AlbaMed:** el último conteo en el Sheet es del 7-dic: toca pedirlo.
+- **Segunda vuelta, tarea programada (22-dic, 7:05 hora de México):** solo se vio lo que faltaba. No se envió ni se encoló nada, y no hubo filas nuevas en la cola.
+  - **Stock AlbaMed:** 2.197 vendidas desde el conteo del 7-dic, ~151 al día. Si llegaron las 400 del 10-dic y las 1.300 prometidas para el 21, alcanza para menos de 1 día; si las 400 del 17-dic van aparte, para unos 3. Sin las 1.300 faltan entre 790 y 1.190. Falta que Jie confirme qué llegó.
+  - **Formulario de la tienda (siguen sin entrar a la cola):** 2 mensajes nuevos hoy (uno de México que no recibió su pedido y uno de España que pregunta por una muela que le falta, salud). Desde el 10-dic, 19 pedidos sin correo nuestro después de escribir: #12770, #12851, #13584 y #15218 (piden su dinero o reposición), #14992, #15483 y #15571 (Colombia), #13515 y #13997 (Perú), #15800, #14543 y #14895 (España), #16181, #16366, #16601, #16479, #16631, #16682 y #15648 (México). Hay otros sin pedido con ese correo.
+  - **🚩 #12770 ():** la base dice entregado, pero yuntrack dice devuelto y en la bodega de CDMX desde el 14-dic. Escribió el 30-nov y el 17-dic, y pide el reenvío o su dinero. Correo revisado y probado con `ops_alegres_correo_nuevo`, sin aplicar: decide Karla. Preguntar antes a Mona si J&T todavía lo puede entregar.
+  - **Redes:** 12 comentarios del 21-dic habían quedado sin texto. Ya tienen propuesta 10; «Reenviar» conviene archivarlo y «ok gracias» se archivó solo.
 
 ## 21-dic (lunes, 6:00 hora de México): rutina diaria de correos, modo REAL
 - **«J&T no pudo entregar» (21-dic):** 38 filas revisadas en yuntrack, 23 entregadas y archivadas. **13 están devueltas en CDMX:** a #13882, #14232, #14985, #15207 y #15249 se les pidió la dirección y el teléfono el 21-dic (correo aprobado por Karla; gestiones en `esperando_dato`); #11983, #12190 y #12214 no responden desde el 15-dic; #12060, #12439, #12617, #14057 y #14122 ya reclamaron o mandaron sus datos. Quedan abiertas además #14334 (dice que no lo recibió) y #12876 (España, parado desde el 15-dic).
