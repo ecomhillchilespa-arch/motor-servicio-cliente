@@ -18,6 +18,8 @@ Por eso el riesgo de quiebre está casi todo en AlbaMed.
 ## Regla dura
 **Ni el Sheet ni Claude le sugieren a Martin pedidos ni montos a pagar.** Antes de marcarle algo como decisión, revisar lo que ya está acordado. Los pagos los hace Martin solo como última opción, y nunca se le propone pagar sin preguntarle. Los mensajes a Jie y a Kevin los mandan Martin o Karla, nunca Claude, con tono de socio que pide ayuda. Con los proveedores chinos todo se negocia: se pide cotización, nunca se encarga de entrada.
 
+**Desde el 22-dic, Karla le pide a Jie la cantidad de cada semana** (decisión de Martin): ver `pedido-semanal.md`. Los pagos siguen siendo de Martin.
+
 ## Karla a cargo de la comunicación con Kevin y Jie (Martin, 2-dic)
 Martin: «Te dejo a cargo de la comunicación con ellos». Lo que explicó:
 - **Cada 2 días Karla le pregunta a los dos:** a **Kevin** (fábrica), cuándo le hizo Jie un pedido y de cuántas piezas; a **Jie** (bodega), cuánto le queda. Así se ve si es momento de pedir stock rápido.

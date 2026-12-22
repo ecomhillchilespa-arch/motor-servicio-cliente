@@ -81,6 +81,8 @@
 
 **Karla lleva la comunicación de stock con Kevin y Jie** (Martin, 2-dic: «te dejo a cargo de la comunicación con ellos»). Cada 2 días pregunta a Kevin qué le pidió Jie y a Jie cuánto le queda; no mezcla stock con atención a clientas: son **dos mensajes separados** (stock en el WeChat con Kevin y Jie; pedidos de clientas en el WhatsApp «Alegres Store»). Al armar mensajes para Jie, Claude los entrega siempre separados. Las férulas ya no están en stock en fábrica: producir toma 5 a 10 días, más 1 o 2 de envío; bolsas y manuales unos 10 días. Detalle en `40-STOCK/LEEME.md`.
 
+**Karla pide AlbaMed cada semana según lo proyectado** (Martin, nota de voz que Karla pegó el 22-dic, en respuesta a su idea de pedir de a 2.000). Jie compra con su plata y carga lo mínimo, así que cada jueves se calcula lo que falta para el lunes subsiguiente y Karla se lo pide y lo negocia. Comprar stock nosotros es el peor de los casos: antes se le muestra a Martin lo conversado. La cuenta y las fechas están en `40-STOCK/pedido-semanal.md`. Cambia en parte la regla del 18-nov: ahora sí se le proponen cantidades a Jie; los pagos siguen siendo de Martin.
+
 **El Sheet es la memoria del stock.** Lo que se acuerda en WeChat (que el motor no puede leer) se anota en el Sheet, o no existe. Los mensajes a Jie y a Kevin los mandan Martin o Karla, nunca Claude.
 
 ## Errores que ya pasaron (para no repetirlos)
