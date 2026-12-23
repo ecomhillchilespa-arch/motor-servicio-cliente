@@ -87,7 +87,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
-- **23-dic (rutina diaria):** tres cosas que se vieron hoy.
+- **23-dic (rutina diaria):** cuatro cosas que se vieron hoy.
+  - **Rehacer un texto en `sac_respuestas` no cambia la fila que ya está en Notion.** K3 crea las filas nuevas, pero no refresca el texto de las que existen: #16544, #16726, #16692 y #17545 seguían con el viejo después de su vuelta. **Si se rehace un texto, se cambia también en Notion («Texto para la clienta» y «Nota Claude») el mismo día**, porque «✔ Enviar» manda lo que dice Notion.
   - **Pasar una gestión a `jie_hecho` puede mandar un correo en ese momento.** Al marcar así el reenvío de #7913 salió un texto que Martin había aprobado el 17-nov para cuando Jie confirmara (`ops_alegres_envio_al_confirmar`), sin pasar por el «✔ Enviar» de hoy y sin el enlace. El texto era correcto, pero no se había mirado. **Antes de marcar `jie_hecho` se revisa si ese pedido tiene una fila ahí con `encolado_at` vacío.**
   - **«Entregado» en una guía de J&T puede ser la entrega de la devolución.** En #12439 Jie leyó «entregado el 4-dic», pero decía «Envío de devolución entregado» en Benito Juárez, CDMX. Se cerró la gestión y el cliente, a quien le habíamos prometido una nueva entrega, esperó 19 días. Cuando Jie o Mona dicen «entregado», se lee el último movimiento completo.
   - **Antes de devolver, mirar si el contracargo figura `accepted`.** #11335 pide los 34,95 € que le prometimos el 4-dic, pero su contracargo se aceptó: el banco le devuelve, y hacerlo en Shopify sería pagar dos veces.

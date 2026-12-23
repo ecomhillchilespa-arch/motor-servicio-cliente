@@ -3,7 +3,7 @@
 - **Salieron solos 6:** «¿dónde está?» #16222, #16271, #13483, #15641 (Colombia) y #15924 (España); libro digital #14888.
 - **🚩 #7913 salió sin el «✔ Enviar» de hoy:** la rutina marcó su reenvío como hecho y eso disparó el texto aprobado por Martin el 17-nov. Es correcto (reenviado, a más tardar el 3-ene), pero no lleva el enlace: YT2635700706514886. Ver memoria del motor, 23-dic.
 - **4 cerradas:** #13618 y #8982 agradecen, #17435 (Jie marcó Yes) y un vendedor.
-- **35 textos nuevos en Notion y 3 rehechos (#16544, #16726 y #16692, ya salieron de la bodega).** Con los 14 del 22-dic que Karla no ha enviado, esperan 52.
+- **35 textos nuevos en Notion y 3 rehechos (#16544, #16726 y #16692, ya salieron de la bodega).** Con los 14 del 22-dic que Karla no ha enviado, esperan 53, contando #13483, que contestó que no ve el enlace del correo que le salió solo.
   - **Urgentes hoy:** #14987 (Nochebuena, España), #16544 (viaja hoy) y #15623 (J&T lo guarda desde el 18-dic).
   - **DECIDE KARLA:** #12439 (devolver $649), #14870 (reponer), #14426 (rechazado, va de regreso), #16283 (pide cancelar, ya está en México), #11411, #11335 (NO devolver, contracargo aceptado), #16016, #12146 y #12036 (revisar «Reembolsado» en Shopify) y uno sin pedido.
 - **Sin texto a propósito:** #14423, #15606 y #17440 (dependen de Mona o de Shopify), #7357 (reenvío USD 7.6 por decidir), #14479 (reenvío para Mona) y 24 que solo mandaron un dato.
