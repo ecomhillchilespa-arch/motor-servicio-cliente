@@ -41,6 +41,7 @@ Se busca el pedido en `pl_disputas_shopify` y en `disputas` (PayPal):
 - **abierto o en revisión:** no se devuelve aparte, porque se paga dos veces. Se resuelve dentro del contracargo;
 - **`prevented`:** Chargeflow ya le devolvió la plata, aunque Shopify no lo muestre como «Reembolsado»;
 - **`lost`:** el banco ya le devolvió;
+- **`accepted`:** se aceptó el contracargo y el banco le devuelve: no se devuelve en Shopify (visto en #11335, 23-dic);
 - **no aparece:** se puede devolver.
 
 ## Vigilancia diaria (paso 6c de la rutina)

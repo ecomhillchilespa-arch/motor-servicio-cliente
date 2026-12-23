@@ -1,3 +1,19 @@
+## 23-dic (miércoles, 7:00 hora de México): rutina diaria de correos, modo REAL
+- **Stock AlbaMed en rojo:** último conteo de Jie del 7-dic (hace 16 días): toca pedirlo hoy, porque mañana jueves se hace el pedido semanal. 2.319 vendidas desde ese conteo, ~148 al día, y 1.244 vendidas sin salir. Si llegaron las 400 del 10-dic y las 1.300, faltan 12; si además llegaron otras 400 el 17-dic, alcanza para 2,6 días. Hoy se movieron pedidos del 14 al 16-dic, así que algo llegó.
+- **Salieron solos 6:** «¿dónde está?» #16222, #16271, #13483, #15641 (Colombia) y #15924 (España); libro digital #14888.
+- **🚩 #7913 salió sin el «✔ Enviar» de hoy:** la rutina marcó su reenvío como hecho y eso disparó el texto aprobado por Martin el 17-nov. Es correcto (reenviado, a más tardar el 3-ene), pero no lleva el enlace: YT2635700706514886. Ver memoria del motor, 23-dic.
+- **4 cerradas:** #13618 y #8982 agradecen, #17435 (Jie marcó Yes) y un vendedor.
+- **35 textos nuevos en Notion y 3 rehechos (#16544, #16726 y #16692, ya salieron de la bodega).** Con los 14 del 22-dic que Karla no ha enviado, esperan 52.
+  - **Urgentes hoy:** #14987 (Nochebuena, España), #16544 (viaja hoy) y #15623 (J&T lo guarda desde el 18-dic).
+  - **DECIDE KARLA:** #12439 (devolver $649), #14870 (reponer), #14426 (rechazado, va de regreso), #16283 (pide cancelar, ya está en México), #11411, #11335 (NO devolver, contracargo aceptado), #16016, #12146 y #12036 (revisar «Reembolsado» en Shopify) y uno sin pedido.
+- **Sin texto a propósito:** #14423, #15606 y #17440 (dependen de Mona o de Shopify), #7357 (reenvío USD 7.6 por decidir), #14479 (reenvío para Mona) y 24 que solo mandaron un dato.
+- **Sheet de Jie:** no cambia desde el 22-dic. Las 7 filas de ayer no se pegaron: van juntas con 18 nuevas en `para-sheet-jie-23dic-completo.tsv` (25 filas). Gestiones nuevas 926 a 946; 759 (#14098) y 809 (#14479) pasan a `por_enviar`; 879 y 880 cerradas porque ya salieron. **Mensaje para Mona:** `para-sheet-jie-23dic-mensajes-mona.tsv`.
+- **Devoluciones que tocaba revisar hoy en Shopify:** la rutina no entra a Shopify y la base sigue en $0 en todas. Queda para Karla.
+- **Contracargos:** #15628 ($699, fraude) vence en 10 días (2-ene) y #13586 en 11. **#15628 está en San Luis Potosí con la dirección mala:** no ayudarle a recibirlo hasta que se resuelva. #15937 se entregó el 22-dic (fila archivada).
+- **Formulario de la tienda (no entra a la cola):** desde ayer escribieron #17293 (México) y #16586 (España, pide fecha), uno de México sin pedido encontrado y una de España que pregunta por dientes apiñados (salud).
+- **Arreglo de raíz para Karla y Martin:** la confirmación de compra dice «Envío GRATIS (Estafeta)» y entrega J&T. #17076 lo reclamó hoy. Se cambia en el nombre del envío, en Shopify.
+- **Redes: 35 comentarios** → 19 con molde listos, 5 propuestas, 5 DECIDE MARTIN (4 de salud y COFEPRIS) y 6 etiquetas archivadas solas.
+
 ## 22-dic: devoluciones mal ejecutadas (propuesta COO)
 - `30-PROPUESTAS/2026-12-22-devoluciones/01-devoluciones-fallas-de-ejecucion.md`. Los hechos se confirmaron en la base: #16430 se devolvió sin que lo pidiera; #12036 y #10212 se devolvieron con el reenvío en camino; #6712 está por revisar.
 - Martin (22-dic): primero Karla confirma qué pasó en cada uno, porque puede tener contexto que el motor no ve. La tarea está en su Notion.
