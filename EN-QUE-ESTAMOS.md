@@ -1,3 +1,8 @@
+## 22-dic: devoluciones mal ejecutadas (propuesta COO)
+- `30-PROPUESTAS/2026-12-22-devoluciones/01-devoluciones-fallas-de-ejecucion.md`. Los hechos se confirmaron en la base: #16430 se devolvió sin que lo pidiera; #12036 y #10212 se devolvieron con el reenvío en camino; #6712 está por revisar.
+- Martin (22-dic): primero Karla confirma qué pasó en cada uno, porque puede tener contexto que el motor no ve. La tarea está en su Notion.
+- Esperan a que ella responda: el freno que no deja salir «ya está tu devolución» hasta que Shopify la muestre (`pl_reembolsos_todos`), el aviso de devoluciones sin decisión y la regla de que cada promesa deja su tarea creada.
+
 ## 22-dic (martes, 6:40 hora de México): rutina diaria de correos, corrida por Karla en el chat, modo REAL
 - **La rutina de hoy YA SE HIZO aquí. Si la tarea programada corre después, solo trabaja lo que llegó después de las 6:40 y no repite lo de abajo.**
 - **Sheet de Jie:** las 48 filas del 21-dic quedaron pegadas y contestadas: 47 «Yes» (gestiones en `jie_hecho`) y 1 «No» (#16484, ya iba en camino). 44 conversaciones cerradas porque solo mandaron un dato, y 3 que solo agradecen.
