@@ -56,3 +56,7 @@ Equipo Fresia Skin
 - **FS11452:** la dirección queda fuera de zona. Se le pidió otra dirección o, si no tiene, se le ofrece la devolución.
 - **FS11249:** Lu lo está reenviando a Querétaro (4-dic). Pedir la guía.
 - **FS11064:** dice que le faltó 1 crema del 2x1, pero Lu dice que compró 1 (pagó $649, el precio de 1). Falta decidir.
+
+## 23-dic (Karla con Claude)
+- **FS11474:** respondió el 16-dic en la noche con su teléfono (6461514456) y pregunta si se puede mandar a otra dirección. Sigue en origen, así que se puede: se le pide la dirección completa y se le pasa a Lu.
+- **FS11249:** avisó el mismo día de la compra (11-nov) que la dirección estaba mal y se entregó en Tonalá el 26-nov. Quiere que se le mande de nuevo a Querétaro (Campanario de San Agustín 147, El Campanario, CP 76146). Lu dijo el 4-dic que lo reenviaba: falta la guía.
