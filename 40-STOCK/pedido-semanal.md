@@ -23,6 +23,13 @@ select (select round(sum(i.cantidad)/7.0) from ordenes o join orden_items i usin
 (select sum(i.cantidad) from ordenes o join orden_items i using(store_id,order_number) where o.store_id='a7888bc0-222a-4b44-a330-62ed410077c1' and i.producto_titulo ilike 'AlbaMed%F%rula%' and o.status_envio in ('pending','info_received') and o.fecha_orden::date>=current_date-21) sin_salir;
 ```
 
+## Respuesta de Jie (WhatsApp privado con Karla, 22-dic en la noche)
+- «There are currently **703 units in stock**; out of the 1,300 units, **500 are still pending arrival**.»
+- «The 400 units from the December 17th order have arrived. The 500 units from the December 18th order will take another **4–5 days** to arrive.»
+- «**I can fulfill a total order of 1,450 units, split into two separate batches**. I will also prepare the packaging bags and instruction manuals as soon as possible.»
+- «I need to talk to Martin about preparations for the Spring Festival.»
+
+**La cuenta con eso (23-dic, 9:40):** 148 al día y 1.240 vendidas sin salir. 703 + 500 + 1.450 = 2.653. Hasta el lunes 4-ene se necesitan ~3.016: **faltarían ~360**, o sobrarían ~140 si las 500 que faltan de las 1.300 son otras distintas de las 500 del 18-dic. Falta aclarar eso, las fechas de los dos lotes y cuántas bolsas y manuales encargó. Pasar el conteo de 703 al Sheet de stock.
 ## Situación del 22-dic
 - Venta: ~151 al día (15 al 21-dic). Vendidas sin salir: ~1.270.
 - En camino según Jie: 1.300 (a más tardar el 21-dic) y 500 (encargadas el 18-dic). Falta que confirme qué llegó y si las 400 del 17-dic iban dentro de las 1.300.
