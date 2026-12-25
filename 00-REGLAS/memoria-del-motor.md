@@ -87,6 +87,11 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **25-dic (rutina diaria):** tres cosas que se vieron hoy.
+  - **El enlace de la tienda ya muestra casi todos los reenvíos de Jie** (comprobado en #13466, #11897, #13142, #13691, #14334, #11117, #13810 y #7913; no en #7357). Cambia en parte lo del 30-nov: **primero se abre `/apps/parcelpanel?nums=GUIA`; si muestra el pedido, va ese enlace**, y solo si dice «No se pudo encontrar la orden» va el de J&T con la JMX. Si aparecen dos paquetes, se le explica que el que avanza es el nuevo.
+  - **`delivered` tampoco prueba la entrega en Colombia:** #14632 figura entregado y el último movimiento es «Delivery Failed, Incorrect Address». Se lee siempre el último movimiento.
+  - **Una reposición prometida sin gestión se pierde:** a #9419 se le prometieron sus férulas el 2-nov y el 4-dic, y nunca se le pidieron a Jie. **Cada texto que dice «ya pedimos tu reenvío» crea su gestión el mismo día.**
+
 - **23-dic (rutina diaria):** cuatro cosas que se vieron hoy.
   - **Rehacer un texto en `sac_respuestas` no cambia la fila que ya está en Notion.** K3 crea las filas nuevas, pero no refresca el texto de las que existen: #16544, #16726, #16692 y #17545 seguían con el viejo después de su vuelta. **Si se rehace un texto, se cambia también en Notion («Texto para la clienta» y «Nota Claude») el mismo día**, porque «✔ Enviar» manda lo que dice Notion.
   - **Pasar una gestión a `jie_hecho` puede mandar un correo en ese momento.** Al marcar así el reenvío de #7913 salió un texto que Martin había aprobado el 17-nov para cuando Jie confirmara (`ops_alegres_envio_al_confirmar`), sin pasar por el «✔ Enviar» de hoy y sin el enlace. El texto era correcto, pero no se había mirado. **Antes de marcar `jie_hecho` se revisa si ese pedido tiene una fila ahí con `encolado_at` vacío.**

@@ -30,6 +30,13 @@ select (select round(sum(i.cantidad)/7.0) from ordenes o join orden_items i usin
 - «I need to talk to Martin about preparations for the Spring Festival.»
 
 **La cuenta con eso (23-dic, 9:40):** 148 al día y 1.240 vendidas sin salir. 703 + 500 + 1.450 = 2.653. Hasta el lunes 4-ene se necesitan ~3.016: **faltarían ~360**, o sobrarían ~140 si las 500 que faltan de las 1.300 son otras distintas de las 500 del 18-dic. Falta aclarar eso, las fechas de los dos lotes y cuántas bolsas y manuales encargó. Pasar el conteo de 703 al Sheet de stock.
+## La cuenta del 25-dic (la del jueves 24 no se hizo)
+- Conteo del 22-dic: 703 en bodega y ~1.240 vendidas sin salir. Desde entonces se vendieron 337 (~147 al día).
+- Viene en camino: 500 (encargadas el 18-dic, entre el 26 y el 27) y 1.450 en dos lotes.
+- 703 + 500 + 1.450 − 1.240 − 337 = ~1.076 libres, unos 7 días.
+- **Para llegar al lunes 11-ene:** 147 × 18 = 2.646, menos 1.076 = **~1.550** (~1.050 si las 500 que faltaban de las 1.300 son otras distintas de las del 18-dic).
+- Hoy quedan 851 vendidas sin salir: salieron unas 700 desde el 23-dic, así que las 703 ya deben estar casi usadas. **Falta el conteo nuevo para confirmar la cantidad.**
+
 ## Situación del 22-dic
 - Venta: ~151 al día (15 al 21-dic). Vendidas sin salir: ~1.270.
 - En camino según Jie: 1.300 (a más tardar el 21-dic) y 500 (encargadas el 18-dic). Falta que confirme qué llegó y si las 400 del 17-dic iban dentro de las 1.300.

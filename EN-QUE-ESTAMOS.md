@@ -1,3 +1,24 @@
+## 25-dic (viernes, 9:50 hora de México): rutina diaria de correos, modo REAL
+- **El 24-dic no hubo rutina** (jueves de pedido semanal): lo de ese día se hizo hoy.
+- **🚩 Chargeflow:** falló dos veces el cobro de US$29 el 25-dic (correos de las 6:36 y 6:41 UTC). Si no se paga, dejan de defender los contracargos. **Avisar a Martin hoy.**
+- **Contracargos:** #15628 ($699, fraude) vence en 8 días, y **J&T lo entregó el 23-dic en San Luis Potosí**: subir esa prueba antes del 28-dic. #13586 ($927.02, fraude) vence en 9 días.
+- **Stock AlbaMed en rojo:** conteo de Jie del 22-dic (703 en bodega), toca pedirlo de nuevo. 337 vendidas desde entonces, ~147 al día, y 851 vendidas sin salir (el 23-dic eran 1.240: Jie está despachando). Cuenta semanal en `40-STOCK/pedido-semanal.md`: pedir ~1.550, o ~1.050 si las 500 que faltaban de las 1.300 son otras. El Sheet de stock sigue con el conteo del 7-dic.
+- **Salieron solos 3** («¿dónde está?»): #16937, #16122 y #15764 (Colombia). Confirmado como enviado.
+- **5 cerradas:** #15623 (ya le llegó), #16544 (lo recibe un vecino), #17332, #17088 y #11335.
+- **34 textos nuevos para Notion** (suben con K3 a la media hora):
+  - **Urgentes hoy:** #17061 (viaja mañana y cree que está en Estafeta) y #14632 (Colombia, falló la entrega por la dirección; la base dice «entregado» y no es cierto).
+  - **Con molde, 21:** #13466, #11897, #13142 y #13691 (sus reenvíos ya salieron), #16959, #17080, #16792, #16756, #16871, #16914, #17072, #16825 (corregir su correo en Shopify), #13628, #13600, #15445, #16930, #12504, #17440 (primero cambiar su correo en Shopify), uno que pregunta cómo pagar y los 2 urgentes.
+  - **Esperan a Mona, 4:** #14479, #13370, #14098 y #14051.
+  - **DECIDE KARLA, 8:** #10067 (devuelto a CDMX el 24-dic), #9419 (dos férulas rotas en octubre, reposición prometida dos veces y nunca pedida), #16283 y #12508 (piden su dinero con el paquete por entregarse), #9647 (garantía de 90 días), #15025 y #13375 (España, devolución) y #14423 (Dr. Harryi).
+  - **DECIDE MARTIN, 1:** pregunta si puede usar AlbaMed con dos prótesis dentales.
+- **Sin texto a propósito:** #14870 y #14300 (esperan a Mona), #7357 (su reenvío salió hoy y el enlace de la tienda no lo muestra: escribirle cuando despegue) y los que solo mandaron un dato.
+- **Sheet de Jie:** no cambia desde el 22-dic. Las 25 filas del 23-dic no se pegaron; van con 23 nuevas en `para-sheet-jie-25dic-completo.tsv` (48 filas). Gestiones nuevas 954 a 983; 259 (#13370) y 438 (#13691) reabiertas; 904 (#16544), 944 (#14987, entregado el 24-dic) y 765 cerradas.
+- **Mensaje para Mona:** `para-sheet-jie-25dic-mensajes-mona.tsv`, reemplaza el del 23-dic.
+- **Uruguay, posible causa del atraso:** los 24 pedidos de noviembre siguen en tránsito, casi todos en aduana. Desde el 1-may-2026 rige un régimen nuevo de compras del exterior, y puede que quien recibe tenga que registrar la compra en el Correo Uruguayo. **Sin confirmar:** se le pregunta a Mona. Si es así, hay que avisarle a cada cliente y poner el paso en la confirmación de compra.
+- **Prometimos el enlace y no tienen conversación abierta:** #11117 y #13810 (sus reenvíos ya salieron). **Formulario de la tienda:** #13918 (Perú) y #16157 (México). Los 4 correos están en `borradores-tmp/correos-nuevos-25dic.md`, probados con `ops_alegres_correo_nuevo`; salen si Karla los aprueba en el chat. También escribió una persona que pagó y no recibió confirmación: no aparece en la base, buscarla en Shopify.
+- **Devoluciones comprobadas en `pl_reembolsos_todos`:** #16016, #14212 (completa), #14532, #14004 y #17088.
+- **Redes: 67 comentarios** → 36 con molde, 16 propuestas, 2 DECIDE KARLA (Canarias), 5 DECIDE MARTIN, 3 que conviene archivar y 5 archivados solos.
+
 ## 23-dic (miércoles, 7:00 hora de México): rutina diaria de correos, modo REAL
 - **Con Karla, 8:50 a 9:00:** 45 correos aprobados y puestos en cola. Quedan 8 en Notion: #14987, #11411, #15749 y #14098 (primero el mensaje a Mona) y #16016, #12439, #14870 y #11335 (decide Karla). Nuevos sin texto: #12749 (Perú, **listo para recoger desde el 21-dic**) y #9647 (VisionPure de septiembre, pide la garantía).
 - **Resuelto (23-dic, 9:35):** Karla confirmó las devoluciones de #16016 ($649) y los $699 que faltaban de #14212; comprobarlas en `pl_reembolsos_todos` cuando se actualice, junto con #14532, #14004 y #17088. A #16430 se le reconoció el error y se queda con el pedido y la devolución. Para la tarea de Martin: **#6712 no se cruzó**, su reenvío (YT2632300709563056) se devolvió en China el 26-nov y el cliente nunca lo recibió; **#10212** tampoco, su guía no se movió y Mona la canceló el 18-dic.
