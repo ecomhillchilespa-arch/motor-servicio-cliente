@@ -1,3 +1,11 @@
+## 25-dic en la noche: lo que Karla le pidió a Martin por el SERNAC de Lorentina (sesión de Martin)
+- **Mercado Pago (pendiente de Martin desde el 21-dic):** activar a Karla en «Colaboradores» los permisos «Acceder a reportes de tus cobros y facturación» y «Acceder a reportes de operaciones». Se le recordó hoy.
+- **Shopify de Lorentina y Giuliani:** la cuenta de Shopify abierta en el Chrome de Martin **no tiene acceso** a ninguna de las dos (dice «no tiene permiso para ver esta página»), así que su Claude no pudo buscar las 12 guías, las 4 direcciones ni los 3 nombres. Falta que Martin entre con la cuenta que administra esas tiendas o le dé acceso a Karla.
+- **EasyWalk:** la tienda está inactiva (plan cancelado; Shopify guarda los datos 2 años). **Alegres Chile** no aparece en esa cuenta. No se reabre nada hasta que la abogada diga si esos 17 casos son parte de la demanda.
+- **Los 10 pedidos «devueltos» sin comprobante** (6135, 10040, 11520, 12686, 12995, 13190, 13391, 15600, 17283 y 18651): en nuestra base, Shopify los anota devueltos en tandas (26-ago: 45; 29-ago: 15; 4-sep: 17; 21-abr: 10; 5-may: 8; 8-abr: 2) y ninguna de esas tandas calza con Mercado Pago ni con Stripe. Ojo: `lor_reembolsos_pasarela` llega solo hasta el 19-ago y Stripe hasta el 24-ago. Se le preguntó a Martin si esas tandas se pagaron por transferencia.
+- **Abogada:** Martin tiene listo el mensaje con 3 preguntas (datos de los 46 sin pedido, qué hacer con los que pasaron los 45 días, y si los casos de EasyWalk y Alegres Chile son parte de la demanda).
+- **Año Nuevo Chino:** la conversación con Jie es de Martin; el pedido debería quedar confirmado el lunes 4-ene.
+
 ## 25-dic (viernes, 9:50 hora de México): rutina diaria de correos, modo REAL
 - **El 24-dic no hubo rutina** (jueves de pedido semanal): lo de ese día se hizo hoy.
 - **🚩 Chargeflow:** falló dos veces el cobro de US$29 el 25-dic (correos de las 6:36 y 6:41 UTC). Si no se paga, dejan de defender los contracargos. **Avisar a Martin hoy.**
