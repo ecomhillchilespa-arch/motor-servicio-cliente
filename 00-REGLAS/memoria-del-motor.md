@@ -87,6 +87,10 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **27-dic (rutina diaria):** dos cosas que se vieron hoy.
+  - **Una devolución puede quedar en el pedido equivocado sin que nadie lo note.** El 25-dic se anotaron como hechas #14994, #9647 y #15025, pero en `pl_reembolsos_todos` están #14994, #9647 y **#9419** ($859), y #15025 no. Falta que Karla confirme si fue un cruce. **Después de cada tanda se compara la lista de la tabla con la lista de lo decidido, en los dos sentidos:** cuál falta y cuál sobra. Mientras un pedido tenga una devolución y un reenvío a la vez, el reenvío no se le pide a Mona.
+  - **Al cerrar una conversación se pone también `mensaje_id` = el último mensaje de la clienta.** Si apunta a uno anterior, el motor crea otra fila para el último y la conversación vuelve a la cola a los pocos minutos (pasó con #17698 y #16067).
+
 - **25-dic (rutina diaria):** tres cosas que se vieron hoy.
   - **El enlace de la tienda ya muestra casi todos los reenvíos de Jie** (comprobado en #13466, #11897, #13142, #13691, #14334, #11117, #13810 y #7913; no en #7357). Cambia en parte lo del 30-nov: **primero se abre `/apps/parcelpanel?nums=GUIA`; si muestra el pedido, va ese enlace**, y solo si dice «No se pudo encontrar la orden» va el de J&T con la JMX. Si aparecen dos paquetes, se le explica que el que avanza es el nuevo.
   - **`delivered` tampoco prueba la entrega en Colombia:** #14632 figura entregado y el último movimiento es «Delivery Failed, Incorrect Address». Se lee siempre el último movimiento.

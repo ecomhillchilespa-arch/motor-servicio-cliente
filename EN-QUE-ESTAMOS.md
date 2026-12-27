@@ -1,3 +1,23 @@
+## 27-dic (domingo, 7:15 hora de México): rutina diaria de correos, modo REAL
+- **El 26-dic no hubo rutina.** Ese día no salió nada desde Notion.
+- **🚩 Devoluciones, comprobadas en `pl_reembolsos_todos` (llega hasta el 26-dic 22:43 UTC):** #14994 ($899) y #9647 ($699) están hechas. **#15025 no aparece**, y a esa misma hora (25-dic, 17:13 de México) salió una de **$859 a #9419**, a quien 18 minutos antes le habíamos prometido dos férulas nuevas. Puede ser un cruce, como #16016 y #16430. **#12389 y #12439 siguen sin aparecer.** Decide Karla. El reenvío de #9419 está frenado (gestión 978).
+- **Contracargos:** #15628 ($699) vence en 6 días: **la prueba de entrega se sube a más tardar el 28-dic**. #13586 ($927.02) vence en 7. **Nuevos del 25-dic, misma persona:** #16495 ($1,199, entregado en Reynosa el 26-dic) y #16176 ($1,198, J&T no encontró la dirección: no ayudarle a recibirlo). **#17311 (España):** contracargo por «no recibido» de un pedido del 20-dic que no ha salido: decidir si se frena.
+- **Chargeflow:** el cobro de US$29 pasó el 25-dic en la noche (llegó el recibo).
+- **Stock AlbaMed en rojo:** el último conteo es del 22-dic (703). ~151 al día, 1.057 vendidas sin salir, faltan unas 700 si solo llegaron las 500. Ya salió casi todo hasta el 19-dic. Toca pedir el conteo.
+- **Sheet de Jie leído:** 49 «Yes» (gestiones en `jie_hecho`) y 2 «No» (#16975 y #16833, ya iban en camino). **#17585 y #17588 tienen la misma guía nueva:** se le pregunta a Mona.
+- **Salieron solos 4** («¿dónde está?»): #16640, #12594, #13885 y #15595 (los tres últimos, de Colombia). Confirmado como enviado.
+- **47 conversaciones cerradas:** 44 solo mandaron un dato que Jie ya puso, #16067 (entregado) y 2 que agradecen (#16792 y #15623).
+- **28 textos nuevos para Notion:**
+  - **Urgente:** #15801 (España, da 48 horas o cancela).
+  - **DECIDE KARLA, 10:** #15801, #15948, #9419, #12389, #14423, #14568, #13375, #14426, #12504 y uno de Colombia sin pedido (probable #17976).
+  - **BUSCAR EN SHOPIFY, 1:** la persona que pagó y no recibió confirmación (la misma del 25-dic).
+  - **Con molde, 17:** #17348, #16460, #15589, #14537, #17600, #17741, #17782, #17844, #17259, #18081, #14858, #14300, #14870, #17209, #16833, #16975 y #17157.
+- **Sin texto a propósito, 20:** 17 que mandaron un dato (van en el Sheet), #10067 (espera a Mona), #7357 (su reenvío está en el aeropuerto, no despega) y #15025 (se le escribe cuando la devolución esté hecha).
+- **Para Jie y Mona:** 18 filas en `para-sheet-jie-27dic-completo.tsv` y mensaje en `para-sheet-jie-27dic-mensajes-mona.tsv` (reemplaza el del 25-dic). Gestiones nuevas 987 a 1009.
+- **Ojo estos días:** el 26-dic se cambiaron unas 45 guías, y ParcelPanel les avisa «eliminada». Ya escribieron #17600 y #17741: va el molde del 24-nov.
+- **Formulario de la tienda (no entra a la cola):** 6 correos en `borradores-tmp/correos-nuevos-27dic.md` (#16657, #16755, #14554, #17469, #17526 y #17922). Salen si Karla los aprueba en el chat.
+- **Redes: 57 comentarios** → 29 con molde, 14 propuestas, 6 DECIDE MARTIN, 1 que conviene archivar y 7 archivados solos.
+
 ## 25-dic en la noche: lo que Karla le pidió a Martin por el SERNAC de Lorentina (sesión de Martin)
 - **Mercado Pago (pendiente de Martin desde el 21-dic):** activar a Karla en «Colaboradores» los permisos «Acceder a reportes de tus cobros y facturación» y «Acceder a reportes de operaciones». Se le recordó hoy.
 - **Shopify de Lorentina y Giuliani:** la cuenta de Shopify abierta en el Chrome de Martin **no tiene acceso** a ninguna de las dos (dice «no tiene permiso para ver esta página»), así que su Claude no pudo buscar las 12 guías, las 4 direcciones ni los 3 nombres. Falta que Martin entre con la cuenta que administra esas tiendas o le dé acceso a Karla.
