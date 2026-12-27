@@ -8,11 +8,11 @@
 
 | | Último día que produce o despacha | Día que vuelve | Días cerrada | Días para producir al volver | Días de envío a la bodega de Jie | ¿Tiene stock durante el cierre? | Fuente y fecha |
 |---|---|---|---|---|---|---|---|
-| Férulas AlbaMed (fábrica «Liquor» en el WeChat) | **domingo 25-ene-2027** | **domingo 14-feb** (y despacha 1 semana después, ~21-feb) | 20 (+7 sin despachar) | 8 a 10 desde el pedido hasta la bodega de Jie | incluido en los 8 a 10 | No dijo que deje stock | Liquor, WeChat 15-dic 21:52: «Our Chinese New Year holiday is from January 25 to February 14… it is best to place the final order by January 17… Shipment can be made one week after the holiday ends». |
+| Férulas AlbaMed (fábrica «Liquor» en el WeChat) | **lunes 25-ene-2027** | **domingo 14-feb** (y despacha 1 semana después, ~21-feb) | 20 (+7 sin despachar) | 8 a 10 desde el pedido hasta la bodega de Jie | incluido en los 8 a 10 | No dijo que deje stock | Liquor, WeChat 15-dic 21:52: «Our Chinese New Year holiday is from January 25 to February 14… it is best to place the final order by January 17… Shipment can be made one week after the holiday ends». |
 | Bolsas y manuales (papel) | 25-ene (igual que las férulas) | 14-feb | 20 | | | **Quedan 2.300 bolsas y manuales** después de los pedidos actuales | Liquor, WeChat 15-dic 21:34 y 21:52 |
 | VisionPure (fábrica del spray, por Jie) | | | | | | | |
 | VisionPure (Lu, si se trabaja con ella) | | | | | | | |
-| Fresia (fábrica de Fresia, por Lu) | **lunes 1-feb-2027** (también último despacho) | **sábado 13-feb** | 12 | **12 a 15** (producto personalizado, desde que se confirma) | — (Lu despacha directo) | No produce, pero **puede dejar stock hecho antes si se le da la demanda estimada** | Lu, WhatsApp «Martin-VIP-Fresia Skin», 16-dic 3:39: «The last day of production and delivery before the festival is February 1, 2027… Production will resume on February 13». **Pedido personalizado confirmado a más tardar el viernes 16-ene**; recomienda pedir a principios de enero. |
+| Fresia (fábrica de Fresia, por Lu) | **lunes 1-feb-2027** (también último despacho) | **sábado 13-feb** | 12 | **12 a 15** (producto personalizado, desde que se confirma) | — (Lu despacha directo) | No produce, pero **puede dejar stock hecho antes si se le da la demanda estimada** | Lu, WhatsApp «Martin-VIP-Fresia Skin», 16-dic 3:39: «The last day of production and delivery before the festival is February 1, 2027… Production will resume on February 13». **Pedido personalizado confirmado a más tardar el viernes 15-ene** (Lu escribió «January 16 (Friday)», pero el 16 es sábado); recomienda pedir a principios de enero. |
 | Bodega de Megafulfill (Jie empaca y despacha) | | | | — | — | — | |
 | Envío a México (YunExpress) | último retiro: | vuelve: | | — | — | — | Jie, WeChat 15-dic 21:41: «Logistics companies don't usually announce their holiday schedules this early. I don't have any information yet.» Volver a preguntar a principios de enero. |
 | Envío a Colombia, Perú y Uruguay (Sunyou) | último retiro: | vuelve: | | — | — | — | |
@@ -74,7 +74,7 @@ Se cuentan tres tramos, para no quedarse ningún día sin producto:
 - Cerrada del 1 al 13-feb: **12 días**. Al volver tarda **12 a 15 días** en producir (se toma 15). Colchón: 5 días.
 - **Días que hay que cubrir:** 12 + 15 + 5 = **32**.
 - **Unidades que tienen que estar listas el 1-feb:** 40 al día × 32 = **1.280 cremas**, más los pedidos que ese día esperen salir.
-- **Fecha límite:** confirmar el pedido a Lu **antes del viernes 16-ene**. Lu sugiere hacerlo a principios de enero.
+- **Fecha límite:** confirmar el pedido a Lu **a más tardar el viernes 15-ene**. Lu sugiere hacerlo a principios de enero.
 - Ojo: Martin ya encargó 1.000 cremas con la etiqueta Fresia el 14-dic. Lu dice que se van a terminar pronto. Esas 1.000 no alcanzan para cubrir el cierre si se venden 40 al día desde ahora.
 - Falta preguntarle a Lu: ¿hasta qué día retira la paquetería (YunExpress) y cuándo vuelve a retirar? En esos días los pedidos se atrasan aunque haya stock.
 
