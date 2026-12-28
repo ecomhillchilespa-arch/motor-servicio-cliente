@@ -1,3 +1,19 @@
+## 28-dic (lunes, 7:30 hora de México): rutina diaria de correos, modo REAL
+- **🚩 PayPal, no lo vigilaba la rutina:** #14517 (29,95 €) se perdió hoy por no responder, aunque se entregó en España el 17-dic. Hay 7 casos esperando respuesta: **#15135 vence el 29-dic a la 1:59 am** (entregado el 19-dic), **#15572 ya pasó su plazo el 27-dic** y sigue abierto (entregado el 18-dic), uno sin pedido (31-dic), #13257 (1-ene, devuelto a CDMX, la base dice «entregado»), #14690 (1-ene), #14049 (2-ene) y #15828 (4-ene). Textos para pegar en `borradores-tmp/correos-nuevos-28dic.md`.
+- **Contracargos de tarjeta:** #15628 ($699) vence en 5 días: la prueba de entrega se sube hoy. #13586 ($927.02) vence en 6; falta su guía nueva. La revisión semanal de la app (lunes) la hace Karla, la rutina no entra a Shopify.
+- **🚩 Devoluciones prometidas que no aparecen en `pl_reembolsos_todos` (llega hasta el 28-dic 8:23 UTC):** #12389, #14423, #14568 y #13375 (correos enviados hoy), #12439 y #15025. #9419 se queda con su devolución de $859 y no va el reenvío (gestión 978 cerrada).
+- **Karla envió 25 correos desde Notion entre las 7:30 y las 7:37**, sin cambiar ninguno. Varios dicen «hoy les pedimos…»: **el mensaje a Mona tiene que salir hoy** (#14300, #14870, #14537, #14858, #16833 y #12504). Quedan #17348 y #18081.
+- **Stock AlbaMed en rojo:** el último conteo sigue siendo el del 22-dic (703). 871 vendidas desde entonces, ~153 al día, 1.256 vendidas sin salir (del 20-dic en adelante). Con las 500 del 18-dic faltan unas 900; con las 1.450 de los dos lotes sobrarían unas 540 (3 días y medio). Toca pedir el conteo y las fechas.
+- **Sheet de Jie:** no cambia desde el 26-dic. Las 18 filas del 27-dic no se pegaron; van con 16 nuevas en `para-sheet-jie-28dic-completo.tsv` (34 filas). Gestiones nuevas 1019 a 1035; 716 (#13444) y 759 (#14098) reabiertas.
+- **Mensaje para Mona:** `para-sheet-jie-28dic-mensajes-mona.tsv`, reemplaza el del 27-dic. **Urgente #7913:** la clienta dice que la dirección del reenvío está mal otra vez y ya pasó la aduana.
+- **Salieron solos 2:** #16850 («¿dónde está?») y #16081 (libro digital). Confirmado como enviado.
+- **4 cerradas:** #16640, #18121, #16060 y un aviso de Instagram.
+- **12 textos nuevos para Notion:** con molde #17600, #16832, #17538, #17532, #7357, #7913, #14098 y uno con la guía del #17371; DECIDE KARLA #13444, #14379, #12617 y #17996 (un asistente pide cancelar a nombre de la clienta).
+- **Sin texto a propósito, 35:** 33 datos que van en el Sheet, #10067 (espera a Mona) y #15025 (espera su devolución).
+- **J&T no pudo entregar:** la guía JMX ya está puesta en #16318, #16472, #16205, #15967 y #16373. #16439 y #16488 se entregaron el 27-dic y se archivaron.
+- **Formulario de la tienda:** #15165 (España, la férula se separa; correo listo), #7913 (ya va arriba), #16488 (ya entregado) y una pregunta antes de comprar sobre garantía y registro sanitario (**decide Martin**, legal).
+- **Redes: 32 comentarios** → 18 con molde, 6 propuestas, 3 DECIDE MARTIN, 4 que conviene archivar y 1 archivado solo.
+
 ## 27-dic (domingo, 7:15 hora de México): rutina diaria de correos, modo REAL
 - **El 26-dic no hubo rutina.** Ese día no salió nada desde Notion.
 - **🚩 Devoluciones, comprobadas en `pl_reembolsos_todos` (llega hasta el 26-dic 22:43 UTC):** #14994 ($899) y #9647 ($699) están hechas. **#15025 no aparece**, y a esa misma hora (25-dic, 17:13 de México) salió una de **$859 a #9419**, a quien 18 minutos antes le habíamos prometido dos férulas nuevas. Puede ser un cruce, como #16016 y #16430. **#12389 y #12439 siguen sin aparecer.** Decide Karla. El reenvío de #9419 está frenado (gestión 978).

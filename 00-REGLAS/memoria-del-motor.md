@@ -87,6 +87,11 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **28-dic (rutina diaria):** tres cosas que se vieron hoy.
+  - **Los reclamos de PayPal no estaban en la vigilancia diaria y se perdió uno por no responder.** El paso 6c solo mira `pl_disputas_shopify` (tarjeta). #14517 tenía entrega del 17-dic y se perdió el 28-dic por «NO_SELLER_RESPONSE»; había otros 7 esperando y uno con el plazo pasado. **Cada día se mira también `disputas` con `estado = 'needs_response'`, por `fecha_limite`**, y va arriba del reporte. Si el caso pasa de «consulta» a «reclamo», hay que responder de nuevo aunque ya se haya respondido.
+  - **`delivered` tampoco sirve como prueba en PayPal:** #13257 figura entregado y J&T lo devolvió a CDMX el 9-dic. Antes de responder un reclamo se mira el último movimiento.
+  - **El motor puede sacar un número de pedido falso de una guía:** «…413020» quedó como #3020 y era del #17371. Si el correo trae una guía, se busca por `tracking_eventos.track_number`.
+
 - **27-dic (rutina diaria):** dos cosas que se vieron hoy.
   - **Una devolución puede quedar en el pedido equivocado sin que nadie lo note.** El 25-dic se anotaron como hechas #14994, #9647 y #15025, pero en `pl_reembolsos_todos` están #14994, #9647 y **#9419** ($859), y #15025 no. Falta que Karla confirme si fue un cruce. **Después de cada tanda se compara la lista de la tabla con la lista de lo decidido, en los dos sentidos:** cuál falta y cuál sobra. Mientras un pedido tenga una devolución y un reenvío a la vez, el reenvío no se le pide a Mona.
   - **Al cerrar una conversación se pone también `mensaje_id` = el último mensaje de la clienta.** Si apunta a uno anterior, el motor crea otra fila para el último y la conversación vuelve a la cola a los pocos minutos (pasó con #17698 y #16067).
