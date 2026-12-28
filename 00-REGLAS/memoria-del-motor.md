@@ -87,6 +87,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **28-dic (Karla con Claude): en Shopify, «Crear retorno» no devuelve el dinero.** #12389, #15025, #12439, #14423, #14568 y #13375 se daban por devueltas, y solo tenían un retorno creado (la pantalla «Devolución e intercambio» lo avisa: «No se emitirá ningún reembolso en este momento»). A María y a Josué ya les habíamos dicho que estaba hecha. **El dinero sale solo con «Reembolsar», cuando el botón final muestra el monto y el pedido queda como «Reembolsado».** Si ya hay un retorno abierto: tarjeta «Devolución en curso» → menú de tres puntos → cancelar la devolución, y después «Reembolsar» sin reponer artículos. **Antes de escribir «ya está tu devolución» se pregunta por la etiqueta del pedido, no si «ya la hizo».**
+
 - **28-dic (rutina diaria):** tres cosas que se vieron hoy.
   - **Los reclamos de PayPal no estaban en la vigilancia diaria y se perdió uno por no responder.** El paso 6c solo mira `pl_disputas_shopify` (tarjeta). #14517 tenía entrega del 17-dic y se perdió el 28-dic por «NO_SELLER_RESPONSE»; había otros 7 esperando y uno con el plazo pasado. **Cada día se mira también `disputas` con `estado = 'needs_response'`, por `fecha_limite`**, y va arriba del reporte. Si el caso pasa de «consulta» a «reclamo», hay que responder de nuevo aunque ya se haya respondido.
   - **`delivered` tampoco sirve como prueba en PayPal:** #13257 figura entregado y J&T lo devolvió a CDMX el 9-dic. Antes de responder un reclamo se mira el último movimiento.
