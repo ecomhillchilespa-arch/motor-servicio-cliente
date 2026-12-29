@@ -87,6 +87,8 @@
 
 ## Errores que ya pasaron (para no repetirlos)
 
+- **28-dic (Karla con Claude, casos del SERNAC de Lorentina): un reembolso anotado en Shopify puede no haber salido nunca.** Karla avisó que en agosto todo se hizo por Shopify y quedó «en proceso». Al cruzarlo con el registro de Mercado Pago, los 23 pedidos con hasta 329 días de comprados salieron, y los 17 con 342 días o más no. Mercado Pago publica un plazo de 180 días para devolver. A 14 personas se les había escrito que ya estaba devuelto. **Antes de avisarle a alguien, se confirma en la pasarela (Mercado Pago, Stripe, PayPal), no en Shopify. Si la compra es antigua, se piden los datos bancarios y se transfiere: no se repite por Shopify.**
+
 - **28-dic (Karla con Claude): en Shopify, «Crear retorno» no devuelve el dinero.** #12389, #15025, #12439, #14423, #14568 y #13375 se daban por devueltas, y solo tenían un retorno creado (la pantalla «Devolución e intercambio» lo avisa: «No se emitirá ningún reembolso en este momento»). A María y a Josué ya les habíamos dicho que estaba hecha. **El dinero sale solo con «Reembolsar», cuando el botón final muestra el monto y el pedido queda como «Reembolsado».** Si ya hay un retorno abierto: tarjeta «Devolución en curso» → menú de tres puntos → cancelar la devolución, y después «Reembolsar» sin reponer artículos. **Antes de escribir «ya está tu devolución» se pregunta por la etiqueta del pedido, no si «ya la hizo».**
 
 - **28-dic (rutina diaria):** tres cosas que se vieron hoy.
