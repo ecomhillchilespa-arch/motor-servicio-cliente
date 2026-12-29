@@ -50,6 +50,11 @@ select (select round(sum(i.cantidad)/7.0) from ordenes o join orden_items i usin
 - **Cambió lo que viene en camino (acuerdo de Martin con Jie, 28-dic):** de las 2.700 que Jie dijo que pediría para estas semanas encargó 1.000, y Martin le pidió las otras 1.700. Falta que Kevin confirme si las tiene y cuándo salen, y si las 1.450 de los dos lotes van dentro de esas 2.700.
 - El miércoles 30 se pide el conteo para la cuenta del jueves 31.
 
+## Conteo nuevo de Jie (respuesta del viernes 25-dic en la noche; Karla pasó la captura el 29-dic)
+- «An additional 500 units will arrive tomorrow. We currently have **900 units in stock, with 857 units yet to be shipped**.»
+- «Regarding the other 2,700 units, I need Martin's approval before placing the order. I have already raised the price due to an increase in shipping costs, but he has not yet responded.» **Quedó resuelto después:** el 28-dic Martin y Jie cerraron el pedido (encargó 1.000 y aceptó encargar las otras 1.700).
+- **La cuenta corregida al 29-dic (reemplaza el «faltan ~1.150» de arriba):** 900 + 500 − 857 − ~690 vendidas desde esa noche = **faltan ~150**. Con las 1.000 encargadas quedan ~850 libres, unos 5 días. Falta que Jie confirme que llegaron las 500.
+- **Ojo, casi no hay salidas desde el 26-dic:** ~100 férulas con primer movimiento entre el 26 y el 29-dic (del 22 al 25-dic fueron ~900), con 900 en bodega. Puede ser atraso del escaneo; se le pregunta a Jie.
 ## Situación del 22-dic
 - Venta: ~151 al día (15 al 21-dic). Vendidas sin salir: ~1.270.
 - En camino según Jie: 1.300 (a más tardar el 21-dic) y 500 (encargadas el 18-dic). Falta que confirme qué llegó y si las 400 del 17-dic iban dentro de las 1.300.
