@@ -43,6 +43,13 @@ select (select round(sum(i.cantidad)/7.0) from ordenes o join orden_items i usin
 - Con las 500 del 18-dic: 703 + 500 − 1.240 − 871 = **faltan ~900**. Con las 1.450 de los dos lotes sobrarían ~540, unos 3 días y medio.
 - Falta que Jie diga si llegaron las 500 y las fechas de los dos lotes. El miércoles 30 se pide el conteo para la cuenta del jueves 31.
 
+## La cuenta del 29-dic (martes, de control)
+- El último conteo sigue siendo el del 22-dic: 703 en bodega y ~1.240 vendidas sin salir. Desde entonces se vendieron ~1.110 hasta ayer (160 al día en los últimos 7 días).
+- Hoy hay 1.488 vendidas sin salir (el 28-dic eran 1.256).
+- Con las 500 del 18-dic: **faltan ~1.150**.
+- **Cambió lo que viene en camino (acuerdo de Martin con Jie, 28-dic):** de las 2.700 que Jie dijo que pediría para estas semanas encargó 1.000, y Martin le pidió las otras 1.700. Falta que Kevin confirme si las tiene y cuándo salen, y si las 1.450 de los dos lotes van dentro de esas 2.700.
+- El miércoles 30 se pide el conteo para la cuenta del jueves 31.
+
 ## Situación del 22-dic
 - Venta: ~151 al día (15 al 21-dic). Vendidas sin salir: ~1.270.
 - En camino según Jie: 1.300 (a más tardar el 21-dic) y 500 (encargadas el 18-dic). Falta que confirme qué llegó y si las 400 del 17-dic iban dentro de las 1.300.
