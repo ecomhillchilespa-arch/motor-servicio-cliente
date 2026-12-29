@@ -55,6 +55,8 @@ PRIVADOS = {
 }
 
 LINK_OK = r'https://alegrestiendamexico\.com/[\w/\-]*'
+# 29-dic (Karla): los anuncios de otros países llevan su tienda, con el país al final.
+LINK_PAIS = r'https://alegrestiendaes\.com/products/[\w\-]+\?country=(ES|PE|CO|UY)'
 
 
 def revisar(tipo, texto):
@@ -117,8 +119,8 @@ def revisar(tipo, texto):
         # 27-nov (Martin): en privado sí va el enlace de rastreo, que lleva ?nums=.
         if tipo == 'privado' and re.fullmatch(r'https://alegrestiendamexico\.com/apps/parcelpanel\?nums=[\w{}]+', link.rstrip('.,')):
             continue
-        if not re.fullmatch(LINK_OK, link.rstrip('.,')):
-            errores.append(f'link no permitido o con parámetros ({link[:50]}…): solo alegrestiendamexico.com, sin "?"')
+        if not re.fullmatch(LINK_OK, link.rstrip('.,')) and not re.fullmatch(LINK_PAIS, link.rstrip('.,')):
+            errores.append(f'link no permitido o con parámetros ({link[:50]}…): solo alegrestiendamexico.com sin "?", o un producto de alegrestiendaes.com con ?country=ES, PE, CO o UY')
     if len(re.findall(r'https?://\S+', t)) > 1:
         errores.append('más de un link')
 
