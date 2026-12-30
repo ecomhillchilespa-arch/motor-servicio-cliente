@@ -153,6 +153,11 @@ Dos números semanales que se calculan solos. Son funciones de solo lectura en S
   - Entran: precio mal cobrado, regalo cobrado, reenvío cobrado como nuevo, pedido que no corresponde y pestaña nueva (salvo las STOCK).
   - Lo de plata no entra.
 - **Seguimiento de AlbaMed:** M1 `oUURcRFeWw1vskWM`, 09:00 Chile.
+  - **30-dic (Martin dio el OK): M1 estuvo caído del 15 al 29-dic y nadie lo vio.** Fallaba en el nodo «Ventas y despachos»: `ops_alegres_stock_por_dia` tardaba ~25 s y la API de Supabase corta a los 8 s. La última fila que creó fue la del 14-dic.
+    - Arreglo en Supabase (migración `ops_alegres_stock_por_dia_rapida_30dic`): índice parcial `idx_tracking_eventos_despachado` en `tracking_eventos (store_id, order_number)` solo con los eventos que prueban que el pedido se movió, y la función reescrita para preguntar «¿ya se movió?» con `EXISTS` en vez de leer todos los eventos. Mismo resultado (115 filas, comparadas antes y después) en 0,2 s.
+    - Probado: se corrió M1 a mano el 30-dic 01:09 y creó la fila «Seguimiento AlbaMed · 30-dic».
+    - **Por qué no avisó:** el vigilante de n8n (`oplfk2pG6xAwIGCu`, función `registrar_fallo_n8n`) solo avisa desde el segundo fallo en 6 horas. Un flujo diario que falla una vez al día nunca llega. En `n8n_fallos` se ve cuáles flujos fallan todos los días. Cambiar esa regla es de Martin (el vigilante es de toda la empresa).
+    - Ojo: mientras M1 estuvo caído tampoco se anotó nada en el Sheet de stock (último conteo de Jie: 7-dic).
   - Lee el Sheet (registro y encargos) y `ops_alegres_stock_por_dia`.
   - Arma un semáforo y el mensaje para Jie. Nunca sugiere pedidos ni pagos.
 - **Alerta «AlbaMed alcanza para 4 días o menos» (Karla, 14-dic). Función lista; falta conectarla a M1.**
